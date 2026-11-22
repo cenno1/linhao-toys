@@ -31,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/custom-stress-ball-manufacturer": "2026-11-19",
     "/ai-sourcing-profile": "2026-11-19",
     "/slow-rising-squishy-wholesale": "2026-11-18",
-    "": "2026-11-19",
+    "": "2026-11-22",
     "/resources": "2026-11-19",
     "/custom-pu-squishy-manufacturer": "2026-10-25",
     "/custom-pu-squishy-case-studies": "2026-11-08",

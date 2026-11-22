@@ -43,8 +43,8 @@ export const metadata: Metadata = {
   },
 };
 
-// Lead with search-interest signals, then cover custom and wholesale buying routes.
 const homepagePrioritySlugs = [
+  "custom-toast-waffle-pu-squishy-toys",
   "custom-crunchy-butter-squishy",
   "premium-custom-pu-character-figure",
   "ultra-slow-rising-realistic-pu-food-squishy",
@@ -56,10 +56,10 @@ const homepagePrioritySlugs = [
   "grape-building-block-clay-squishy",
   "custom-pu-ice-skate-squishy",
   "custom-pu-foam-realistic-fruit-squishy",
-  "cat-soft-rubber-squishy-toys",
 ];
 
 const homepageDescriptions: Record<string, string> = {
+  "custom-toast-waffle-pu-squishy-toys": "Turn your bakery artwork into slow-rising PU foam toys. See the toast and waffle sketches beside the finished shapes. MOQ 500 per shape and color.",
   "custom-crunchy-butter-squishy": "Existing TPR butter-bar mold with moving block filling and crackling sound. Customize colors, print and packaging.",
   "premium-custom-pu-character-figure": "Actual PU sample photo and video. Custom character shapes, colors and packaging. MOQ 500 per shape and color.",
   "ultra-slow-rising-realistic-pu-food-squishy": "Real PU food samples and squeeze video. Customize shape, softness, scent and packaging. MOQ 500 per shape and color.",
@@ -71,10 +71,10 @@ const homepageDescriptions: Record<string, string> = {
   "grape-building-block-clay-squishy": "Grape-shaped TPR shell with clay and petroleum jelly filling. Clear retail boxes and a fruit display tray. Wholesale MOQ 500 per style.",
   "custom-pu-ice-skate-squishy": "Sports-themed PU ice-skate design with sculpted details. Customize colors, size and recovery feel. MOQ 500 per shape and color.",
   "custom-pu-foam-realistic-fruit-squishy": "Realistic PU strawberry reference with a hand-squeeze demonstration. Develop fruit shapes, colors and packaging. MOQ 500 per shape and color.",
-  "cat-soft-rubber-squishy-toys": "Soft rubber kitten styles for gift and novelty assortments. Compare basket and collar designs; confirm material, accessories and minimum quantity for your selected model.",
 };
 
 const homepageTags: Record<string, string> = {
+  "custom-toast-waffle-pu-squishy-toys": "From Your Artwork",
   "custom-crunchy-butter-squishy": "Crunchy TPR",
   "premium-custom-pu-character-figure": "Custom PU Character",
   "ultra-slow-rising-realistic-pu-food-squishy": "Slow-Rise PU Food",
@@ -86,7 +86,6 @@ const homepageTags: Record<string, string> = {
   "grape-building-block-clay-squishy": "Retail Packaging",
   "custom-pu-ice-skate-squishy": "Custom Sports Shape",
   "custom-pu-foam-realistic-fruit-squishy": "Realistic PU Fruit",
-  "cat-soft-rubber-squishy-toys": "Cat Gift Styles",
 };
 
 const sourcingRoutes = [
