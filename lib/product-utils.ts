@@ -29,6 +29,61 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+"custom-toast-waffle-pu-squishy-toys": {
+  "specifications": [
+    {
+      "label": "Material",
+      "value": "Polyurethane (PU) foam with slow-rise recovery; approve the target softness and recovery response on a physical sample"
+    },
+    {
+      "label": "Food designs shown",
+      "value": "Smiling layered toast-sandwich character and round waffle with chocolate-style topping and butter detail"
+    },
+    {
+      "label": "Additional shape references",
+      "value": "Bear and character figures on the multi-view sheet illustrate original artwork development options"
+    },
+    {
+      "label": "Dimensions and weight",
+      "value": "Customized to the approved design; no measured size or weight is supplied for these references"
+    },
+    {
+      "label": "Recovery demonstration",
+      "value": "The original collage shows hand compression. Request an unedited squeeze-and-release video and physical sample for recovery-time approval"
+    },
+    {
+      "label": "Image references",
+      "value": "Three English-localized presentation sheets and one original hand-squeeze collage; confirm final details on the approved sample"
+    },
+    {
+      "label": "Packaging",
+      "value": "Individual bag, retail box or display packaging can be reviewed for the project; packing counts and artwork are quoted separately"
+    }
+  ],
+  "customization": [
+    "Original toast, waffle, cake or character shape",
+    "Target dimensions and foam recovery response",
+    "Custom colors and face artwork",
+    "Logo position and decoration review",
+    "Individual packaging and retail display artwork"
+  ],
+  "useCases": [
+    "Bakery-themed gift and novelty collections",
+    "Private-label food squishy ranges",
+    "Custom character merchandise",
+    "Wholesale toy assortments and promotional projects"
+  ],
+  "buyerBrief": [
+    "Front and side artwork or clear reference images",
+    "Dimensions and quantity for each shape and color; minimum 500 each",
+    "Softness and recovery reference or target squeeze video",
+    "Face details, logo artwork and color references",
+    "Individual pack, retail box or display requirements",
+    "Delivery country, postcode and required arrival date",
+    "Sample approval and destination-market document requirements"
+  ],
+  "packagingAnswer": "Individual bags, retail boxes and display artwork can be reviewed for this custom PU project. No fixed packing specification is shown. Confirm packaging dimensions, units per display, shipping-carton quantity and costs in the quotation."
+},
   "kawaii-smiley-banana-squishy-toys": {
     specifications: [
       { label: "Construction", value: "TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog collection" },
@@ -2047,6 +2102,24 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+"custom-toast-waffle-pu-squishy-toys": [
+  {
+    "question": "Can you make a toast, waffle or cake squishy from my drawing?",
+    "answer": "Yes. Send front and side artwork, target dimensions, colors and quantity per design. We review the PU shape, prepare a 3D design and produce a physical sample for approval before bulk manufacturing."
+  },
+  {
+    "question": "How slowly do these PU squishy toys recover?",
+    "answer": "Slow-rise recovery is part of the requested PU specification, but the photos do not establish a recovery time in seconds. Request an unedited squeeze-and-release video and approve the recovery, softness and surface finish on your sample."
+  },
+  {
+    "question": "Can I split 500 pieces between toast and waffle designs?",
+    "answer": "The MOQ is 500 pieces per shape and per color. One toast design in one colorway plus one waffle design in one colorway starts at 1,000 pieces. Confirm the allocation and packaging with your quotation."
+  },
+  {
+    "question": "What packaging is included?",
+    "answer": "Individual bags, retail boxes and display artwork can be reviewed for this custom PU project. No fixed packing specification is shown. Confirm packaging dimensions, units per display, shipping-carton quantity and costs in the quotation."
+  }
+],
     "kawaii-smiley-banana-squishy-toys": [
       { question: "What makes these kawaii squishy toys suitable for a cute retail assortment?", answer: "The catalog style combines a yellow banana shape, a small expressive face and green tips with clear individual boxes and a matching countertop tray. Review the sample and final packaging for your store's range." },
       { question: "Are these banana squishies PU slow-rising foam toys?", answer: "This catalog style has a TPR outer shell with building block clay and petroleum jelly filling. Evaluate its filled squeeze feel and recovery on a physical sample; no PU foam construction or fixed recovery time is claimed for this item." },

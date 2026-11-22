@@ -48,6 +48,57 @@ function images(slug: string, hero: string): ProductImageSet {
 }
 
 export const products: Product[] = [
+{
+  "slug": "custom-toast-waffle-pu-squishy-toys",
+  "name": "Custom Toast & Waffle PU Squishy Toys",
+  "category": "Custom PU Foam / Food & Character Designs",
+  "tag": "From Your Artwork · Slow-Rising PU",
+  "customMaterial": "PU",
+  "note": "Turn your artwork into custom slow-rising PU squishy toys, with smiling toast-sandwich and waffle designs as the main food-shape references. The toast-style character combines orange bread layers, a white filling and chocolate-colored details; the round waffle has a molded grid, chocolate-style topping and a yellow butter detail. Request your own bread, cake, dessert or character shape, dimensions, colors, face artwork, logo and packaging. The original hand-squeeze collage shows how these references compress; approve softness, recovery response and surface finish on a physical sample. The English presentation images are localized from the supplied references, while the multi-view sheet also illustrates bear and character design directions. MOQ is 500 pieces per shape and per color. Send front and side artwork, target dimensions, quantity per color, delivery country and required arrival date for an OEM quotation. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the agreed project schedule; approval, sample shipment and freight transit are separate. Final size, weight, recovery time and packing are confirmed during development. These are non-edible toys.",
+  "seoTitle": "Custom Toast & Waffle PU Squishy Toys | Slow-Rising OEM",
+  "seoDescription": "Custom toast and waffle PU squishy toys made from your artwork. Slow-rising foam, custom colors, logos and packaging. MOQ 500 per shape and color. Get a quote.",
+  "alt": "English presentation of smiling orange-and-white toast sandwich and round waffle PU squishy toys, including a hand-squeezed toast reference",
+  "keywords": [
+    "custom toast squishy",
+    "custom waffle squishy",
+    "custom PU squishy toys",
+    "slow rising food squishy toys",
+    "custom squishy toys from artwork",
+    "custom cake squishy",
+    "slow rebound foam toys",
+    "food squishy OEM manufacturer"
+  ],
+  "images": {
+    "hero": "/images/products/custom-toast-waffle-pu-squishy-toys/custom-pu-squishy-english.webp"
+  },
+  "gallery": [
+    {
+      "id": "english-hero",
+      "src": "/images/products/custom-toast-waffle-pu-squishy-toys/custom-pu-squishy-english.webp",
+      "label": "Toast and waffle · English presentation"
+    },
+    {
+      "id": "artwork",
+      "src": "/images/products/custom-toast-waffle-pu-squishy-toys/artwork-to-squishy-english.webp",
+      "label": "Artwork to squishy · English presentation"
+    },
+    {
+      "id": "squeeze",
+      "src": "/images/products/custom-toast-waffle-pu-squishy-toys/squeeze-photo-sequence.webp",
+      "label": "Original hand-squeeze photo sequence"
+    },
+    {
+      "id": "shape-views",
+      "src": "/images/products/custom-toast-waffle-pu-squishy-toys/custom-shapes-view-references.webp",
+      "label": "Food and character designs · multi-view references"
+    }
+  ],
+  "lastModified": "2026-11-22",
+  "minimumOrderQuantity": 500,
+  "featured": true,
+  "detailsOnRequest": true,
+  "filterGroup": "squishy"
+},
   {
     slug: "kawaii-smiley-banana-squishy-toys",
     name: "Kawaii Squishy Toys — Smiley Banana",
