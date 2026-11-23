@@ -1925,7 +1925,7 @@ export const buyerGuides: BuyerGuide[] = [
     description:
       "Plan an original blind box squishy collection with design count, assortment ratios, packaging, samples, labeling and quantity per character.",
     eyebrow: "COLLECTION PLANNING",
-    updated: "2026-08-02",
+    updated: "2026-11-23",
     readTime: "7 min read",
     quickAnswer: "A blind box squishy brief should define the collection theme, original character set, quantity per design, assortment ratio, package artwork, identification method, display format and how every variant will be approved before production.",
     keywords: ["blind box squishy manufacturer", "squishy blind box assortment", "custom blind box toy", "blind box quantity ratio", "private label squishy blind box"],
@@ -1941,6 +1941,7 @@ export const buyerGuides: BuyerGuide[] = [
         heading: "Plan design count and assortment ratios together",
         paragraphs: [
           "State the total order quantity, number of designs and quantity per design. Adding characters can reduce the quantity allocated to each mold, color and print setup, which may change MOQ and cost efficiency.",
+          "For example, a 12-pack countertop display with three designs in equal quantities needs four of each design per display. Write that count on the packing sheet if every display must match. A one-third share across the whole order alone can leave individual retailers with an uneven mix.",
           "If a secret or rare design is proposed, define its ratio, identification controls and whether the actual packed distribution is guaranteed or statistically planned. Avoid marketing claims that the packing method cannot support.",
         ],
         checklist: [
@@ -1981,6 +1982,7 @@ export const buyerGuides: BuyerGuide[] = [
       { question: "What packaging is needed for a squishy blind box?", answer: "The system may include inner protection or a blind bag, printed retail box, insert, barcode and warning area, display carton and export case, depending on the product and market." },
     ],
     relatedLinks: [
+      { label: "Compare blind box packaging and check the minimum per PU design", href: "/custom-blind-box-toys-manufacturer" },
       { label: "Dumpling squishy blind box product direction", href: "/products/dumpling-squishy-blind-box" },
       { label: "Trending squishy toy directions", href: "/trending-squishy-toys" },
       { label: "MOQ and cost planning guide", href: "/resources/custom-squishy-toy-moq-cost-guide" },

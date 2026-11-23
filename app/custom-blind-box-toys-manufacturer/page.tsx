@@ -1,81 +1,133 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import SeoLandingPage from "@/components/SeoLandingPage";
 
+const pagePath = "/custom-blind-box-toys-manufacturer";
+const pageTitle = "Custom Blind Box Toy Manufacturer | Squishy Toys & Packaging";
+const description =
+  "Source custom squishy blind boxes from LINHAO Toys. Compare boxes, egg capsules and steamer-style packs, with PU minimums per shape and color and sample approval.";
+const capsuleImage = "/images/products/custom-pu-capsule-blind-box-squishy-series/bear-bread-series.webp";
+const quoteHref = "/contact#contact-inquiry";
+
 export const metadata: Metadata = {
-  title: "Custom Blind Box Toy Manufacturer | OEM Collectible Toys",
-  description:
-    "Develop custom blind box toys and collectible squeeze-toy assortments with character variants, rarity planning, packaging and OEM sampling for retail programs.",
-  alternates: { canonical: "/custom-blind-box-toys-manufacturer" },
-  keywords: [
-    "custom blind box toy manufacturer",
-    "OEM blind box toys",
-    "custom collectible toy supplier",
-    "blind box squishy manufacturer",
-    "private label blind box toys",
-  ],
+  title: pageTitle,
+  description,
+  alternates: { canonical: pagePath },
+  keywords: ["custom blind box toy manufacturer", "OEM blind box toys", "blind box squishy manufacturer", "private label blind box toys", "capsule squishy toys wholesale"],
   openGraph: {
-    title: "Custom Blind Box Toy Manufacturer | OEM Collectible Toys",
-    description: "Plan character variants, assortments, packaging and sampling for custom blind-box toy programs.",
-    url: "/custom-blind-box-toys-manufacturer",
+    title: pageTitle,
+    description,
+    url: pagePath,
     type: "website",
-    images: [{ url: "/images/products/dumpling-squishy-blind-box/hero.png", alt: "Custom blind box squishy toy assortment" }],
+    images: [{ url: capsuleImage, alt: "Bear bread squishy designs with egg capsules and a matching counter display" }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Custom Blind Box Toy Manufacturer | OEM Collectible Toys",
-    description: "Custom collectible and blind-box squeeze-toy programs for retail and private-label buyers.",
-    images: ["/images/products/dumpling-squishy-blind-box/hero.png"],
-  },
+  twitter: { card: "summary_large_image", title: pageTitle, description, images: [capsuleImage] },
 };
+
+const packagingFormats = [
+  {
+    title: "Individual blind box",
+    description: "A shopper opens one branded box to reveal a toy. The toast collection illustrates three possible designs. Choose the box dimensions, artwork and quantity of each variant for your quote.",
+    label: "View toast design concepts",
+    href: "/products/custom-pu-toast-squishy-blind-box",
+  },
+  {
+    title: "Egg capsule and counter display",
+    description: "A shopper picks a capsule from a display tray. The bear bread, fruit and ocean references show this format. Specify the capsule size and number per tray. For vending, include your machine’s capsule diameter.",
+    label: "View capsule and display references",
+    href: "/products/custom-pu-capsule-blind-box-squishy-series",
+  },
+  {
+    title: "Steamer-style presentation pack",
+    description: "For a dumpling collection, decide whether shoppers receive one surprise toy or a set in a steamer-style pack. Specify the toy count, how the contents are concealed and where your branding goes.",
+    label: "View dumpling designs and sample video",
+    href: "/products/dumpling-squishy-blind-box",
+  },
+];
+
+function PackagingComparison() {
+  return (
+    <section aria-labelledby="packaging-formats" className="bg-white py-14 sm:py-20">
+      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+        <h2 id="packaging-formats" className="max-w-3xl text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
+          Which pack will your customer buy?
+        </h2>
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
+          {packagingFormats.map((format) => (
+            <article key={format.href} className="rounded-2xl border border-slate-200 p-6">
+              <h3 className="text-xl font-black text-slate-950">{format.title}</h3>
+              <p className="mt-3 leading-7 text-slate-700">{format.description}</p>
+              <Link href={format.href} className="mt-5 inline-block font-bold text-blue-700 underline underline-offset-4">{format.label}</Link>
+            </article>
+          ))}
+        </div>
+        <p className="mt-6 max-w-3xl leading-7 text-slate-700">
+          For a packing quote, give three counts separately: toys per retail pack, retail packs per display and displays per shipping carton.
+          We confirm the counts and carton dimensions with your selected packaging.
+        </p>
+      </div>
+    </section>
+  );
+}
 
 export default function Page() {
   return (
     <SeoLandingPage
-      path="/custom-blind-box-toys-manufacturer"
+      path={pagePath}
       eyebrow="CUSTOM BLIND BOX TOY MANUFACTURER"
-      title="Custom blind box toys for collectible retail programs."
-      introduction="Turn original characters, food themes and tactile toy concepts into blind-box assortments with planned variants, packaging and OEM sampling. LINHAO helps buyers align product design, assortment structure, retail presentation and production control before launch."
-      buyerNote="Blind-box programs work best when the product, variant count, quantity per design, packout and claim strategy are discussed together. Final costs, MOQ, production timing and testing depend on the approved collection and destination market."
-      productSlugs={["custom-pu-toast-squishy-blind-box", "dumpling-squishy-blind-box", "pu-slow-rise-animal-keychain", "capybara-squishy-assortment", "mini-animal-mix", "custom-pu-fruit-animal-figures"]}
-      lastReviewed="2026-09-25"
+      title="Custom squishy blind box toys for retail collections"
+      introduction="LINHAO Toys develops squishy blind box collections from your character or food artwork. For custom PU foam, the minimum is 500 pieces per shape and color. Two shapes in one colorway each start at 1,000 toys."
+      buyerNote="For custom PU projects, allow 12–15 days for sampling and 25–30 days for bulk production. Build sample shipping, your approval and freight transit into your launch schedule. Packaging quantities and timing are confirmed in your quotation."
+      quoteHref={quoteHref}
+      quoteLabel="Request a blind box quotation"
+      browseLabel="Browse collectible toy designs"
+      beforeProducts={<PackagingComparison />}
+      productSlugs={["custom-pu-capsule-blind-box-squishy-series", "dumpling-squishy-blind-box", "custom-pu-toast-squishy-blind-box", "pu-slow-rise-animal-keychain", "capybara-squishy-assortment", "mini-animal-mix", "custom-pu-fruit-animal-figures"]}
+      preserveProductOrder
+      cardDescriptions={{
+        "custom-pu-capsule-blind-box-squishy-series": "Bear bread, fruit and ocean themes in egg-shaped capsules. Compare capsule wraps and matching countertop displays.",
+        "dumpling-squishy-blind-box": "Compare dumpling face concepts and a squeeze video of a reference sample with a different face. Choose individual boxes or a steamer-style pack.",
+        "custom-pu-toast-squishy-blind-box": "Honey Butter, Strawberry Cream and Matcha toast design concepts. Choose the variants and box artwork for sampling.",
+      }}
+      productEyebrow="COLLECTIBLE SQUISHY DESIGNS"
+      productHeading="Choose a toy design for your collection"
+      productDescription="Explore food shapes, capsule characters and animal keychains. Include the design link with your quantity and packaging brief."
+      lastReviewed="2026-11-23"
       serviceType="Custom blind box and collectible toy OEM manufacturing"
-      productHeading="Collectible toy directions for blind-box planning."
-      productDescription="Review character, food, keychain and small-figure routes, then define your collection鈥檚 variants, rarity mix, tactile features and retail packaging."
       capabilities={[
-        { title: "Character Development", text: "Review original characters, licensed artwork provided by the buyer, food themes and collectible poses for production feasibility." },
-        { title: "Variant Planning", text: "Define the number of standard and special variants, visual differences and quantity allocation per design before quotation." },
-        { title: "Tactile Features", text: "Specify squeeze feel, surface effect, accessories and other physical details against a sample rather than a product render alone." },
-        { title: "Blind-Box Packaging", text: "Plan individual concealment packs, outer boxes, display trays, inserts, barcode areas and collection information." },
-        { title: "Assortment Control", text: "Keep approved colorways, artwork, packout and quantity ratios aligned through sample approval and production checks." },
-        { title: "Launch Readiness", text: "Review market, age grade, labeling, claims and applicable product documentation with the finished configuration." },
+        { title: "Character development", text: "Send original or licensed artwork, including front and side views. Mark the facial features and colors that must carry through to the sample." },
+        { title: "Variant planning", text: "List each shape and colorway on its own line with the order quantity. Identify any rare variants before the assortment is priced." },
+        { title: "Squeeze and finish", text: "Approve the feel, recovery and painted details on a physical sample. For a keychain, check its attachment and fit inside the intended pack." },
+        { title: "Retail packaging", text: "Supply the box or wrap artwork, barcode area and any insert copy. Approve the toy in its finished retail pack." },
+        { title: "Assortment packing", text: "State whether you want a fixed mix per display or a randomized assortment. Confirm the packing method with the factory." },
+        { title: "Market requirements", text: "Identify the destination and age grade so labeling and applicable testing can be reviewed for the finished toy and packaging." },
       ]}
       process={[
-        { title: "Collection Brief", text: "Share character assets, buyer-owned rights information, variant count, retail channel and commercial goal." },
-        { title: "Assortment & Quote", text: "Align product route, quantity per variant, packaging structure, sample scope and realistic quantity tiers." },
-        { title: "Sample the Program", text: "Approve forms, colorways, tactile details, print, packout and display presentation against one collection brief." },
-        { title: "Production Control", text: "Use the approved collection specification to manage variant, packaging and shipment preparation." },
+        { title: "Share your brief", text: "Send design references, the quantity of each variant, your retail format and the required arrival date." },
+        { title: "Review the quote", text: "Confirm toy and packaging quantities, development costs, freight assumptions and the sample scope." },
+        { title: "Approve the samples", text: "Check the toy, decoration, packaging fit and display layout before signing off on bulk production." },
+        { title: "Confirm the packing plan", text: "Record the variant allocation and carton markings against the approved sample and packing instructions." },
       ]}
       buyerChecklist={[
-        "Character artwork, style guide or annotated visual references",
-        "Number of variants and intended quantity per variant",
-        "Desired rarity or assortment logic, if applicable",
-        "Target size, material feel, accessories and decoration details",
-        "Blind-pack, display-tray, insert, barcode and warning requirements",
-        "Retail market, age grade, total quantity and requested launch date",
+        "Artwork or a product reference for each character or food shape",
+        "Target toy dimensions and squeeze feel",
+        "Quantity for each shape and color, including any rare variant",
+        "Box, capsule or presentation pack and units per display",
+        "Fixed or random assortment and units per shipping carton",
+        "Destination, age grade and required arrival date",
       ]}
       relatedPages={[
-        { title: "Blind Box Assortment Guide", text: "Plan variants, quantity allocation, packaging and approval steps before building the collection.", href: "/resources/blind-box-squishy-assortment-planning-guide" },
-        { title: "Custom Squishy Manufacturing", text: "Review mold, sampling, private-label packaging and sample-to-production control.", href: "/custom-squishy-toy-manufacturer" },
-        { title: "MOQ & Cost Planning", text: "Understand why quantity per design and packaging minimums affect the commercial plan.", href: "/resources/custom-squishy-toy-moq-cost-guide" },
-        { title: "Request Collection Review", text: "Share your character direction and target quantity for a practical next-step discussion.", href: "/contact" },
+        { title: "Blind Box Assortment Guide", text: "Plan variants, quantity allocation and sample approval for a collectible range.", href: "/resources/blind-box-squishy-assortment-planning-guide" },
+        { title: "Custom Squishy Manufacturing", text: "Review custom shapes, mold development and physical sampling.", href: "/custom-squishy-toy-manufacturer" },
+        { title: "MOQ & Cost Planning", text: "Compare quantity per design, packaging minimums and development costs.", href: "/resources/custom-squishy-toy-moq-cost-guide" },
+        { title: "Request Collection Review", text: "Send the quantity per variant, delivery country and launch date for a quote.", href: quoteHref },
       ]}
       faqs={[
-        { question: "Can you produce a blind box from our own character artwork?", answer: "Buyer-provided character artwork can be reviewed for a practical product, decoration and sampling route. The buyer remains responsible for rights to the artwork and brand assets supplied." },
-        { question: "How many designs should a blind-box collection include?", answer: "There is no universal number. Start with the retail concept, quantity per design, packaging and development budget, then compare a manageable assortment before adding variants." },
-        { question: "Can rarity tiers be included in a custom blind-box program?", answer: "Variant and packout planning can be discussed in the brief. Document the intended assortment and quantity allocation clearly so sampling, production and packing follow the same approved plan." },
-        { question: "What affects the MOQ for blind box toys?", answer: "Product development, material, number of variants, quantity per design, decoration, concealment packaging, display trays and total volume all affect the practical MOQ." },
+        { question: "Can I split 500 custom PU toys across two designs?", answer: "Each PU shape and colorway starts at 500 pieces. Two shapes in one colorway each start at 1,000 toys. One shape ordered in two colorways also starts at 1,000. Packaging minimums are quoted for the selected format." },
+        { question: "Can I order a rare character for a mystery collection?", answer: "Send the quantity of the rare variant and the planned total. For example, a 5% rare variant in a run of 2,000 toys amounts to 100 pieces. If it requires its own PU shape or colorway, that allocation falls below the 500-piece minimum. Revise the variant quantities or collection size before approving the mix." },
+        { question: "Can you use our own character artwork?", answer: "Yes. Send artwork you own or have permission to use, with the target dimensions and colors. We review the design and prepare a physical sample for approval." },
+        { question: "Will a capsule fit our vending machine?", answer: "Share the machine’s capsule diameter specification before sampling. Confirm that the toy fits the closed capsule, then test the filled capsule in the intended machine." },
       ]}
     />
   );
 }
-

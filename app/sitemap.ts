@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact": "2026-11-19",
     "/custom-stress-ball-manufacturer": "2026-11-19",
     "/ai-sourcing-profile": "2026-11-19",
+    "/custom-blind-box-toys-manufacturer": "2026-11-23",
     "/slow-rising-squishy-wholesale": "2026-11-18",
     "": "2026-11-22",
     "/resources": "2026-11-19",
