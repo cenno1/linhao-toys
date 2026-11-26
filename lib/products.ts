@@ -48,6 +48,36 @@ function images(slug: string, hero: string): ProductImageSet {
 }
 
 export const products: Product[] = [
+  {
+    "slug": "custom-jumbo-cookie-squishy-pillow",
+    "name": "Custom Jumbo Cookie Squishy Pillow",
+    "category": "Food Squishy / Novelty Cushions",
+    "tag": "Jumbo Size · Slow Rise",
+    "note": "This oversized, slow-rising cookie squishy doubles as a novelty throw pillow or back cushion. The round biscuit has a golden-orange, crinkled surface with raised candy-colored dots, bright eyes and a small smile. For a custom order, send your target diameter and thickness, preferred candy colors and quantity. We can review the shape, squeeze feel and packing with you before sampling.",
+    "seoTitle": "Custom Jumbo Cookie Squishy Pillow | Slow-Rising Cushion",
+    "seoDescription": "Order a custom jumbo cookie squishy pillow with a smiling face and candy dots. Share your target size, colors and quantity for a wholesale cushion quote.",
+    "alt": "Round orange cookie squishy pillow with raised multicolored candy dots, black eyes with white highlights and pink cheeks",
+    "keywords": [
+      "jumbo cookie squishy",
+      "cookie squishy pillow",
+      "slow rising squishy cushion",
+      "custom biscuit cushion",
+      "wholesale cookie shaped pillow"
+    ],
+    "images": {
+      "hero": "/images/products/custom-jumbo-cookie-squishy-pillow/candy-dot-cookie.jpg"
+    },
+    "gallery": [
+      {
+        "id": "cookie-pillow",
+        "src": "/images/products/custom-jumbo-cookie-squishy-pillow/candy-dot-cookie.jpg",
+        "label": "Candy-dot cookie cushion"
+      }
+    ],
+    "lastModified": "2026-11-27",
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
 {
   "slug": "custom-toast-waffle-pu-squishy-toys",
   "name": "Custom Toast & Waffle PU Squishy Toys",

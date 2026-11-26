@@ -29,6 +29,40 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-jumbo-cookie-squishy-pillow": {
+    "specifications": [
+      {
+        "label": "Shape",
+        "value": "Round, oversized cookie with a textured biscuit surface and raised candy dots"
+      },
+      {
+        "label": "Format",
+        "value": "Slow-rising squeeze toy in a throw-pillow or back-cushion format"
+      },
+      {
+        "label": "Size and construction",
+        "value": "Specify your target diameter and thickness. Confirm the final dimensions, material and weight with the quotation."
+      }
+    ],
+    "customization": [
+      "Target pillow diameter and thickness",
+      "Candy-dot colors and face artwork to review",
+      "Preferred softness and recovery feel for sampling",
+      "Retail packing and artwork requirements"
+    ],
+    "useCases": [
+      "Bakery-themed gift collections",
+      "Novelty throw pillows",
+      "Food-shaped squishy toy ranges"
+    ],
+    "buyerBrief": [
+      "Target diameter, thickness and quantity per design",
+      "Face artwork, candy colors and any branding",
+      "A sample or video showing the squeeze feel you want",
+      "Retail pack, destination postcode and required arrival date"
+    ],
+    "packagingAnswer": "Send your target cushion dimensions and preferred retail pack. We confirm the packed dimensions, pieces per shipping carton and carton weight with the quotation."
+  },
 "custom-toast-waffle-pu-squishy-toys": {
   "specifications": [
     {
@@ -2102,6 +2136,24 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-jumbo-cookie-squishy-pillow": [
+      {
+        "question": "Which measurements should I send for a jumbo cookie cushion?",
+        "answer": "Measure the widest point across the cookie face and the thickness from front to back with the cushion resting uncompressed. Send both dimensions with the units so we can review the size and packing."
+      },
+      {
+        "question": "Can I specify how slowly the cookie pillow rises?",
+        "answer": "Send a reference sample or a squeeze-and-release video showing the feel you want. Approve the recovery and softness on a sample at your chosen size."
+      },
+      {
+        "question": "How many cookie cushions can I order for a custom project?",
+        "answer": "Our usual factory minimum is 500 pieces. Send your quantity per design and color so we can confirm the minimum for your cushion size, construction and retail pack."
+      },
+      {
+        "question": "What packing information can I request for freight planning?",
+        "answer": "Send your target cushion dimensions and preferred retail pack. We confirm the packed dimensions, pieces per shipping carton and carton weight with the quotation."
+      }
+    ],
 "custom-toast-waffle-pu-squishy-toys": [
   {
     "question": "Can you make a toast, waffle or cake squishy from my drawing?",

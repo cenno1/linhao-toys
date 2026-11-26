@@ -85,3 +85,10 @@ footer p{color:#b7c5db}
   .v7-hero-bg-fallback{filter:none}
   .v7-hero-overlay{background:linear-gradient(110deg,rgba(11,29,67,.97) 34%,rgba(11,29,67,.62) 100%)}
 }
+
+/* Frame the cookie in its portrait sample photo. */
+img[src*="custom-jumbo-cookie-squishy-pillow"] {
+  object-view-box: inset(29% 0 11%);
+  object-fit: contain;
+  object-position: center 64%;
+}
