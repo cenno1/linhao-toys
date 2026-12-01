@@ -5,12 +5,15 @@ export type BuyerGuide = {
   description: string;
   eyebrow: string;
   updated: string;
+  published?: string;
+  editorialNote?: string;
   readTime: string;
   quickAnswer: string;
   keywords: string[];
   sections: Array<{
     heading: string;
     paragraphs: string[];
+    figure?: { image: string; alt: string; caption: string; href: string; linkLabel: string };
     checklist?: string[];
     sources?: Array<{ label: string; href: string }>;
     table?: { columns: string[]; rows: string[][] };
@@ -21,6 +24,206 @@ export type BuyerGuide = {
 };
 
 export const buyerGuides: BuyerGuide[] = [
+{
+  "slug": "butter-squishy-crunchy-tpr-or-slow-rising-pu",
+  "title": "Buying a Butter Squishy? Choose Between Crunchy TPR and Slow-Rising PU",
+  "seoTitle": "Crunchy or Slow-Rising? Choosing a Custom Butter Squishy",
+  "description": "Compare two butter-stick squishies from LINHAO's catalog. See how moving blocks and slow-rising PU change the sample you order and the words you put on the pack.",
+  "eyebrow": "FOOD SQUISHY DESIGN",
+  "updated": "2026-12-01",
+  "readTime": "4 min read",
+  "quickAnswer": "Choose the block-filled TPR butter bar if the shopper should hear a crackle as they squeeze. Choose the PU butter stick if the appeal is watching the dent rise after they let go. Ask for the specific butter sample that delivers that effect. Both catalog photos use almost the same butter-label artwork.",
+  "keywords": [
+    "custom butter squishy",
+    "slow rising butter squishy",
+    "PU butter stick squishy",
+    "crunchy TPR butter bar"
+  ],
+  "sections": [
+    {
+      "heading": "What should someone do with the butter bar?",
+      "paragraphs": [
+        "Look at the long face of the yellow butter stick below. It reads “SALTED,” “4 oz.” and “BUTTER” in green. On the pink and mint sticks farther down the page, there is much the same lettering in blue. A buyer could send either picture to a factory with the instruction “make our butter squishy in yellow.” The supplier could see where the logo belongs. A question about the toy itself would still be open.",
+        "Picture the few seconds when a shopper tries it. If you want them to press again to hear the filling crackle, start with the block-filled bar. If you want them to take their hand away and watch the indentation gradually disappear, start with the PU food series. That small distinction determines which sample belongs on the buying desk, what to film for the product listing and what the copywriter can say on the box."
+      ]
+    },
+    {
+      "heading": "The yellow PU stick is a reference for shape and recovery",
+      "paragraphs": [
+        "The yellow stick comes from LINHAO's slow-rising PU food collection. The long uninterrupted top gives the butter lettering a broad face. Look closely at the corners in the photograph. They curve gently, so artwork that extends right up to a corner may read differently from the same artwork on a flat proof. Mark the face you want shoppers to see first and put the lettering on a drawing of that face.",
+        "Ask to see the yellow butter style itself pressed and released, with its long edge visible until the dent has risen. The food collection also includes a bun and a strawberry. A clip of one of those shapes can help you describe a feel you like. If you plan to put a recovery time on a butter-stick listing, measure the approved butter sample under agreed conditions. The photograph establishes the appearance only."
+      ],
+      "figure": {
+        "image": "/images/products/ultra-slow-rising-realistic-pu-food-squishy/butter-stick.jpg",
+        "alt": "Yellow rectangular butter-stick squishy with green SALTED, BUTTER and 4 oz. lettering on its upper face",
+        "caption": "Butter-stick style in LINHAO's PU food collection. The green lettering sits along the long face. The printed weight belongs to the butter-label artwork.",
+        "href": "/products/ultra-slow-rising-realistic-pu-food-squishy",
+        "linkLabel": "See the butter stick in the PU food collection"
+      }
+    },
+    {
+      "heading": "The pastel TPR bar has moving pieces inside",
+      "paragraphs": [
+        "The pink and mint bars use a TPR exterior with a building-block filling. The pieces move when the bar is squeezed and produce its crackling effect. The photo shows the color choices and lettering particularly well. Open the demonstration on the product page for the feature that a still photograph cannot convey.",
+        "If your designer likes the mint bar but wants a taller, shorter silhouette, establish that early. LINHAO offers TPR projects on existing molds. Ask for the dimensions of the available bar before adapting a logo or commissioning a box dieline. Colors, printing and the proposed internal pieces can be reviewed for that mold. For an original butter shape in PU, send the intended dimensions with the drawing so the factory can review the new shape separately."
+      ],
+      "figure": {
+        "image": "/images/products/custom-crunchy-butter-squishy/hero.png",
+        "alt": "Pink and mint butter-bar squishies stacked together with dark blue butter-label printing",
+        "caption": "Pastel versions of the block-filled TPR design. The product page includes a squeeze demonstration of the block-filled design.",
+        "href": "/products/custom-crunchy-butter-squishy",
+        "linkLabel": "See the crunchy butter bar and its squeeze demonstration"
+      }
+    },
+    {
+      "heading": "Give each sample a name the retailer can use",
+      "paragraphs": [
+        "A shop stocking both styles can use the same family name and illustration. Give each style a second line that says what to do with it. “Slow-rising butter stick — press, release and watch” directs attention to the PU version's return. “Crunchy butter bar — squeeze to hear the blocks” describes the TPR version. Try the wording with each approved sample in hand before sending the packaging to print.",
+        "Keep that distinction on purchase orders too. A line for “mint butter, blue print” leaves the construction open if the assortment changes next season. Record the material, the feature you approved, the artwork revision and the sample reference alongside the color. Use the same reference on the photo folder and the carton list so the retailer receives the matching product images."
+      ]
+    },
+    {
+      "heading": "What to send for a comparable quote",
+      "paragraphs": [
+        "Send one marked-up picture for each version you are considering. Specify the quantity for that version, the desired bar dimensions, the print face and the pack format. Describe the hand interaction in a sentence. For example, “The video for our listing should show the thumbprint filling back in after release” tells the supplier which PU sample you want to see. For the other version, ask for the available block-filled butter mold and its demonstration.",
+        "Request a separate quote line for each construction and color. Ask the factory to identify the sample on which that line is based, then confirm the unit weight and packed dimensions for freight. The “4 oz.” or “113 g” printed on these photographed toys is decorative butter artwork. Copying it into a logistics sheet would turn a graphic detail into an invented shipping weight."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I choose the construction by color?",
+      "answer": "Use the product reference and sample ID. Yellow appears on the photographed PU stick, while pink and mint appear on the block-filled design. Body color can be part of a custom brief for either project."
+    },
+    {
+      "question": "Which sample should a buyer request first?",
+      "answer": "Request the block-filled butter bar when the retail description promises crackling during a squeeze. For a watch-it-rise display, request the PU butter stick and review its recovery in profile."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Check the sound of a crunchy butter sample",
+      "href": "/resources/crunchy-butter-squishy-wholesale-sound-sample-guide"
+    },
+    {
+      "label": "Agree on a slow-rise recovery test",
+      "href": "/resources/slow-rising-squishy-recovery-time-specification-guide"
+    },
+    {
+      "label": "Ask LINHAO for a butter squishy sample quote",
+      "href": "/contact"
+    }
+  ],
+  "published": "2026-12-01",
+  "editorialNote": "Prepared by LINHAO Toys using our product photographs and listed manufacturing options. The sample checks below are steps for your project approval."
+},
+{
+  "slug": "custom-tpr-squishy-moving-logo-inserts",
+  "title": "Will the Logo Stay Facing Forward? Designing Moving Inserts for a Clear Squishy",
+  "seoTitle": "Moving Logo Inserts for Custom TPR Squishies | Buyer Guide",
+  "description": "See how to brief and approve moving logo inserts in a translucent TPR squishy, from front and reverse artwork to an uncut squeeze video and a shelf check.",
+  "eyebrow": "BRANDED SQUISHY DESIGN",
+  "updated": "2026-12-01",
+  "readTime": "5 min read",
+  "quickAnswer": "A loose logo insert can turn, tilt or disappear behind another piece when someone squeezes the toy. If a shopper needs to read the brand name before picking up the box, give the name a fixed place on the carton. Use the moving pieces for an icon or short mark the shopper can discover by turning the cube. Approve both views on a sample.",
+  "keywords": [
+    "custom TPR squishy with logo inserts",
+    "moving logo inserts for squishy toys",
+    "branded squishy cube",
+    "custom squishy with internal pieces"
+  ],
+  "sections": [
+    {
+      "heading": "Decide what the shopper should see first",
+      "paragraphs": [
+        "The purple LINHAO reference shows two views of the same design. Inside the pink window box, the shopper sees the cube through an opening. Out of the box, pale pieces with pink centers show through the tinted body at several angles. The pale border makes each pink mark easy to pick out in this photograph. Picture a word in place of the pink mark. Would a shopper still recognize it sideways or upside down?",
+        "Sketch the shelf view and the in-hand view on separate sheets. For a store launch, the shelf sketch might put the product name above the window. The in-hand sketch could show a small emblem appearing as the cube turns. Send both sketches so the factory understands what should remain legible and what is free to move."
+      ],
+      "figure": {
+        "image": "/images/products/custom-tpr-squishy-brand-inserts/hero.webp",
+        "alt": "Purple translucent squishy cube with pale pink-centered inserts beside a matching window box",
+        "caption": "The window frames one side of the cube. Compare how much of each piece shows through that opening and how much shows in the loose reference beside it.",
+        "href": "/products/custom-tpr-squishy-brand-inserts",
+        "linkLabel": "View the cube and window-box reference"
+      }
+    },
+    {
+      "heading": "Draw the front, the reverse and the edge",
+      "paragraphs": [
+        "For a flat piece, mark the top edge on the artwork and supply a separate reverse view. Turn a paper cutout over, rotate it halfway, then hold it edge-on. A letter can look like a different character after rotation. A transparent piece with artwork on one face can show the word backwards from behind. An opaque piece may present a blank back. Mark which of those appearances your brand can accept before asking for a sample."
+      ],
+      "table": {
+        "columns": [
+          "Artwork choice",
+          "Question for the sample review"
+        ],
+        "rows": [
+          [
+            "Icon cut to its outline",
+            "Can someone recognize the silhouette after a quarter turn?"
+          ],
+          [
+            "Word on a flat insert",
+            "What can the viewer read from the reverse, and how does the edge look?"
+          ],
+          [
+            "Mark on a block",
+            "Which faces carry artwork, and which can be visible without a mark?"
+          ]
+        ]
+      },
+      "figure": {
+        "image": "/images/products/custom-tpr-squishy-brand-inserts/detail.webp",
+        "alt": "Close view of pale inserts with pink centers at different angles inside the purple cube",
+        "caption": "Each pink center has a slightly different orientation. Use this close view to decide which details in your own mark still matter when it turns.",
+        "href": "/products/custom-tpr-squishy-brand-inserts",
+        "linkLabel": "See the internal insert detail"
+      }
+    },
+    {
+      "heading": "Check the image and the squeeze together",
+      "paragraphs": [
+        "A larger insert gives fine artwork more room. It can also hide a second piece in the front view. Adding more pieces changes what the buyer sees during a squeeze and may change what a hand feels through the wall. If both layout and feel are under review, ask for two candidate samples that differ in one respect, such as insert count. Keep the artwork, tint and cube size the same so the buyer can identify the difference.",
+        "View each sample against plain white card, then against the actual printed carton behind the window. Turn it from straight ahead to a three-quarter view. Ask the reviewer to say which marks they recognize, where two pieces overlap and whether they feel a distinct edge or lump during ordinary handling. Record their observations under the corresponding sample ID."
+      ]
+    },
+    {
+      "heading": "Request one continuous sample video",
+      "paragraphs": [
+        "Start with the sample ID in frame and the closed box upright. Remove the cube, turn it slowly to show two adjacent sides, squeeze and release it, then set it down without arranging the inserts. Let the camera show where the pieces come to rest. A final view through the box window answers a different question from the close-up of the bare cube.",
+        "At each point, note whether the full mark, a partial mark, its reverse or its edge is visible. If one face shows a reversed word, mark that frame and decide whether to revise the artwork or accept it. A video records the movement of that sample during that sequence. Keep the physical sample for the hand-feel decision."
+      ]
+    },
+    {
+      "heading": "Give the factory an approval it can reproduce",
+      "paragraphs": [
+        "Send the insert artwork revision, drawings of both faces, preferred cube tint, box artwork and sample ID together. Name the person approving the hand feel and the person approving the brand appearance. If either reviewer asks for a change, describe the view or action that revealed the problem. “The reverse word reads backwards when the cube turns left” is specific enough to guide a revision."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I request our full company name on every moving insert?",
+      "answer": "Supply the full name at the proposed artwork size and a shorter alternative. Compare them through the selected cube tint and the packed window. If the full name needs to stay upright on the shelf, reserve room for it on the carton."
+    },
+    {
+      "question": "What belongs in the first quotation request?",
+      "answer": "Include the intended quantity, target market, cube size, insert shape and count, front and reverse artwork, and a sketch of the window box. Flag any feature that needs a sample comparison so the factory can quote that work."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Explore the custom TPR cube with branded inserts",
+      "href": "/products/custom-tpr-squishy-brand-inserts"
+    },
+    {
+      "label": "Plan a fixed logo on printed retail packaging",
+      "href": "/resources/custom-squishy-toy-logo-printing-packaging-guide"
+    }
+  ],
+  "published": "2026-12-01",
+  "editorialNote": "Prepared by LINHAO Toys using our product photographs and listed manufacturing options. The sample checks below are steps for your project approval."
+},
 {
   "slug": "squishy-toy-retail-display-tester-stock-guide",
   "title": "Squishy Toy Retail Displays: Testers, Sealed Stock and Reorders",

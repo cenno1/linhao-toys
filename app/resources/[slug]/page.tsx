@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guide = getBuyerGuide((await params).slug);
   if (!guide) return {};
   const title = guide.seoTitle ?? guide.title;
+  const cover = guide.caseStudy ?? guide.sections.find((section) => section.figure)?.figure;
   return {
     title,
     description: guide.description,
@@ -28,14 +29,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: guide.description,
       type: "article",
       url: `/resources/${guide.slug}`,
+      publishedTime: guide.published,
       modifiedTime: guide.updated,
-      images: [{ url: guide.caseStudy?.image ?? DEFAULT_OG_IMAGE, alt: `${guide.title} by ${SITE_NAME}` }],
+      images: [{ url: cover?.image ?? DEFAULT_OG_IMAGE, alt: `${guide.title} by ${SITE_NAME}` }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: guide.description,
-      images: [guide.caseStudy?.image ?? DEFAULT_OG_IMAGE],
+      images: [cover?.image ?? DEFAULT_OG_IMAGE],
     },
   };
 }
@@ -45,15 +47,17 @@ export default async function GuidePage({ params }: Props) {
   if (!guide) notFound();
 
   const url = absoluteUrl(`/resources/${guide.slug}`);
+  const cover = guide.caseStudy ?? guide.sections.find((section) => section.figure)?.figure;
   const jsonLd = [
     {
       "@context": "https://schema.org",
       "@type": "Article",
       headline: guide.title,
       description: guide.description,
+      datePublished: guide.published,
       dateModified: guide.updated,
       mainEntityOfPage: url,
-      image: absoluteUrl(guide.caseStudy?.image ?? DEFAULT_OG_IMAGE),
+      image: absoluteUrl(cover?.image ?? DEFAULT_OG_IMAGE),
       keywords: guide.keywords.join(", "),
       about: guide.keywords,
       citation: guide.sections.flatMap((section) => section.sources?.map((source) => source.href) ?? []),
@@ -109,6 +113,12 @@ export default async function GuidePage({ params }: Props) {
             <p className="text-xs font-black uppercase tracking-[0.18em] text-blue-600">Quick answer</p>
             <p className="mt-4 text-lg font-bold leading-8 text-slate-800">{guide.quickAnswer}</p>
           </section>
+          {guide.editorialNote && (
+            <div className="mb-10 text-sm leading-7 text-slate-600">
+              <p>By <Link href="/about" className="font-bold text-blue-700 underline underline-offset-4">LINHAO Toys</Link></p>
+              <p>{guide.editorialNote}</p>
+            </div>
+          )}
           {guide.caseStudy && (
             <figure className="mb-14 overflow-hidden rounded-3xl border border-slate-200">
               <Link href={guide.caseStudy.href}>
@@ -126,6 +136,16 @@ export default async function GuidePage({ params }: Props) {
                     <p key={paragraph} className="text-base leading-8 text-slate-600">{paragraph}</p>
                   ))}
                 </div>
+                {section.figure && (
+                  <figure className="mt-8 overflow-hidden rounded-3xl border border-slate-200">
+                    <Link href={section.figure.href}>
+                      <Image src={section.figure.image} alt={section.figure.alt} width={1200} height={1200} sizes="(min-width: 896px) 848px, 100vw" className="max-h-[560px] w-full object-contain bg-slate-50" />
+                    </Link>
+                    <figcaption className="p-6 text-sm leading-7 text-slate-600">
+                      {section.figure.caption} <Link href={section.figure.href} className="font-bold text-blue-700 underline underline-offset-4">{section.figure.linkLabel}</Link>
+                    </figcaption>
+                  </figure>
+                )}
                 {section.sources && (
                   <div className="mt-5 space-y-2 text-sm leading-6 text-slate-600">
                     <p className="font-bold">Discussion sources</p>

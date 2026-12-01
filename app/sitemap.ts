@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/custom-blind-box-toys-manufacturer": "2026-11-23",
     "/slow-rising-squishy-wholesale": "2026-11-18",
     "": "2026-11-22",
-    "/resources": "2026-11-19",
+    "/resources": "2026-12-01",
     "/custom-pu-squishy-manufacturer": "2026-10-25",
     "/custom-pu-squishy-case-studies": "2026-11-08",
     "/custom-pu-squishy-case-studies/soft-foam-sampling": "2026-11-08",
