@@ -42,6 +42,10 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       {
         "label": "Size and construction",
         "value": "Specify your target diameter and thickness. Confirm the final dimensions, material and weight with the quotation."
+      },
+      {
+        "label": "Wholesale comparison",
+        "value": "Quote the uncompressed toy size and the individually packed size separately. Confirm units per outer carton, carton dimensions and gross weight for freight."
       }
     ],
     "customization": [
@@ -56,12 +60,13 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       "Food-shaped squishy toy ranges"
     ],
     "buyerBrief": [
-      "Target diameter, thickness and quantity per design",
-      "Face artwork, candy colors and any branding",
-      "A sample or video showing the squeeze feel you want",
-      "Retail pack, destination postcode and required arrival date"
+      "Target uncompressed diameter and front-to-back thickness, with units",
+      "Quantity for each design and color; request comparable quantity options",
+      "Face artwork, candy-dot colors and a sample or video for the intended squeeze feel",
+      "Individual retail pack plus any shelf or display size limit",
+      "Destination postcode and required arrival date; request packed dimensions and carton details"
     ],
-    "packagingAnswer": "Send your target cushion dimensions and preferred retail pack. We confirm the packed dimensions, pieces per shipping carton and carton weight with the quotation."
+    "packagingAnswer": "Request the individually packed dimensions, units per outer carton, outer-carton dimensions and gross weight for each cushion size. If space-saving packing is proposed, ask to inspect a sample after unpacking before approving it."
   },
 "custom-toast-waffle-pu-squishy-toys": {
   "specifications": [
@@ -361,6 +366,10 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       "value": "Target length, wingspan, height and unit weight confirmed during sampling"
     },
     {
+      "label": "Logo placement review",
+      "value": "Mark the intended logo on a top, side or underside view. The usable artwork area is checked against the chosen aircraft shape and dimensions."
+    },
+    {
       "label": "Construction review",
       "value": "Review wing and tail attachment, surface finish and decoration on the approved sample"
     },
@@ -382,11 +391,11 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     "Novelty and transport-themed gift assortments"
   ],
   "buyerBrief": [
-    "Aircraft reference or authorized original drawings",
-    "Target length, wingspan and desired foam feel",
-    "Quantity per shape and color",
-    "Logo artwork and packaging requirements",
-    "Destination market and required receiving date"
+    "Select the red-tail or rounded-aircraft direction, or send your original drawing",
+    "Target body length, total wingspan and height, with units",
+    "Quantity per aircraft shape and color, starting at 500 each",
+    "Logo file plus a marked top or side view showing size, location and orientation",
+    "Retail pack, destination postcode and required arrival date; identify the event date if applicable"
   ],
   "packagingAnswer": "Confirm protective packing for wings and tail, individual bags or retail boxes, carton quantity, carton dimensions and gross weight with the quotation."
 },
@@ -1641,6 +1650,10 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       "value": "PU foam"
     },
     {
+      "label": "Minimum order per shape and color",
+      "value": "500 toys per shape and per color. One dumpling shape in two body colors starts at 1,000 toys, with 500 in each color."
+    },
+    {
       "label": "Custom shape",
       "value": "Buyer-designed dumpling pleats, crescent proportions, dimensions and surface details"
     },
@@ -2136,6 +2149,24 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-pu-airplane-stress-ball": [
+      {
+        "question": "Where can my logo go on an airplane stress ball?",
+        "answer": "Mark the location on a top, side or underside view of your chosen airplane. Include the intended logo width and orientation. We check the usable area around the windows, wing roots and tail, then show the artwork for approval. Review small text at actual size on the sample."
+      },
+      {
+        "question": "Are the two aircraft pictures the same airplane stress toy?",
+        "answer": "No. One reference has a red tail and gray wings; the other shows a rounded white aircraft with blue window details in an airport scene. Choose one direction for your quotation. Send body length, total wingspan and height because the images do not establish identical dimensions or scale."
+      },
+      {
+        "question": "Can I split 500 pieces between the two airplane shapes?",
+        "answer": "The minimum is 500 pieces per shape and per color. Two different aircraft shapes in one colorway each therefore start at 1,000 pieces. Send the full quantity split so the design, color and packing costs can be confirmed."
+      },
+      {
+        "question": "What should I confirm before ordering airplane stress balls for an event?",
+        "answer": "Provide the required arrival date and destination before sampling. Ask for sample approval, production and freight dates separately. On the physical sample, check the wing and tail construction, logo placement and squeeze response. Confirm protective packing and carton details for the approved aircraft."
+      }
+    ],
     "custom-jumbo-cookie-squishy-pillow": [
       {
         "question": "Which measurements should I send for a jumbo cookie cushion?",
@@ -2150,8 +2181,12 @@ export function getProductFAQs(product: Product) {
         "answer": "Our usual factory minimum is 500 pieces. Send your quantity per design and color so we can confirm the minimum for your cushion size, construction and retail pack."
       },
       {
-        "question": "What packing information can I request for freight planning?",
-        "answer": "Send your target cushion dimensions and preferred retail pack. We confirm the packed dimensions, pieces per shipping carton and carton weight with the quotation."
+        "question": "How do I compare freight for two jumbo cookie sizes?",
+        "answer": "Request two quotes with the same artwork, quantity and retail-pack format. For each size, ask for the uncompressed toy dimensions, individually packed dimensions, units per shipping carton and carton gross weight. Give the same destination postcode so the freight options can be compared on the same basis."
+      },
+      {
+        "question": "Does jumbo mean a fixed size, and can the cookie pillow be compressed for shipping?",
+        "answer": "Jumbo describes the oversized style; it is not a fixed diameter. Specify the diameter and thickness you need. Space-saving or vacuum packing must be reviewed for the selected construction. Before approval, inspect an unpacked sample for its recovered shape, surface and candy-dot details."
       }
     ],
 "custom-toast-waffle-pu-squishy-toys": [
@@ -2182,12 +2217,16 @@ export function getProductFAQs(product: Product) {
     ],
   "dumpling-squishy-blind-box": [
     {
-      question: "Can I order a mixed display of dumpling squishies for my store?",
-      answer: "Send the dumpling shapes, colors and faces you want, plus the number of each design in a display. The production minimum is 500 pieces per shape and per color. We review that production split separately from the mix packed into each display."
+      "question": "Can my first 500 dumpling squishies include two colors or different faces?",
+      "answer": "A single shape in one body color starts at 500 toys. For the same shape in two colors, order at least 500 of each, or 1,000 total. If you want several printed expressions on one body color, send the artwork and quantity for each face. We will confirm the feasible split and how the approved designs can be mixed in each display."
     },
     {
-      question: "How do I compare blind-box and steamer-style packaging costs?",
-      answer: "Request two quotes for the same toy and order quantity. Specify the pieces per retail pack, packs per counter display and displays per shipping carton. Include the destination and receiving date so you can compare the packed unit cost and freight for each option."
+      "question": "How do I compare blind-box and steamer-style packaging costs?",
+      "answer": "Request two quotes for the same toy and order quantity. Specify the pieces per retail pack, packs per counter display and displays per shipping carton. Include the destination and receiving date so you can compare the packed unit cost and freight for each option."
+    },
+    {
+      "question": "What should I send for a wholesale price on my dumpling design?",
+      "answer": "Send a drawing or photo showing the crescent and pleats, target length, face artwork, and the quantities you want quoted for each body color. Include the number of toys per retail pack, destination and required arrival date. To compare a first run with a larger reorder, ask us to quote both quantities using the same design and packing, with any tooling or sample charges shown separately."
     }
   ],
   "custom-smiling-burger-squishy": [

@@ -50,14 +50,15 @@ function images(slug: string, hero: string): ProductImageSet {
 export const products: Product[] = [
   {
     "slug": "custom-jumbo-cookie-squishy-pillow",
-    "name": "Custom Jumbo Cookie Squishy Pillow",
+    "name": "Jumbo Cookie Squishy Toy & Custom Pillow",
     "category": "Food Squishy / Novelty Cushions",
     "tag": "Jumbo Size · Slow Rise",
-    "note": "This oversized, slow-rising cookie squishy doubles as a novelty throw pillow or back cushion. The round biscuit has a golden-orange, crinkled surface with raised candy-colored dots, bright eyes and a small smile. For a custom order, send your target diameter and thickness, preferred candy colors and quantity. We can review the shape, squeeze feel and packing with you before sampling.",
-    "seoTitle": "Custom Jumbo Cookie Squishy Pillow | Slow-Rising Cushion",
-    "seoDescription": "Order a custom jumbo cookie squishy pillow with a smiling face and candy dots. Share your target size, colors and quantity for a wholesale cushion quote.",
+    "note": "Add a jumbo cookie squishy to a bakery-themed gift or novelty cushion range. This slow-rising design has a round, golden-orange biscuit face, raised candy-colored dots and a small smile. Choose a throw-pillow or back-cushion size for your project and send the required diameter and thickness; the photograph is a style reference, not a measured size specification. For wholesale comparison, ask for the same face artwork and packing at each proposed size. We can review colors, squeeze feel and retail packaging before sampling. Our usual factory minimum is 500 pieces; confirm the allocation by design and color for your chosen construction. The final material, dimensions, weight and packing are confirmed in the quotation and sample.",
+    "seoTitle": "Jumbo Cookie Squishy Toys | Custom Slow-Rising Pillows",
+    "seoDescription": "Source jumbo cookie squishy toys in a custom pillow format. Compare diameter, thickness, squeeze feel and packed size, then request a wholesale quote.",
     "alt": "Round orange cookie squishy pillow with raised multicolored candy dots, black eyes with white highlights and pink cheeks",
     "keywords": [
+      "jumbo squishy toys",
       "jumbo cookie squishy",
       "cookie squishy pillow",
       "slow rising squishy cushion",
@@ -74,7 +75,7 @@ export const products: Product[] = [
         "label": "Candy-dot cookie cushion"
       }
     ],
-    "lastModified": "2026-11-27",
+    "lastModified": "2026-12-02",
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -324,22 +325,23 @@ export const products: Product[] = [
   "filterGroup": "plush"
 },
 {
+  "minimumOrderQuantity": 500,
   "slug": "custom-pu-airplane-stress-ball",
-  "name": "Custom PU Airplane Stress Ball Toys",
+  "name": "Custom Airplane Stress Balls with Logo",
   "category": "Custom PU Foam / Airplane Stress Toys",
   "tag": "Custom Aircraft Shapes · Logo & Colors",
   "customMaterial": "PU",
-  "note": "Develop custom PU foam airplane stress ball toys for aviation-themed promotional gifts, travel campaigns and novelty toy assortments. The supplied references show two different aircraft styles: a white plane with gray wings and a red tail, and a rounded white airplane presentation with blue window details. Select a reference direction or submit your own authorized aircraft artwork for custom shape, dimensions, colors, logo placement and packaging review. These are airplane-shaped foam squeeze toys; flight, moving parts or a calibrated grip-training resistance are not assumed. Request a physical sample to check softness, compression, recovery response, painted details and the wing and tail construction. The airport scene is a presentation reference and does not indicate the size of the finished toy or any airline affiliation. Send your target dimensions, quantity per shape and color, logo files, destination and packaging requirements for a project quotation. Final dimensions, unit weight, material specification, testing scope and production timing are confirmed against the approved sample.",
-  "seoTitle": "Custom PU Airplane Stress Balls | Foam Plane Toys",
-  "seoDescription": "Custom PU foam airplane stress ball toys with aircraft shapes, colors, logo printing and packaging. Review two airplane references and request a sample quote.",
+  "note": "Create a custom airplane stress ball for aviation promotions, travel campaigns or transport-themed gift ranges. Choose the red-tail plane with gray wings or the rounded white aircraft with blue windows as your starting reference. These are separate design directions. Send your target length, wingspan and height, then mark the preferred logo position on a top or side view. We review the artwork area, colors, softness and packaging before sampling. MOQ is 500 pieces per shape and per color. Ask for the same aircraft and packing at each quantity you want quoted, with any mold or sample charges identified separately. Approve the wing and tail construction, decoration and squeeze response on a physical sample. The airport scene is a presentation reference, not a scale photograph or airline endorsement. These foam squeeze toys are not designed to fly or provide calibrated grip-training resistance.",
+  "seoTitle": "Custom Airplane Stress Balls with Logo | PU Foam Toys",
+  "seoDescription": "Custom PU airplane stress balls for aviation gifts. Compare two aircraft styles, mark your logo position and request a quote from 500 pieces per shape and color.",
   "alt": "White PU airplane squeeze-toy reference with gray wings, printed windows and a red tail",
   "keywords": [
-    "custom airplane stress ball",
-    "PU foam airplane toy",
+    "airplane stress ball",
+    "airplane stress toy",
+    "custom airplane stress balls with logo",
     "airplane stress balls wholesale",
-    "custom aircraft squeeze toy",
-    "promotional plane stress toy",
-    "aviation gift manufacturer"
+    "PU foam airplane toy",
+    "aviation promotional gifts"
   ],
   "images": {
     "hero": "/images/products/custom-pu-airplane-stress-ball/red-tail-airplane.png"
@@ -356,7 +358,7 @@ export const products: Product[] = [
       "label": "Rounded airplane · airport presentation reference"
     }
   ],
-  "lastModified": "2026-11-04",
+  "lastModified": "2026-12-02",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1697,21 +1699,21 @@ export const products: Product[] = [
   },
   {
   "slug": "dumpling-squishy-blind-box",
-  "name": "Wholesale Dumpling Squishies for Custom Blind Boxes",
+  "name": "Wholesale Dumpling Squishy Toys — Custom PU Blind Boxes",
   "customMaterial": "PU",
   "category": "Custom PU Food Squishy / OEM",
   "tag": "Custom Pleats · Expressions · Packaging",
-  "note": "Order custom PU dumpling squishies in bulk for your own retail collection. Choose the pleats, crescent shape and face for each design. Choose colors, dimensions, softness, recovery feel and optional scent, then complete your collection with branded steamer-style presentation packaging or individual blind boxes. The golden studio image is an AI-edited photo reference with revised faces and background; the cream-and-sage advertisement is an original concept design. The reference sample video demonstrates squeezing on a different face design. Final shape, decoration, hand feel and packaging are confirmed on your physical sample. MOQ is 500 pieces per shape and 500 pieces per color. The process is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days, excluding sample delivery and freight transit. These are non-edible PU toys for custom food-themed retail, promotional gifts and collectible collections.",
-  "seoTitle": "Wholesale Dumpling Squishies | Custom PU Blind Boxes",
-  "seoDescription": "Order custom PU dumpling squishies in bulk, from 500 pieces per shape and color. Compare individual blind boxes and steamer-style packs for your retail display.",
+  "note": "Source crescent-shaped PU dumpling squishies for your retail line. Choose the pleat pattern, face artwork and body color. The minimum is 500 toys per shape and per color. For a wholesale quote, send your reference drawing, target dimensions, quantity in each color and the number of toys you want in each retail pack. We can review an individual blind box or a steamer-style presentation pack with your artwork. You can also specify the softness, recovery feel and optional scent for sampling. The golden studio image is an AI-edited photo reference with revised faces and background. The cream-and-sage artwork is a design concept. The squeeze video shows a reference sample with a different face. We review your drawing in 3D and send a physical sample for approval. Allow 12–15 days for sampling and 25–30 days for bulk production after sample approval. Allow additional time for sample delivery, revisions and freight. These are non-edible toys.",
+  "seoTitle": "Wholesale Dumpling Squishy Toys | Custom PU Dumplings",
+  "seoDescription": "Order custom PU dumpling squishies for resale from 500 pieces per shape and color. Choose the faces and pack format, then request a quote for your first run.",
   "alt": "Golden PU dumpling squishy design visualization with three revised smiling expressions on a cream studio background",
   "keywords": [
+    "wholesale dumpling squishy",
+    "wholesale squishy dumplings",
+    "dumpling squishy wholesale",
     "custom PU dumpling squishy",
-    "custom dumpling squishy manufacturer",
-    "dumpling squishy blind box OEM",
-    "PU food squishy wholesale",
-    "custom dumpling stress toy",
-    "steamer box squishy packaging"
+    "dumpling squishy blind box",
+    "custom dumpling stress toy"
   ],
   "images": {
     "hero": "/images/products/dumpling-squishy-blind-box/custom-pu-hero.jpg"
@@ -1730,7 +1732,7 @@ export const products: Product[] = [
   ],
   "video": "/videos/custom-pu-dumpling-squishy.mp4",
   "videoUploadDate": "2026-10-09T12:00:00+08:00",
-  "lastModified": "2026-11-15",
+  "lastModified": "2026-12-02",
   "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
