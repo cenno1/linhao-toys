@@ -49,6 +49,49 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "custom-tooth-shaped-pu-stress-balls",
+    "name": "Custom Tooth-Shaped PU Stress Balls — Dental Logo Gifts",
+    "category": "Custom PU Foam / Dental Promotional Gifts",
+    "tag": "Custom Dental Logo · MOQ 500",
+    "customMaterial": "PU",
+    "note": "Source a custom tooth shaped PU stress ball for dental-practice giveaways, dental trade shows and branded gift programs. The white molar reference has a rounded crown, molded grooves and broad sides for logo decoration. Choose a plain molar or develop an original smiling tooth character, with custom foam softness, colors and packaging. Reference printing illustrates logo placement; your order uses your approved artwork. The smiling illustration is an AI-generated design concept, not a product photograph. MOQ is 500 pieces per shape and per color. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the confirmed schedule; approval, sample shipment and freight transit are separate. Send the target dimensions, quantity split, logo file, packaging choice, delivery postcode and arrival date for a wholesale quotation. Approve the shape, squeeze feel, recovery and print legibility on a physical sample before production.",
+    "seoTitle": "Tooth-Shaped PU Stress Balls | Custom Dental Logo Gifts",
+    "seoDescription": "Custom tooth shaped PU stress balls for dental logo gifts and wholesale promotions. Choose molar shape, foam feel, colors and packaging. MOQ 500 per shape and color.",
+    "alt": "Two white molar-shaped stress ball references showing molded crown grooves and a blue dental logo placement example",
+    "keywords": [
+      "tooth shaped PU stress ball",
+      "custom tooth stress balls",
+      "dental stress balls with logo",
+      "tooth shaped stress ball wholesale",
+      "dentist promotional gifts",
+      "molar stress ball",
+      "PU foam tooth squeeze toy",
+      "custom tooth squishy",
+      "dental clinic giveaway stress balls",
+      "tooth stress reliever"
+    ],
+    "images": {
+      "hero": "/images/products/custom-tooth-shaped-pu-stress-balls/white-molar-logo-reference.png"
+    },
+    "gallery": [
+      {
+        "id": "molar-reference",
+        "src": "/images/products/custom-tooth-shaped-pu-stress-balls/white-molar-logo-reference.png",
+        "label": "White molar shape and logo placement reference"
+      },
+      {
+        "id": "design-concept",
+        "src": "/images/products/custom-tooth-shaped-pu-stress-balls/smiling-tooth-design-concept.png",
+        "label": "AI-generated design concept — not a product photograph"
+      }
+    ],
+    "lastModified": "2026-12-06",
+    "minimumOrderQuantity": 500,
+    "featured": true,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "custom-mushroom-pu-squishy-toys",
     "name": "Custom Mushroom Squishy Toys — Slow-Rising PU Stress Balls",
     "category": "Custom PU Foam / Mushroom Character Toys",

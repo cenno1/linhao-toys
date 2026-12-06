@@ -29,6 +29,57 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-tooth-shaped-pu-stress-balls": {
+    "specifications": [
+      {
+        "label": "Material and format",
+        "value": "Polyurethane (PU) foam tooth-shaped squeeze toy for promotional gifting"
+      },
+      {
+        "label": "Shape details",
+        "value": "Rounded molar crown, molded grooves and broad sides; tooth proportions and an original character face can be reviewed from your artwork"
+      },
+      {
+        "label": "Logo placement",
+        "value": "Mark the proposed side, front or back area and artwork size. Review lettering, print colors and readability on the actual curved foam surface."
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "Specify overall height, width and depth. Final dimensions and unit weight are confirmed with the approved sample."
+      },
+      {
+        "label": "Squeeze feel",
+        "value": "Custom foam hardness or softness; approve the recovery response on a physical sample. No timed recovery result is supplied by the photos."
+      },
+      {
+        "label": "Image references",
+        "value": "White molar appearance and logo-placement reference, plus a separate AI-generated smiling tooth concept for design development"
+      }
+    ],
+    "customization": [
+      "Molar outline, crown grooves and target dimensions",
+      "Plain white tooth or custom body colors",
+      "Original smiling tooth face and character artwork",
+      "Clinic or company logo position, size and print-color review",
+      "PU foam hardness, softness and recovery response",
+      "Individual bags, branded cards and retail-box artwork"
+    ],
+    "useCases": [
+      "Dental-practice branded giveaways",
+      "Dental trade-show and distributor promotional programs",
+      "Clinic opening events and outreach merchandise",
+      "Private-label tooth squishy and novelty gift collections"
+    ],
+    "buyerBrief": [
+      "Select the molar reference, smiling concept or your own tooth drawing",
+      "Target overall height, width and depth, with units",
+      "Quantity per shape and color, starting at 500 each",
+      "Your logo or face artwork with placement and size marked",
+      "Required foam feel and sample-approval requirements",
+      "Packaging choice, delivery postcode and required arrival date"
+    ],
+    "packagingAnswer": "Individual bags, branded cards and retail boxes can be reviewed for wholesale dental stress ball orders. Confirm the selected packaging, artwork, pieces per pack, shipping-carton quantity and costs in the quotation. The reference image does not specify included packaging."
+  },
   "custom-mushroom-pu-squishy-toys": {
     "specifications": [
       {
@@ -2251,6 +2302,28 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-tooth-shaped-pu-stress-balls": [
+      {
+        "question": "Can a tooth shaped PU stress ball carry my dental clinic logo?",
+        "answer": "Yes. Send your logo file, print colors and the desired artwork size and position. We review a readable area on the molar side, front or back, then check the decoration on a sample. The clinic printing shown in the reference is a placement example; your order uses your approved artwork."
+      },
+      {
+        "question": "Can I customize the molar shape or create a smiling tooth squishy?",
+        "answer": "Send front and side artwork with the target height, width and depth. We can review crown grooves, tooth proportions and original character details for a PU foam sample. The smiling image is an AI-generated design concept and requires design development and physical sample approval."
+      },
+      {
+        "question": "How do I choose the foam feel for a dental stress ball?",
+        "answer": "Tell us the hardness or softness and squeeze-and-release response you want, or provide a reference sample. Confirm the feel, recovery and surface finish on the physical PU sample. The appearance photos do not establish a measured recovery time."
+      },
+      {
+        "question": "Can I quote plain and logo-printed tooth stress balls together?",
+        "answer": "Yes. List the quantity for each version and the artwork required for the printed version. MOQ is 500 pieces per shape and per color; confirm how the plain and printed quantities are allocated in the quotation. Request separate unit prices and confirm any setup or packaging costs."
+      },
+      {
+        "question": "What do I need for a wholesale tooth stress ball quotation?",
+        "answer": "Send the selected tooth design, dimensions, quantity per color, logo artwork, packaging preference, delivery postcode and required arrival date. Ask for tooling or sample charges, unit pricing, packing and freight as separate items so you can compare quantities on the same basis."
+      }
+    ],
     "custom-mushroom-pu-squishy-toys": [
       {
         "question": "Can I customize the mushroom cap shape, colors and face?",
