@@ -29,6 +29,57 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-pickle-squishy-stress-balls": {
+    "specifications": [
+      {
+        "label": "Custom manufacturing route",
+        "value": "Slow-rising polyurethane (PU) foam; approve the target softness and recovery response on a physical sample"
+      },
+      {
+        "label": "Shape and surface",
+        "value": "Rounded pickle or cucumber silhouette with molded bumps; curvature, texture and face details are reviewed against your drawing"
+      },
+      {
+        "label": "Image references",
+        "value": "Dark-green handheld appearance reference and a separate AI-generated lighter-green design concept. The concept is not a product photograph."
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "Specify the target length, maximum width and thickness. The images do not provide measured dimensions or unit weight."
+      },
+      {
+        "label": "Logo review",
+        "value": "Mark the preferred logo area and size on the drawing. Raised texture, body curvature and face artwork affect the usable decoration area."
+      },
+      {
+        "label": "Packaging",
+        "value": "Individual bags, retail boxes and countertop-display artwork can be reviewed; confirm the selected pack, counts and costs with the quotation"
+      }
+    ],
+    "customization": [
+      "Original pickle or cucumber outline and target dimensions",
+      "Molded bumps, surface texture and body curvature",
+      "Green shades and original face artwork",
+      "Logo position, size and decoration method review",
+      "Softness and slow-rise recovery response for sample approval",
+      "Retail labels, individual packing and display artwork"
+    ],
+    "useCases": [
+      "Food-themed novelty and gift-shop collections",
+      "Private-label pickle squishy wholesale ranges",
+      "Food-brand and restaurant promotional giveaways",
+      "Company-logo squeeze toys for events and merchandise"
+    ],
+    "buyerBrief": [
+      "Select the handheld-reference silhouette, the illustrated concept or your own drawing",
+      "Target length, widest width and thickness, with units",
+      "Quantity per shape and color, starting at 500 each",
+      "Face artwork and logo file with the intended print area marked",
+      "Softness or squeeze-and-release reference for sampling",
+      "Individual pack and display requirements, destination postcode and arrival date"
+    ],
+    "packagingAnswer": "Individual bags, retail boxes and countertop displays can be reviewed for a custom pickle squishy order. Packaging is not pictured as an included item. Confirm the artwork, pack dimensions, pieces per display, shipping-carton quantity and charges in the quotation."
+  },
   "custom-jumbo-cookie-squishy-pillow": {
     "specifications": [
       {
@@ -2149,6 +2200,28 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-pickle-squishy-stress-balls": [
+      {
+        "question": "Can I customize a pickle squishy or cucumber-shaped stress ball from my artwork?",
+        "answer": "Yes. Send a front and side drawing, target length and thickness, colors and quantity per design. We review the PU foam shape, molded bumps and face details, then prepare a design and physical sample for approval."
+      },
+      {
+        "question": "Where can my company logo go on a pickle stress ball?",
+        "answer": "Mark your preferred logo position and its size on the front, back or side view. We review a readable area around the face and molded bumps and confirm the decoration method. Check small lettering at actual size on the approved sample."
+      },
+      {
+        "question": "Are the two images photographs of the same finished product?",
+        "answer": "No. The dark-green image is a handheld appearance reference. The lighter-green image is an AI-generated concept with a different curve, texture and face. Select one direction for development; neither image establishes the final dimensions, recovery time or approved production specification."
+      },
+      {
+        "question": "How slowly does the pickle squeeze toy rise after squeezing?",
+        "answer": "Slow-rise recovery is the requested PU foam specification, but no measured recovery time is claimed from the pictures. Send a reference sample or squeeze-and-release video for the feel you want, then approve the softness, recovery and finish on a physical sample."
+      },
+      {
+        "question": "What should I send for a wholesale pickle squishy quotation?",
+        "answer": "Send the selected design, length, width, thickness, quantity for each color, logo artwork, packaging choice and delivery postcode. Include the required arrival date. Ask for tooling or sample charges, unit pricing, packing and freight to be shown separately so quantities can be compared on the same basis."
+      }
+    ],
     "custom-pu-airplane-stress-ball": [
       {
         "question": "Where can my logo go on an airplane stress ball?",

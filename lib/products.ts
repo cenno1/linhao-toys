@@ -49,6 +49,49 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "custom-pickle-squishy-stress-balls",
+    "name": "Custom Pickle Squishy & Logo Stress Balls — Slow-Rising Squeeze Toys",
+    "category": "Custom PU Foam / Food-Shaped Promotional Toys",
+    "tag": "Pickle & Cucumber Shapes · MOQ 500",
+    "customMaterial": "PU",
+    "note": "Develop a custom pickle squishy for a food-themed gift collection, novelty retail range or branded giveaway. The handheld reference shows a dark-green cucumber-shaped squeeze toy with molded bumps and a smiling face. Use that silhouette as a starting point, or send your own pickle character drawing for a slow-rising PU foam design. Review the curve, body length, surface texture, face artwork, green color and logo area before sampling. The lighter-green illustration is an AI-generated design concept, not a product photograph or a second approved sample. Custom pickle stress balls can be quoted with logo decoration and individual retail packaging. MOQ is 500 pieces per shape and per color. Send your target dimensions, quantity split, logo file, packing requirements, delivery postcode and required arrival date for a wholesale quotation. Approve the softness, recovery response, surface finish and final dimensions on a physical sample; no recovery time or measured size is established by these images. These food-shaped squeeze toys are non-edible.",
+    "seoTitle": "Custom Pickle Squishy & Stress Balls | Slow-Rising Toys",
+    "seoDescription": "Custom pickle squishy toys and logo stress balls in slow-rising PU foam. Cucumber shapes, colors and retail packaging. MOQ 500 per shape and color. Get a quote.",
+    "alt": "Hand holding a dark-green pickle-shaped squeeze toy with molded bumps, black eyes and a smiling face",
+    "keywords": [
+      "pickle squishy",
+      "custom pickle stress balls",
+      "pickle stress ball",
+      "slow rising pickle squishy",
+      "cucumber squishy toy",
+      "custom cucumber stress balls",
+      "pickle squeeze toy",
+      "food shaped stress balls with logo",
+      "pickle squishy wholesale",
+      "PU foam promotional gifts"
+    ],
+    "images": {
+      "hero": "/images/products/custom-pickle-squishy-stress-balls/handheld-pickle-reference.png"
+    },
+    "gallery": [
+      {
+        "id": "handheld-reference",
+        "src": "/images/products/custom-pickle-squishy-stress-balls/handheld-pickle-reference.png",
+        "label": "Handheld pickle appearance reference"
+      },
+      {
+        "id": "design-concept",
+        "src": "/images/products/custom-pickle-squishy-stress-balls/pickle-design-concept.png",
+        "label": "AI-generated design concept — not a product photograph"
+      }
+    ],
+    "lastModified": "2026-12-06",
+    "minimumOrderQuantity": 500,
+    "featured": true,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "custom-jumbo-cookie-squishy-pillow",
     "name": "Jumbo Cookie Squishy Toy & Custom Pillow",
     "category": "Food Squishy / Novelty Cushions",
