@@ -49,6 +49,43 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "custom-twisted-marshmallow-squishy",
+    "name": "Custom Twisted Marshmallow Squishy — Pastel PU Slow-Rising Toy",
+    "category": "PU Slow-Rising Squishy / Pastel Candy Toys",
+    "tag": "Slow Rising · PU Foam · MOQ 500 Pieces",
+    "note": "Develop a twisted marshmallow squishy assortment for toy shops, gift retailers and candy-themed merchandise. This slow-rising PU foam squeeze toy has rounded spiral ridges that wrap around a marshmallow-style body. The supplied appearance photo shows pastel pink, light blue and yellow bands, with the twist visible from the sides and ends. Send the reference or your artwork, preferred color layout, target dimensions and packaging requirements for a custom wholesale quotation. MOQ is 500 pieces. Confirm the shape, color placement, surface finish and slow-rise feel on a physical sample before approving production. Sampling, packing and delivery timing are quoted for the agreed specification and destination. This is a non-edible toy. The group photo illustrates the product appearance; the number of toys in each retail pack is confirmed with the order.",
+    "seoTitle": "Marshmallow Squishy | Custom Twisted PU Toys Wholesale",
+    "seoDescription": "Custom twisted marshmallow squishy toys in slow-rising PU foam. Pastel candy-style design, artwork and packing review, MOQ 500 pieces. Get a wholesale quote.",
+    "alt": "Four twisted marshmallow squishy toy references with rounded pastel pink, light blue and yellow spiral bands on a white background",
+    "keywords": [
+      "marshmallow squishy",
+      "twisted marshmallow squishy",
+      "custom marshmallow squishy toys",
+      "slow rising marshmallow squishy",
+      "PU foam marshmallow toy",
+      "pastel candy squishy",
+      "marshmallow squishy wholesale",
+      "bulk candy squeeze toys",
+      "marshmallow stress toy",
+      "custom pastel squishy toys"
+    ],
+    "images": {
+      "hero": "/images/products/custom-twisted-marshmallow-squishy/pastel-twisted-marshmallow-reference.png"
+    },
+    "gallery": [
+      {
+        "id": "twisted-marshmallow-reference",
+        "src": "/images/products/custom-twisted-marshmallow-squishy/pastel-twisted-marshmallow-reference.png",
+        "label": "Twisted marshmallow · pastel product appearance reference"
+      }
+    ],
+    "lastModified": "2026-12-06",
+    "minimumOrderQuantity": 500,
+    "featured": true,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "custom-tpr-kitten-squishy-multipack",
     "name": "Teenie Cool Kittens Multipack — Custom TPR Cat Squishy Set",
     "category": "TPR Cat Squishy / Custom Logo Multipacks",

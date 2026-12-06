@@ -29,6 +29,55 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-twisted-marshmallow-squishy": {
+    "specifications": [
+      {
+        "label": "Material",
+        "value": "Polyurethane (PU) foam"
+      },
+      {
+        "label": "Product shape",
+        "value": "Twisted marshmallow-style squeeze toy with rounded spiral ridges and a visible swirl at the ends"
+      },
+      {
+        "label": "Color reference",
+        "value": "Pastel pink, light blue and yellow bands; submit your preferred palette and color layout for review"
+      },
+      {
+        "label": "Squeeze response",
+        "value": "Slow-rising foam feel; review softness and recovery on the finished sample"
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "Target dimensions and unit weight are confirmed during quotation and sample approval."
+      },
+      {
+        "label": "Packing",
+        "value": "Confirm retail packing format, pieces per pack and shipping-carton quantity in the quotation."
+      }
+    ],
+    "customization": [
+      "Twisted marshmallow artwork and silhouette review",
+      "Pastel color palette and placement review",
+      "Requested dimensions for sampling and quotation",
+      "Individual or retail packaging requirements for quotation"
+    ],
+    "useCases": [
+      "Toy and gift shop food-themed assortments",
+      "Pastel candy and dessert merchandise collections",
+      "Online retail squishy toy ranges",
+      "Distributor and wholesale novelty-toy programs"
+    ],
+    "buyerBrief": [
+      "Selected twist reference or your own product artwork",
+      "Target length, width and height with measurement units",
+      "Total order quantity, starting at 500 pieces",
+      "Preferred pastel colors and their placement on the twist",
+      "Required packing format and pieces per retail pack",
+      "Destination country, postcode and required arrival date"
+    ],
+    "packagingAnswer": "Send the individual-bag or retail-box presentation you need and the requested pieces per pack. Confirm packing materials, artwork, costs and shipping-carton quantity in the quotation. The four toys in the reference image are a group display, not a specified four-piece retail set."
+  },
   "custom-tpr-kitten-squishy-multipack": {
     "specifications": [
       {
@@ -2351,6 +2400,36 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-twisted-marshmallow-squishy": [
+      {
+        "question": "What is this marshmallow squishy made from?",
+        "answer": "It is a slow-rising polyurethane (PU) foam squeeze toy in a twisted marshmallow shape. The candy-style appearance is decorative; this is a non-edible toy."
+      },
+      {
+        "question": "What is the minimum order quantity for the twisted marshmallow squishy?",
+        "answer": "MOQ is 500 pieces. Send the total quantity and your preferred color arrangement so the quotation can confirm the design allocation and packing configuration."
+      },
+      {
+        "question": "Can I request different pastel colors or a design from my artwork?",
+        "answer": "Yes, send your artwork or marked reference with the preferred color palette and placement. We review the twisting pattern, silhouette and target dimensions for quotation and sample development. Approve the final appearance on the sample."
+      },
+      {
+        "question": "How do I approve the slow-rising feel?",
+        "answer": "Describe the softness and recovery response you want or provide a physical reference. Compare the finished sample after squeezing and releasing it, and agree a measurement method if recovery timing matters for your order."
+      },
+      {
+        "question": "How is the marshmallow squishy packed for wholesale orders?",
+        "answer": "Individual bags or retail-box requirements can be reviewed with the quotation. Specify the number of toys per pack, artwork and destination market. Confirm packing costs, final pieces per pack and shipping-carton quantity before ordering."
+      },
+      {
+        "question": "What are the sampling and production lead times?",
+        "answer": "The schedule is confirmed after the artwork, dimensions, quantity and packing requirements are reviewed. Provide the required arrival date and delivery postcode so sample approval, production and freight transit can be planned separately."
+      },
+      {
+        "question": "What information is needed for a marshmallow squishy wholesale quote?",
+        "answer": "Send the selected twist reference or artwork, target dimensions, quantity, color layout, packing requirements, destination postcode and required arrival date. Ask for the unit price, sample or development charges, packing and freight as separate items."
+      }
+    ],
     "custom-tpr-kitten-squishy-multipack": [
       {
         "question": "What material is the Teenie Cool Kittens Multipack made from?",
