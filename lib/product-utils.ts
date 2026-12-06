@@ -29,6 +29,55 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-tpr-kitten-squishy-multipack": {
+    "specifications": [
+      {
+        "label": "Material",
+        "value": "TPR (thermoplastic rubber)"
+      },
+      {
+        "label": "Product style",
+        "value": "Existing miniature kitten squeeze-toy style; confirm the selected shape and face detail on the sample"
+      },
+      {
+        "label": "Multipack reference",
+        "value": "Four cats in a window box, shown in pink, purple, green and orange; final assortment and packing allocation are confirmed in the quotation"
+      },
+      {
+        "label": "Logo",
+        "value": "Logo customization supported. Supply artwork, preferred position and size for placement review."
+      },
+      {
+        "label": "Dimensions and construction",
+        "value": "Dimensions, unit weight, inner construction and squeeze response are confirmed for the selected sample."
+      },
+      {
+        "label": "Image reference",
+        "value": "AI-edited packaging reference and purple kitten appearance reference; approve final toy and carton artwork on the sample"
+      }
+    ],
+    "customization": [
+      "Your logo artwork and print-color review",
+      "Logo position and size on the selected toy or carton, subject to placement review",
+      "Existing kitten style and assortment selection for quotation",
+      "Branded packing artwork review for the agreed multipack"
+    ],
+    "useCases": [
+      "Toy and gift shop cat-themed assortments",
+      "Branded promotional gift programs",
+      "Online retail multipack listings",
+      "Distributor and wholesale novelty-toy ranges"
+    ],
+    "buyerBrief": [
+      "Selected kitten appearance and preferred assortment",
+      "Total quantity, starting at 500 pieces, and requested number of finished multipacks",
+      "Logo file with preferred placement and artwork size",
+      "Required packing configuration and carton artwork",
+      "Target market and any product-specific sample or testing requirements",
+      "Delivery country, postcode and required arrival date"
+    ],
+    "packagingAnswer": "The image shows a four-cat window-box presentation. Confirm the final assortment, pieces per box, logo layout, packing cost and shipping-carton quantity in the quotation. The 500-piece MOQ and the number of complete multipacks must be stated separately on the order."
+  },
   "custom-tooth-shaped-pu-stress-balls": {
     "specifications": [
       {
@@ -2302,6 +2351,36 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-tpr-kitten-squishy-multipack": [
+      {
+        "question": "What material is the Teenie Cool Kittens Multipack made from?",
+        "answer": "The kitten squeeze toys are TPR (thermoplastic rubber). Confirm the exact inner construction, dimensions, weight and squeeze response on the selected sample; no filling formula or measured recovery time is specified for this listing."
+      },
+      {
+        "question": "Can I add my own logo to the kitten squishy multipack?",
+        "answer": "Yes, logo customization is supported. Send your logo file, print colors, desired size and proposed position on the toy or carton. We review the available decoration area and confirm the logo result and packing artwork on a sample before production."
+      },
+      {
+        "question": "What is the minimum order quantity for this TPR cat squishy?",
+        "answer": "MOQ is 500 pieces for this product. The reference shows a four-cat multipack; confirm the allocation of individual toys and the number of complete packs in the quotation."
+      },
+      {
+        "question": "Does the kitten multipack contain four colors?",
+        "answer": "The supplied packaging reference shows pink, purple, green and orange cats in one four-window box. Tell us the assortment you need. Confirm the available selection, pieces per pack and final color allocation with the order quotation and sample."
+      },
+      {
+        "question": "Can I order the pictured kitten style with branded packaging?",
+        "answer": "The listing follows the existing kitten style with logo customization. Send the reference and your proposed carton artwork for review. The main image is an AI-edited packaging reference; approve the final toy shape, printed graphics, packing configuration and finish on a physical sample."
+      },
+      {
+        "question": "How long do sampling and bulk production take?",
+        "answer": "Sampling and production timing are confirmed after the logo layout, selected assortment, quantity and packing are reviewed. Include the destination and required arrival date so the quotation can separate sample approval, production and freight transit."
+      },
+      {
+        "question": "What should I send for a wholesale cat squishy quotation?",
+        "answer": "Send the selected kitten reference, total piece quantity, requested number of multipacks, logo artwork and position, packing requirements, destination postcode and arrival date. Request unit pricing, decoration or sample charges, packing and freight as separate quotation items."
+      }
+    ],
     "custom-tooth-shaped-pu-stress-balls": [
       {
         "question": "Can a tooth shaped PU stress ball carry my dental clinic logo?",

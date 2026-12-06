@@ -49,6 +49,48 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "custom-tpr-kitten-squishy-multipack",
+    "name": "Teenie Cool Kittens Multipack — Custom TPR Cat Squishy Set",
+    "category": "TPR Cat Squishy / Custom Logo Multipacks",
+    "tag": "Custom Logo · TPR · MOQ 500 Pieces",
+    "note": "Source a TPR kitten squishy multipack for retail gift assortments and branded promotional programs. The supplied packaging reference shows four cat-shaped squeeze toys in pink, purple, green and orange, displayed in a black window box. The purple close-up provides an additional kitten appearance reference. Logo customization is supported: send your artwork and mark the proposed position on the toy or carton so we can review the usable area and confirm the finished result on a sample. MOQ is 500 pieces; confirm the quantity allocation and the number of finished multipacks in the quotation. This listing follows the existing kitten style. The main image is an AI-edited packaging reference; confirm the final shape, surface detail, color mix and printed artwork on a physical sample. Send your quantity, logo file, packing requirements, delivery postcode and required arrival date for a wholesale quotation.",
+    "seoTitle": "TPR Cat Squishy Multipack | Custom Logo, MOQ 500",
+    "seoDescription": "Teenie Cool Kittens Multipack: TPR cat squishy toys with custom logo options. Four-cat packaging reference, MOQ 500 pieces. Request wholesale pricing.",
+    "alt": "Edited packaging reference showing four pink, purple, green and orange TPR kitten squishy toys in a black window box",
+    "keywords": [
+      "Teenie Cool Kittens Multipack",
+      "TPR cat squishy toys",
+      "mini cat squishy set",
+      "kitten squishy multipack",
+      "cat squeeze toys wholesale",
+      "custom logo cat squishy",
+      "cat shaped stress toys",
+      "TPR animal squishy set",
+      "kitten squishy gift set",
+      "bulk cat squishy toys"
+    ],
+    "images": {
+      "hero": "/images/products/custom-tpr-kitten-squishy-multipack/four-cat-window-box-reference.png"
+    },
+    "gallery": [
+      {
+        "id": "packaging-reference",
+        "src": "/images/products/custom-tpr-kitten-squishy-multipack/four-cat-window-box-reference.png",
+        "label": "Four-cat multipack · AI-edited packaging reference"
+      },
+      {
+        "id": "purple-kitten-reference",
+        "src": "/images/products/custom-tpr-kitten-squishy-multipack/purple-kitten-appearance-reference.png",
+        "label": "Purple kitten · appearance reference"
+      }
+    ],
+    "lastModified": "2026-12-06",
+    "minimumOrderQuantity": 500,
+    "featured": true,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "custom-tooth-shaped-pu-stress-balls",
     "name": "Custom Tooth-Shaped PU Stress Balls — Dental Logo Gifts",
     "category": "Custom PU Foam / Dental Promotional Gifts",
