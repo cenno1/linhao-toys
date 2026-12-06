@@ -29,6 +29,57 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-mushroom-pu-squishy-toys": {
+    "specifications": [
+      {
+        "label": "Material and format",
+        "value": "Slow-rising polyurethane (PU) foam mushroom squeeze toy; non-electronic construction"
+      },
+      {
+        "label": "Main design reference",
+        "value": "Wide red cap with white spots, yellow stem, large eyes and pink cheeks; cap and stem proportions can be reviewed from your artwork"
+      },
+      {
+        "label": "Image references",
+        "value": "Red-cap appearance photo, a separate multicolor style sheet and an AI-generated red-cap concept. The concept is not a product photograph."
+      },
+      {
+        "label": "Dimensions and weight",
+        "value": "Specify overall height, widest cap width and front-to-back depth. Final dimensions and unit weight are confirmed with the approved sample."
+      },
+      {
+        "label": "Logo placement",
+        "value": "Mark a proposed area on the cap or stem. Curvature, cap patterns and face artwork affect the available decoration space."
+      },
+      {
+        "label": "Squeeze feel",
+        "value": "Approve softness and slow-rise recovery on a physical PU sample; the reference pictures do not establish a measured recovery time."
+      }
+    ],
+    "customization": [
+      "Cap outline, stem shape and target dimensions",
+      "Spots, floral-style cap patterns and original face artwork",
+      "Cap and stem color combinations",
+      "Logo position, size and decoration method review",
+      "Softness and slow-rise recovery response for sample approval",
+      "Individual bags, retail-box artwork and countertop-display options"
+    ],
+    "useCases": [
+      "Kawaii mushroom and woodland gift collections",
+      "Private-label mushroom squishy wholesale ranges",
+      "Company-logo stress balls for events and promotions",
+      "Character merchandise and novelty retail displays"
+    ],
+    "buyerBrief": [
+      "Select the red-cap reference, a multicolor style or your own drawing",
+      "Target height, maximum cap width and depth, with units",
+      "Quantity per shape and color, starting at 500 each",
+      "Cap pattern, face artwork and logo file with placement marked",
+      "Softness or squeeze-and-release reference for sampling",
+      "Individual packaging and display requirements, destination postcode and arrival date"
+    ],
+    "packagingAnswer": "Individual bags, retail boxes and countertop displays can be reviewed for a custom mushroom squishy order. Confirm the chosen packaging, artwork, pieces per display, shipping-carton quantity and costs in the quotation. A multicolor reference sheet does not define an included assortment or a stocked display pack."
+  },
   "custom-pickle-squishy-stress-balls": {
     "specifications": [
       {
@@ -2200,6 +2251,28 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-mushroom-pu-squishy-toys": [
+      {
+        "question": "Can I customize the mushroom cap shape, colors and face?",
+        "answer": "Yes. Send front and side artwork with the target height, cap width and depth. We review cap-to-stem proportions, molded details, color areas and face artwork for a slow-rising PU foam sample. Select the final appearance and feel before approving production."
+      },
+      {
+        "question": "Can a mushroom stress ball carry my company logo?",
+        "answer": "Mark your preferred logo position and size on the cap, back or stem. We review a readable area around the curved surface, cap pattern and face artwork, then confirm the decoration method. Check small lettering at actual size on the sample."
+      },
+      {
+        "question": "Can I order the mushroom color collection as a mixed assortment?",
+        "answer": "The multicolor image is a style reference. MOQ is 500 pieces per shape and per color. Send the styles and quantity split you want, then ask us to quote any mixed display packing separately. The illustrated concept is AI-generated and needs development and sample approval."
+      },
+      {
+        "question": "How slowly does the PU mushroom squishy recover after squeezing?",
+        "answer": "The product is developed for slow-rise recovery, but the pictures do not show a timed recovery test. Send a reference sample or squeeze-and-release video for the response you need. Approve softness, recovery and surface finish on a physical sample."
+      },
+      {
+        "question": "What information is needed for a wholesale mushroom squishy quote?",
+        "answer": "Send the selected mushroom design, dimensions, quantity for each color, logo or face artwork, packaging choice and delivery postcode. Include your required arrival date. Request tooling or sample charges, unit pricing, packaging and freight as separate items so you can compare order quantities."
+      }
+    ],
     "custom-pickle-squishy-stress-balls": [
       {
         "question": "Can I customize a pickle squishy or cucumber-shaped stress ball from my artwork?",

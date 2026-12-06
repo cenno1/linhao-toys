@@ -13,7 +13,7 @@ type ProductGalleryProps = {
 export default function ProductGallery({ productName, items, videoSrc }: ProductGalleryProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const active = items[activeIndex];
-  const preserveFullImage = active.src.includes("/cat-soft-rubber-squishy-toys/") || active.src.includes("/custom-pickle-squishy-stress-balls/");
+  const preserveFullImage = active.src.includes("/cat-soft-rubber-squishy-toys/") || active.src.includes("/custom-pickle-squishy-stress-balls/") || active.src.includes("/custom-mushroom-pu-squishy-toys/");
   const imageFit = active.src.includes("custom-pu-cruise-ship-squishy") || active.src.includes("dumpling-squishy-blind-box") || active.src.includes("custom-croissant-squishy") || active.src.includes("dumpling-advent-calendar-") || active.src.includes("pu-wrist-reflex-training-ball") || active.src.includes("custom-pu-high-rebound-ball") || active.src.includes("premium-custom-pu-character-figure") || active.src.includes("ultra-slow-rising-realistic-pu-food-squishy") || active.src.includes("custom-toast-waffle-pu-squishy-toys") ? "object-contain" : "object-cover";
   const useOriginalImage = active.src.includes("ready-stock-halloween-butter-bar-squishy") || active.src.includes("ready-stock-chocolate-bar-squishy") || active.src.includes("squeaky-tongue-popping-animal-squishy");
 

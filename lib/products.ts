@@ -49,6 +49,54 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "custom-mushroom-pu-squishy-toys",
+    "name": "Custom Mushroom Squishy Toys — Slow-Rising PU Stress Balls",
+    "category": "Custom PU Foam / Mushroom Character Toys",
+    "tag": "Custom Cap, Colors & Face · MOQ 500",
+    "customMaterial": "PU",
+    "note": "Create a mushroom squishy range for gift shops, character merchandise or branded giveaways. The main reference photo shows a red cap with white spots above a yellow stem with large eyes and pink cheeks. Customize the cap outline, stem proportions, surface pattern and original face artwork in slow-rising polyurethane (PU) foam. The multicolor sheet offers additional cap and face directions for review; choose your preferred style and confirm its PU foam construction on a sample. The small red-cap illustration is an AI-generated design concept, not a product photograph. This listing covers non-electronic mushroom squeeze toys. For a private-label or promotional mushroom stress ball, send your logo and mark the preferred decoration area. MOQ is 500 pieces per shape and per color. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the agreed project schedule; approval, sample shipment and freight transit are separate. Send the target height, cap width, quantity split, retail packaging choice, delivery postcode and arrival date for a wholesale quotation. Approve the softness, recovery response, dimensions and finish on the physical sample before production. No measured size, unit weight or recovery time is established by the reference images.",
+    "seoTitle": "Mushroom Squishy Toys | Custom PU Stress Balls Wholesale",
+    "seoDescription": "Custom mushroom squishy toys in slow-rising PU foam. Choose cap shapes, kawaii faces, colors, logos and retail packaging. MOQ 500 per shape and color. Get a quote.",
+    "alt": "Red mushroom squishy reference with white cap spots, a yellow stem, large black eyes and pink cheeks",
+    "keywords": [
+      "mushroom squishy",
+      "custom mushroom squishy toys",
+      "mushroom stress ball",
+      "slow rising mushroom squishy",
+      "PU foam mushroom squeeze toy",
+      "kawaii mushroom squishy",
+      "mushroom squishy wholesale",
+      "custom mushroom stress balls with logo",
+      "toadstool squishy toy",
+      "slow rebound mushroom toys"
+    ],
+    "images": {
+      "hero": "/images/products/custom-mushroom-pu-squishy-toys/red-cap-mushroom-reference.png"
+    },
+    "gallery": [
+      {
+        "id": "red-cap-reference",
+        "src": "/images/products/custom-mushroom-pu-squishy-toys/red-cap-mushroom-reference.png",
+        "label": "Red-cap mushroom product appearance reference"
+      },
+      {
+        "id": "color-style-reference",
+        "src": "/images/products/custom-mushroom-pu-squishy-toys/mushroom-color-style-reference.png",
+        "label": "Mushroom color and face references — confirm the selected PU design"
+      },
+      {
+        "id": "design-concept",
+        "src": "/images/products/custom-mushroom-pu-squishy-toys/mushroom-design-concept.png",
+        "label": "AI-generated design concept — not a product photograph"
+      }
+    ],
+    "lastModified": "2026-12-06",
+    "minimumOrderQuantity": 500,
+    "featured": true,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "custom-pickle-squishy-stress-balls",
     "name": "Custom Pickle Squishy & Logo Stress Balls — Slow-Rising Squeeze Toys",
     "category": "Custom PU Foam / Food-Shaped Promotional Toys",
