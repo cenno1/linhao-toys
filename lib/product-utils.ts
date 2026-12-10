@@ -29,6 +29,41 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-bull-mascot-stress-toy": {
+    specifications: [
+      { label: "Material", value: "Polyurethane (PU) foam" },
+      { label: "Design reference", value: "Green bull mascot with LINHAO logo artwork in an AI-edited branding mockup; final artwork is approved on the physical sample" },
+      { label: "Branding brief", value: "Supply your logo artwork, character reference and marked decoration positions for layout review" },
+      { label: "Optional QR destination", value: "For requested QR code printing, supply the exact destination URL you want encoded and the preferred code position for artwork review." },
+      { label: "QR print review", value: "Check code size, contrast, clear space and curvature at the proposed position. Verify scanning on the decorated physical sample before production approval." },
+      { label: "Dimensions and squeeze feel", value: "Confirm height, width, depth, unit weight and squeeze response on the selected sample; no measured dimensions or timed recovery result are specified by the image" },
+      { label: "Packing", value: "Confirm individual packing, pieces per retail pack and shipping-carton quantity in the quotation" }
+    ],
+    customization: [
+      "Bull mascot artwork and character proportions for sample review",
+      "Body colors and facial artwork placement",
+      "Company logo size, colors and decoration position",
+      "QR code artwork, exact destination URL and print-area review",
+      "Requested dimensions and squeeze feel for sample approval",
+      "Individual or branded retail packaging requirements"
+    ],
+    useCases: [
+      "Brand mascot merchandise and corporate gifts",
+      "Trade-show and event promotional giveaways",
+      "Retail character-toy and novelty gift collections",
+      "Promotional projects linking to a brand website or campaign page"
+    ],
+    buyerBrief: [
+      "Your mascot reference or original character artwork",
+      "Target height, width and depth, with measurement units",
+      "Total quantity, starting at 500 pieces, and requested color allocation",
+      "Logo artwork with the desired position and print size marked",
+      "Exact QR destination URL and preferred code position; include any existing QR artwork",
+      "Packing format, pieces per retail pack and artwork requirements",
+      "Destination country, postcode and required arrival date"
+    ],
+    packagingAnswer: "Send the required individual-bag, card or retail-box format and pieces per pack. Confirm artwork, packing costs and shipping-carton details in the quotation. The branding mockup does not specify included packaging."
+  },
   "custom-twisted-marshmallow-squishy": {
     "specifications": [
       {
@@ -2400,6 +2435,36 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): 
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-bull-mascot-stress-toy": [
+      {
+        question: "What is this bull mascot stress toy made from?",
+        answer: "The product uses polyurethane (PU) foam. Review the softness, squeeze response and surface finish on a physical sample. The image does not establish a fixed recovery time."
+      },
+      {
+        question: "Can the bull mascot carry our own company logo and character artwork?",
+        answer: "Yes. Send your original or authorized mascot artwork, logo file, colors and the proposed decoration positions. We review the layout and character details for sampling; your order uses the artwork you approve. The LINHAO branding shown is a presentation mockup."
+      },
+      {
+        question: "Can I customize a QR code on a mascot stress toy?",
+        answer: "Send your chosen destination URL and the preferred code position for a QR printing review. Review print size, contrast and clear space around the code, especially where the foam surface curves. Check that the decorated physical sample opens the intended page when scanned with different phones under normal lighting before approving QR printing for production. A digital layout alone does not establish printed scan performance."
+      },
+      {
+        question: "What is the minimum order for this custom bull stress toy?",
+        answer: "MOQ is 500 pieces. Send the total quantity and requested design, color and packaging allocation so the quotation can confirm the order configuration."
+      },
+      {
+        question: "Does the product image show a finished customer order?",
+        answer: "No. It is an AI-edited LINHAO branding mockup made from the supplied bull appearance reference, with the original branding replaced. It illustrates company logo placement for review. Confirm the final appearance and decoration on the physical sample; any requested QR printing needs its own artwork and sample scan review."
+      },
+      {
+        question: "How long do sampling and production take?",
+        answer: "The schedule is confirmed after the mascot artwork, decoration method, quantity and packing are reviewed. Include your required arrival date and destination so the quotation can separate sample approval, production and freight transit."
+      },
+      {
+        question: "What should I send for a custom mascot and QR code quotation?",
+        answer: "Send the character reference, target dimensions, quantity, logo artwork, exact QR destination URL, decoration positions, packing requirements and delivery postcode. Request sample or setup charges, unit pricing, packaging and freight as separate quotation items."
+      }
+    ],
     "custom-twisted-marshmallow-squishy": [
       {
         "question": "What is this marshmallow squishy made from?",
