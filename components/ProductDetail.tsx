@@ -52,7 +52,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
   const buyerBrief = getProductBuyerBrief(product);
   const relatedProducts = getRelatedProducts(product);
   const faqs = getProductFAQs(product);
-  const categoryPath = getProductCategoryLandingPath(product.filterGroup);
+  const categoryPath = getProductCategoryLandingPath(product.filterGroup, product.slug);
 
   return (
     <main>

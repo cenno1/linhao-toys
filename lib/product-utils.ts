@@ -2401,6 +2401,13 @@ export function getProductBuyerBrief(product: Product): string[] {
   ];
 }
 
+const promotionalStressToySlugs = [
+  "custom-bull-mascot-stress-toy",
+  "custom-tooth-shaped-pu-stress-balls",
+  "custom-football-player-slow-rising-squishy",
+  "premium-custom-pu-character-figure",
+];
+
 export function getRelatedProducts(product: Product, limit = 3): Product[] {
   if (limit <= 0) return [];
   const candidates = products.filter((item) => item.slug !== product.slug);
@@ -2422,12 +2429,22 @@ export function getRelatedProducts(product: Product, limit = 3): Product[] {
       : item.filterGroup === product.filterGroup
         ? 1
         : 2;
-  return [...candidates]
-    .sort((a, b) => score(a) - score(b) || casePriority(a) - casePriority(b))
-    .slice(0, limit);
+  const ranked = [...candidates].sort(
+    (a, b) => score(a) - score(b) || casePriority(a) - casePriority(b),
+  );
+  if (promotionalStressToySlugs.includes(product.slug)) {
+    const curated = promotionalStressToySlugs
+      .map((slug) => candidates.find((item) => item.slug === slug))
+      .filter((item): item is Product => Boolean(item));
+    const selectedSlugs = new Set(curated.map((item) => item.slug));
+    return [...curated, ...ranked.filter((item) => !selectedSlugs.has(item.slug))]
+      .slice(0, limit);
+  }
+  return ranked.slice(0, limit);
 }
 
-export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup): string {
+export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, slug?: string): string {
+  if (slug && promotionalStressToySlugs.includes(slug)) return "/custom-stress-ball-manufacturer";
   if (filterGroup === "squishy") return "/wholesale-squishy-toys";
   if (filterGroup === "bag-charms") return "/custom-plush-bag-charms";
   return "/products";
