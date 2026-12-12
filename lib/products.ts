@@ -2031,27 +2031,54 @@ export const products: Product[] = [
   "filterGroup": "squishy"
 },
   {
-    slug: "transparent-gel-cube-squishy",
-    name: "Custom Transparent Gel Cube Sensory Squishy",
-    category: "Sensory Stress Cube · Wholesale",
-    tag: "High Search Interest",
-    note: "Clear rounded sensory cubes with colorful transparent finishes and optional glitter effects for tactile, desk and gift assortments. Customize dimensions, firmness, color, inclusions and retail packaging after material review.",
-    seoTitle: "Transparent Gel Cube Squishy Manufacturer",
-    seoDescription: "Source custom transparent gel cube squishies with buyer-specified firmness, colors, inclusions and private-label retail packaging.",
-    alt: "custom transparent gel cube squishy sensory stress cube wholesale supplier",
-    keywords: [
-      "gel cube squishy",
-      "sensory stress cube wholesale",
-      "clear squishy cube manufacturer",
-      "custom stress relief toys",
-      "transparent sensory toy",
-      "bulk squishy cubes",
-    ],
-    images: images("transparent-gel-cube-squishy", "/images/products/transparent-gel-cube-squishy/hero.png"),
-    featured: true,
-    bestseller: true,
-    filterGroup: "squishy",
+  "slug": "transparent-gel-cube-squishy",
+  "name": "Sugar Squishy Ice Cubes — Glitter, Marble & Ocean Styles",
+  "category": "TPR Ice Cube Squishy / Wholesale",
+  "tag": "500 per style · Mix colors",
+  "note": "Choose glitter, marble-pattern or ocean-animal ice cube squishies for your sensory toy range. Each cube has a TPR outer shell and petroleum jelly filling with a dense, maltose-like squeeze feel. The minimum order is 500 pieces per style, with mixed colors allowed within that style. Send your style selection, color quantities and packing requirements for a wholesale quote.",
+  "seoTitle": "Sugar Squishy Ice Cubes Wholesale | TPR, MOQ 500",
+  "seoDescription": "TPR sugar squishy ice cubes with petroleum jelly filling and maltose-like feel. Choose glitter, marble or ocean styles. MOQ 500 per style; mixed colors allowed.",
+  "alt": "Pink, blue, purple and yellow glitter sugar squishy ice cubes with rounded corners",
+  "keywords": [
+    "sugar squishy",
+    "ice cube squishy",
+    "sugar squishy cube",
+    "glitter squishy cube",
+    "marble squishy cube",
+    "ocean animal squishy cube",
+    "transparent squishy cube",
+    "TPR stress cube",
+    "petroleum jelly filled squishy",
+    "wholesale squishy cubes",
+    "bulk ice cube squeeze toys"
+  ],
+  "images": {
+    "hero": "/images/products/transparent-gel-cube-squishy/glitter-sugar-squishy-cubes.png",
+    "detail": "/images/products/transparent-gel-cube-squishy/marble-ice-cube-squishies.png"
   },
+  "gallery": [
+    {
+      "id": "glitter",
+      "src": "/images/products/transparent-gel-cube-squishy/glitter-sugar-squishy-cubes.png",
+      "label": "Glitter cubes — pink, blue, purple and yellow"
+    },
+    {
+      "id": "marble",
+      "src": "/images/products/transparent-gel-cube-squishy/marble-ice-cube-squishies.png",
+      "label": "Marble-pattern cubes — colored swirl designs"
+    },
+    {
+      "id": "ocean",
+      "src": "/images/products/transparent-gel-cube-squishy/ocean-animal-squishy-cubes.png",
+      "label": "Clear ocean cubes with fish, whale and octopus figures"
+    }
+  ],
+  "lastModified": "2026-12-12",
+  "minimumOrderQuantity": 500,
+  "featured": true,
+  "detailsOnRequest": true,
+  "filterGroup": "squishy"
+},
   {
   "slug": "capybara-squishy-assortment",
   "name": "Custom Capybara PU Squishy Toys",

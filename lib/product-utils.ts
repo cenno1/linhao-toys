@@ -2035,23 +2035,59 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   ],
   "packagingAnswer": "Steamer-style presentation packaging and individual blind boxes can be developed from your brief. Share the packaging construction, dimensions, branding, number of characters and assortment ratio. Packaging samples, cost and final packing details are approved separately; the supplied images do not show finished packaging."
 },  "transparent-gel-cube-squishy": {
-    specifications: [
-      { label: "Material route", value: "Clear elastomer or gel-style construction selected after firmness and market review" },
-      { label: "Visual options", value: "Transparent color, glitter, suspended inclusions or clean crystal appearance" },
-      { label: "Packaging route", value: "Protective bag, tray, retail box or gift-set presentation" },
-    ],
-    customization: [
-      "Cube dimensions and corner radius",
-      "Firmness, squeeze resistance and rebound behavior",
-      "Transparent colors and visual inclusions",
-      "Surface finish and dust-control review",
-      "Protective inner tray or individual bag",
-      "Retail box, barcode and private-label artwork",
-    ],
-    useCases: ["Desk sensory ranges", "Lifestyle gift sets", "Color assortments", "Online marketplace multipacks"],
-    buyerBrief: ["Target dimensions", "Preferred resistance or reference sample", "Color and inclusion directions", "Quantity per color", "Packaging and destination market"],
-    packagingAnswer: "Because clear and soft surfaces can show marks or collect dust, the protective bag, tray and outer box should be confirmed during sampling rather than after the product is approved.",
-  },
+  "specifications": [
+    {
+      "label": "Outer shell",
+      "value": "Thermoplastic rubber (TPR)"
+    },
+    {
+      "label": "Filling",
+      "value": "Petroleum jelly"
+    },
+    {
+      "label": "Squeeze feel",
+      "value": "Dense, maltose-like hand feel. The term sugar squishy describes the feel; it does not mean the filling is sugar or maltose."
+    },
+    {
+      "label": "Glitter style",
+      "value": "Rounded translucent cubes with glitter in pink, blue, purple and yellow."
+    },
+    {
+      "label": "Marble style",
+      "value": "Rounded cubes with contrasting colored swirl lines."
+    },
+    {
+      "label": "Ocean style",
+      "value": "Transparent colored cubes with small fish, whale or octopus figures inside."
+    },
+    {
+      "label": "Mixed-color MOQ",
+      "value": "500 pieces per style. You may mix colors within a style; separate styles each require 500 pieces."
+    },
+    {
+      "label": "Size and packing",
+      "value": "Request the cube dimensions, unit weight, pieces per retail pack and carton quantity for your selected style."
+    }
+  ],
+  "customization": [
+    "Color assortment within each selected style",
+    "Logo placement and packaging artwork for quotation review",
+    "Individual packs, retail boxes or display quantities for quotation"
+  ],
+  "useCases": [
+    "Sensory toy and fidget assortments",
+    "Toy and gift shop counter displays",
+    "Ocean-themed or colorful desk gift collections"
+  ],
+  "buyerBrief": [
+    "Selected style — glitter, marble or ocean — and at least 500 pieces for each",
+    "Color quantities within each selected style",
+    "Required cube size and packing format",
+    "Logo or packaging artwork if needed",
+    "Delivery country, postcode and requested arrival date"
+  ],
+  "packagingAnswer": "Tell us how many cubes you want per retail pack or display and the color assortment. We will confirm the protective packing, pack dimensions, carton quantity and cost in the quotation. The assortment photos illustrate styles and colors, rather than a fixed retail pack."
+},
   "capybara-squishy-assortment": {
     specifications: [
       { label: "Material route", value: "PU slow-rise or approved squeeze material selected for the required feel and finish" },
@@ -2497,6 +2533,32 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "transparent-gel-cube-squishy": [
+  {
+    "question": "What does sugar squishy mean for these ice cubes?",
+    "answer": "It describes their dense, maltose-like squeeze feel. These cubes have a TPR outer shell and petroleum jelly filling, not a sugar or maltose filling. They are non-edible squeeze toys."
+  },
+  {
+    "question": "Can I mix colors in a 500-piece order?",
+    "answer": "Yes. You can mix colors within one style from 500 pieces. For example, 250 pink and 250 blue glitter cubes meet the glitter style minimum. Each additional style has its own 500-piece minimum."
+  },
+  {
+    "question": "Can I split 500 pieces across glitter, marble and ocean styles?",
+    "answer": "Each style requires 500 pieces. If you order all three styles, the combined minimum is 1,500 pieces. You may choose a color mix within each style."
+  },
+  {
+    "question": "How do the three ice cube squishy styles differ?",
+    "answer": "The glitter style has a sparkling translucent finish. The marble style has contrasting swirl lines. The ocean style has small sea-animal figures inside clear colored cubes. Ask for the dimensions and a sample of the style you select to compare the feel."
+  },
+  {
+    "question": "Can I request custom logo or retail packaging?",
+    "answer": "Send your logo artwork, proposed placement and packaging brief for review. Include the quantity of each style and color, plus the number of cubes per retail pack or counter display. Decoration and packing options will be confirmed in the quote."
+  },
+  {
+    "question": "How do I get pricing and a delivery schedule?",
+    "answer": "Send the style, color quantities, packing preference, destination postcode and requested arrival date. Ask for unit price, any sample or setup charges, packing cost and freight to be listed separately. The schedule is confirmed with the order specification."
+  }
+],
     "apple-squishy": [
       {
         "question": "Can I mix red and green apple squishies in a 500-piece order?",
