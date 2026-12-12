@@ -49,6 +49,48 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "apple-squishy",
+    "name": "Apple Squishy — Red & Green TPR Fruit Squeeze Toys",
+    "category": "TPR Fruit Squishy / Wholesale",
+    "tag": "Mix colors · 500 total",
+    "note": "Order red and green apple squishies together from 500 pieces total. Each apple has a flexible TPR shell, a petroleum jelly filling and a glossy, glittery finish. The red apple has a clear leaf and stem, while the green apple has a short clear stem. Tell us how many of each color you want and how you plan to pack them for retail.",
+    "seoTitle": "Apple Squishy Wholesale | Red & Green TPR Fruit Toys",
+    "seoDescription": "Buy red and green TPR apple squishies with petroleum jelly filling. Mix both colors in a 500-piece order. Request wholesale pricing and packaging options.",
+    "alt": "Glossy red apple squishy with fine glitter, a clear stem and a translucent leaf",
+    "keywords": [
+      "apple squishy",
+      "TPR apple squishy",
+      "red apple squishy",
+      "green apple squishy",
+      "glitter apple squeeze toy",
+      "petroleum jelly filled squishy",
+      "apple stress ball",
+      "wholesale fruit squishies",
+      "bulk apple squishy toys"
+    ],
+    "images": {
+      "hero": "/images/products/apple-squishy/red-apple-squishy.png",
+      "detail": "/images/products/apple-squishy/green-apple-squishy.png"
+    },
+    "gallery": [
+      {
+        "id": "red-apple",
+        "src": "/images/products/apple-squishy/red-apple-squishy.png",
+        "label": "Red apple with clear leaf"
+      },
+      {
+        "id": "green-apple",
+        "src": "/images/products/apple-squishy/green-apple-squishy.png",
+        "label": "Green apple in hand"
+      }
+    ],
+    "lastModified": "2026-12-12",
+    "minimumOrderQuantity": 500,
+    "featured": true,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "custom-bull-mascot-stress-toy",
     "name": "Custom Bull Mascot Stress Toy — Logo & QR Code Gifts",
     "category": "PU Mascot Stress Toy / Brand Promotional Gifts",

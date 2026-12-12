@@ -29,6 +29,51 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "apple-squishy": {
+    "specifications": [
+      {
+        "label": "Outer shell",
+        "value": "Thermoplastic rubber (TPR)"
+      },
+      {
+        "label": "Filling",
+        "value": "Petroleum jelly"
+      },
+      {
+        "label": "Red apple",
+        "value": "Translucent red with fine glitter and a clear leaf on the stem"
+      },
+      {
+        "label": "Green apple",
+        "value": "Bright green with fine glitter and a short clear stem"
+      },
+      {
+        "label": "Color mix",
+        "value": "Red and green count toward one combined minimum of 500 pieces."
+      },
+      {
+        "label": "Dimensions",
+        "value": "Ask for the diameter and overall height including the stem or leaf before choosing a display box."
+      }
+    ],
+    "customization": [
+      "Red and green quantities in the same order",
+      "Logo artwork and placement review on the curved surface",
+      "Single packs or an assorted retail display for quotation"
+    ],
+    "useCases": [
+      "Fruit-themed sensory toy assortments",
+      "Toy and gift shop counter displays",
+      "Apple-themed promotional gifts"
+    ],
+    "buyerBrief": [
+      "Number of red and green apples, totaling at least 500 pieces",
+      "Preferred individual packing or display count",
+      "Logo artwork and intended position, if needed",
+      "Delivery country, postcode and requested arrival date"
+    ],
+    "packagingAnswer": "Send the number of apples per display and your preferred red and green mix. We will confirm the pack layout, carton quantity and cost in the quote."
+  },
   "custom-bull-mascot-stress-toy": {
     specifications: [
       { label: "Material", value: "Polyurethane (PU) foam" },
@@ -2452,6 +2497,24 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "apple-squishy": [
+      {
+        "question": "Can I mix red and green apple squishies in a 500-piece order?",
+        "answer": "Yes. The minimum is 500 pieces in total across both colors. For example, you can request 250 red apples and 250 green apples in one order."
+      },
+      {
+        "question": "What is inside the apple squishy?",
+        "answer": "Each apple has a TPR outer shell filled with petroleum jelly. It is a squeeze toy and is not edible."
+      },
+      {
+        "question": "How do the red and green apples differ?",
+        "answer": "The red apple has a clear leaf and stem. The green apple has a short clear stem. When planning a retail display, allow space above the red apple for its leaf."
+      },
+      {
+        "question": "How do I request a wholesale quote for the apple squishies?",
+        "answer": "Send the quantity of each color, your packing preference and destination postcode. For branded packaging, include your artwork and the number of toys per pack."
+      }
+    ],
     "custom-bull-mascot-stress-toy": [
       {
         question: "What is this bull mascot stress toy made from?",
