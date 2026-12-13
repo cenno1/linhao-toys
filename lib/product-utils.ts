@@ -29,6 +29,128 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "stretchable-animal-toys": {
+    "specifications": [
+      {
+        "label": "Construction",
+        "value": "Flexible thermoplastic rubber (TPR) shell with sand filling"
+      },
+      {
+        "label": "Cat colors",
+        "value": "White with orange stripes, charcoal with green, gray with yellow, and orange with dark stripes"
+      },
+      {
+        "label": "Mixed order",
+        "value": "500 pieces per style. A mix of 125 cats in each of the four colors meets the minimum."
+      },
+      {
+        "label": "Display size",
+        "value": "Ask for the resting length and the height to the tip of the raised tail before sizing a display box."
+      },
+      {
+        "label": "Sample review",
+        "value": "The images are AI-enhanced style references. Check the stripe finish and stretch feel on a physical sample."
+      }
+    ],
+    "customization": [
+      "Mix of four striped cat colors",
+      "Units per display or individual pack",
+      "Retail card or box artwork for review"
+    ],
+    "useCases": [
+      "Cat-themed gift collections",
+      "Toy shop counter displays",
+      "Stretchable animal toy assortments"
+    ],
+    "buyerBrief": [
+      "Quantity of each cat color",
+      "Single packs or number of cats per display",
+      "Destination country, postal code and delivery date"
+    ],
+    "packagingAnswer": "Share the color split and counter display size. We can quote for packing that leaves enough room for the upright tail."
+  },
+  "stretchy-sea-animals": {
+    "specifications": [
+      {
+        "label": "Construction",
+        "value": "Flexible thermoplastic rubber (TPR) shell with sand filling"
+      },
+      {
+        "label": "Shark",
+        "value": "Golden body with a pale underside, open mouth and forked tail"
+      },
+      {
+        "label": "Other shapes",
+        "value": "Speckled dolphin, blue squid and turtle with a raised orange shell"
+      },
+      {
+        "label": "Color and quantity",
+        "value": "500 pieces per style. Colors can be mixed within the same animal shape."
+      },
+      {
+        "label": "Sample review",
+        "value": "The images are AI-enhanced style references. Confirm the colors, dimensions and weight of each animal on the sample."
+      }
+    ],
+    "customization": [
+      "Shark-only orders or a selection of animal shapes",
+      "Color quantities by shape",
+      "Individual packaging or display layout for review"
+    ],
+    "useCases": [
+      "Aquarium gift shops",
+      "Marine-themed toy collections",
+      "Ocean animal sensory assortments"
+    ],
+    "buyerBrief": [
+      "Number of sharks, dolphins, squid and turtles required",
+      "Preferred color mix for each shape",
+      "Retail pack count and display dimensions",
+      "Delivery postcode and requested arrival date"
+    ],
+    "packagingAnswer": "Send the animal choices and pack layout. Check clearance around the shark fin, the squid tentacles and the turtle shell when you review a packaging sample."
+  },
+  "stretchy-noodle-fidget-toys": {
+    "specifications": [
+      {
+        "label": "Material",
+        "value": "Thermoplastic rubber (TPR)"
+      },
+      {
+        "label": "Shape",
+        "value": "Multiple wavy strands gathered together in one bundle"
+      },
+      {
+        "label": "Colors shown",
+        "value": "Pink, green, yellow, red, blue and purple"
+      },
+      {
+        "label": "Mixed order",
+        "value": "500 pieces per style with colors mixed to your requested quantities"
+      },
+      {
+        "label": "Sample review",
+        "value": "The image is an AI-enhanced color reference. Ask for the resting length, strand thickness and bundle weight before approving a sample."
+      }
+    ],
+    "customization": [
+      "Color selection and quantities",
+      "Number of bundles per pack",
+      "Packing and retail label options for quotation"
+    ],
+    "useCases": [
+      "Fidget toy collections",
+      "Party favor assortments",
+      "Gift shop counter packs"
+    ],
+    "buyerBrief": [
+      "Quantity by color for the wavy bundle style",
+      "Required bundle length and number of bundles per pack",
+      "Preferred label or retail pack format",
+      "Shipping destination and required arrival date"
+    ],
+    "packagingAnswer": "Send the number of bundles you need in each pack and the preferred mix of colors. We will confirm the pack count and outer carton quantity in the quotation."
+  },
   "apple-squishy": {
     "specifications": [
       {
@@ -2533,6 +2655,52 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "stretchable-animal-toys": [
+      {
+        "question": "Can I order 500 stretchy cats in four colors?",
+        "answer": "Yes. The minimum is 500 pieces per style. For an even assortment, request 125 white, 125 charcoal, 125 gray and 125 orange cats. You can also specify a different color split."
+      },
+      {
+        "question": "What is inside each stretchable cat?",
+        "answer": "Sand fills the flexible TPR shell. The filling shifts when you squeeze the body, so you can knead the cat and change its shape."
+      },
+      {
+        "question": "How should I size a counter display for the cats?",
+        "answer": "Measure the resting body length and the height to the tip of the curled tail on your sample. Send the usable width and depth of the tray and the number of cats you want to display."
+      }
+    ],
+    "stretchy-sea-animals": [
+      {
+        "question": "Can I order the stretchy shark on its own?",
+        "answer": "Yes. Start with 500 sharks and tell us your preferred colors. The dolphin, squid and turtle are separate styles, each with its own 500-piece minimum."
+      },
+      {
+        "question": "Can I combine sharks and dolphins to reach 500 pieces?",
+        "answer": "The mixed-color option applies within one style. An order of both sharks and dolphins starts at 500 of each, or 1,000 pieces in total."
+      },
+      {
+        "question": "What are the stretchy sea animals filled with?",
+        "answer": "The shark, dolphin, squid and turtle all have a flexible TPR outer shell and a sand filling."
+      },
+      {
+        "question": "What do I need for a wholesale sea animal quote?",
+        "answer": "List quantities and colors for each animal. Include your packing preference and delivery postcode. For a shared display, ask for the packed dimensions of the tallest fin and widest shell."
+      }
+    ],
+    "stretchy-noodle-fidget-toys": [
+      {
+        "question": "Is each fidget toy one long string or a bundle?",
+        "answer": "Each piece is a bundle of thin, wavy TPR strands. The image shows six color options. The number of bundles in a retail pack depends on your order."
+      },
+      {
+        "question": "Can I mix colors in the minimum order?",
+        "answer": "Yes. For example, 200 blue, 150 pink and 150 purple bundles meet the minimum of 500 pieces for the same style."
+      },
+      {
+        "question": "What dimensions should I check before choosing packaging?",
+        "answer": "Ask for the length of a relaxed bundle, its width at the gathered end and the thickness of the strands. Check how the wavy ends sit in your proposed pack before approving the layout."
+      }
+    ],
     "transparent-gel-cube-squishy": [
   {
     "question": "What does sugar squishy mean for these ice cubes?",

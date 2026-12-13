@@ -49,6 +49,115 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "stretchable-animal-toys",
+    "name": "Stretchable Animal Toys — Sand-Filled Striped Cats",
+    "category": "TPR Stretchy Cats / Wholesale",
+    "tag": "4 cat colors",
+    "note": "These striped cats have a rounded body, short paws and a curled tail. Pull gently across the body to stretch the flexible TPR shell, or squeeze the sand filling to reshape the cat. Order from 500 pieces per style and mix the four cat colors in one order.",
+    "seoTitle": "Stretchable Animal Toys | Sand-Filled TPR Cats",
+    "seoDescription": "Wholesale stretchy cat toys with a TPR shell and sand filling. Mix four striped cat colors from 500 pieces per style. Request a quote for your assortment.",
+    "alt": "White, charcoal, gray and orange stretchable cat toys with contrasting stripes and curled tails",
+    "keywords": [
+      "stretchable animal toys",
+      "stretchy cat",
+      "sand filled cat toy",
+      "stretchy cat stress toy",
+      "TPR stretch animals",
+      "wholesale stretchy cats"
+    ],
+    "images": {
+      "hero": "/images/products/stretchy-toys/striped-stretchy-cats.png",
+      "detail": "/images/products/stretchy-toys/stretchy-cat-demonstration.png"
+    },
+    "gallery": [
+      {
+        "id": "cats",
+        "src": "/images/products/stretchy-toys/striped-stretchy-cats.png",
+        "label": "Four striped cat colors"
+      },
+      {
+        "id": "stretch",
+        "src": "/images/products/stretchy-toys/stretchy-cat-demonstration.png",
+        "label": "Gray cat stretch illustration"
+      }
+    ],
+    "lastModified": "2026-12-13",
+    "minimumOrderQuantity": 500,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
+    "slug": "stretchy-sea-animals",
+    "name": "Stretchy Sea Animals — Stretchy Shark, Dolphin, Squid & Turtle",
+    "category": "Sand-Filled TPR Animals / Wholesale",
+    "tag": "4 sea animals",
+    "note": "Choose the stretchy shark with an open jaw and upright dorsal fin, or build an ocean display with the dolphin, squid and turtle. Each toy has a flexible TPR shell filled with sand. Order from 500 pieces per style, with mixed colors available within each style.",
+    "seoTitle": "Stretchy Sea Animals | Stretchy Shark & TPR Toys",
+    "seoDescription": "Source sand-filled TPR sea animals in bulk. Choose a stretchy shark, dolphin, squid or turtle. Mix colors within each style from 500 pieces per style.",
+    "alt": "Sand-filled TPR sea animals including a speckled dolphin, blue squid, orange-shelled turtle and golden shark",
+    "keywords": [
+      "stretchy sea animals",
+      "stretchy shark",
+      "stretchable animal toys",
+      "sand filled shark toy",
+      "stretchy sea creatures",
+      "TPR ocean animal toys",
+      "wholesale shark squeeze toys"
+    ],
+    "images": {
+      "hero": "/images/products/stretchy-toys/stretchy-sea-animals.png",
+      "detail": "/images/products/stretchy-toys/stretchy-shark.png"
+    },
+    "gallery": [
+      {
+        "id": "sea-animals",
+        "src": "/images/products/stretchy-toys/stretchy-sea-animals.png",
+        "label": "Dolphin, squid, turtle and shark"
+      },
+      {
+        "id": "shark",
+        "src": "/images/products/stretchy-toys/stretchy-shark.png",
+        "label": "Stretchy shark close-up"
+      }
+    ],
+    "lastModified": "2026-12-13",
+    "minimumOrderQuantity": 500,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
+    "slug": "stretchy-noodle-fidget-toys",
+    "name": "Stretchy Noodle Fidget Toys — Wavy TPR Sensory Strings",
+    "category": "TPR Sensory Toys / Wholesale",
+    "tag": "6 colors shown",
+    "note": "Each stretchy noodle toy gathers multiple wavy TPR strands into a soft bundle. Pull the strands gently, fan them out or gather them in one hand. Choose a single color or mix colors from 500 pieces per style. Tell us how many bundles you want in each retail pack.",
+    "seoTitle": "Stretchy Noodle Fidget Toys | TPR Sensory Strings",
+    "seoDescription": "Wholesale stretchy noodles with multiple wavy TPR strands. Choose a color mix from 500 pieces per style and request pricing for individual packs or assortments.",
+    "alt": "Six bundles of wavy TPR fidget noodles draped over a hand in pink, green, yellow, red, blue and purple",
+    "keywords": [
+      "stretchy noodle fidget toys",
+      "stretchy noodles",
+      "TPR sensory strings",
+      "stretchy spaghetti toy",
+      "multi strand fidget noodles",
+      "wholesale stretchy string toys"
+    ],
+    "images": {
+      "hero": "/images/products/stretchy-toys/stretchy-noodle-fidget-toys.png"
+    },
+    "gallery": [
+      {
+        "id": "noodles",
+        "src": "/images/products/stretchy-toys/stretchy-noodle-fidget-toys.png",
+        "label": "Six colors of wavy noodle bundles in hand"
+      }
+    ],
+    "lastModified": "2026-12-13",
+    "minimumOrderQuantity": 500,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "apple-squishy",
     "name": "Apple Squishy — Red & Green TPR Fruit Squeeze Toys",
     "category": "TPR Fruit Squishy / Wholesale",
