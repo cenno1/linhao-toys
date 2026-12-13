@@ -29,6 +29,44 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-food-squishy-fidget-toys": {
+    "specifications": [
+      {
+        "label": "Burger",
+        "value": "Choose the bun color and face artwork. Check that the cheese and lettuce layers stay visible when you view the burger through the front of the pack."
+      },
+      {
+        "label": "Fries",
+        "value": "The fries and carton form one toy. Check the molded tips against the top of the box so the lid closes without bending them."
+      },
+      {
+        "label": "Soda can",
+        "value": "Choose the can color and send your logo. Check that the name reads clearly on the curved front when the can sits beside the burger."
+      },
+      {
+        "label": "Set example",
+        "value": "One burger, one fries toy and one soda can per box. For 500 boxes, quote 500 of each shape in one colorway, plus the cost of packing them together."
+      }
+    ],
+    "customization": [
+      "Face artwork and colors for each shape",
+      "Logo on the fries carton or soda can",
+      "Individual boxes and counter displays",
+      "Three-piece gift boxes or blind bags for review"
+    ],
+    "useCases": [
+      "A three-piece meal set for a restaurant promotion",
+      "Individually boxed food squishies for toy shop counters",
+      "A collectible blind-bag series with a specified mix of designs"
+    ],
+    "buyerBrief": [
+      "Number of complete sets or individual toys per shape and colorway",
+      "Target dimensions, face artwork and logo position for each toy",
+      "One toy per pack or three together, plus packs per display",
+      "Delivery country, postal code and requested arrival date"
+    ],
+    "packagingAnswer": "The photo shows individual boxes and a counter display. Send the finished pack dimensions, the number of toys per box and the quantity of boxes per display for a packaging quote."
+  },
   "house-squishy": {
     "specifications": [
       {
@@ -2693,6 +2731,20 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-food-squishy-fidget-toys": [
+      {
+        "question": "Can I split 500 toys between the burger, fries and soda?",
+        "answer": "Each shape in each colorway starts at 500 pieces. For a first order of 500 toys, choose one design in one colorway. To include all three, plan for at least 1,500 toys."
+      },
+      {
+        "question": "Can I sell the fast food squishies separately and as sets?",
+        "answer": "Yes. For example, 500 of each design gives you enough for 400 three-piece sets and 100 individual packs of each design. Specify both quantities so we can quote the two packing formats separately."
+      },
+      {
+        "question": "How do I order the collection in blind bags?",
+        "answer": "Specify how many toys go in each bag and how often each design should appear in a display. For a guaranteed burger, fries and soda in every pack, request a fixed three-piece set. Review the packed sample before approving the artwork and mix."
+      }
+    ],
     "house-squishy": [
       {
         "question": "Can you put our company logo on a house squishy?",

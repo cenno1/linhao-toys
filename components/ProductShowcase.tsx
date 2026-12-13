@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import { products, type ProductFilterGroup } from "@/lib/products";
 
@@ -15,6 +15,7 @@ type ProductShowcaseProps = {
   cardTags?: Record<string, string>;
   showFilters?: boolean;
   limit?: number;
+  newSquishyCount?: number;
   imageFit?: "cover" | "contain";
   showCatalogLink?: boolean;
   eyebrow?: string;
@@ -39,6 +40,7 @@ export default function ProductShowcase({
   cardTags,
   showFilters = true,
   limit,
+  newSquishyCount = 0,
   imageFit = "cover",
   showCatalogLink = false,
   eyebrow = "REAL SAMPLE GALLERY",
@@ -48,36 +50,59 @@ export default function ProductShowcase({
   const [activeFilter, setActiveFilter] =
     useState<FilterOption["value"]>(initialFilter);
 
-  const visibleProducts = useMemo(
-    () => {
-      const filtered =
-        activeFilter === "all"
-          ? products
-          : products.filter((p) => p.filterGroup === activeFilter);
+  const filtered =
+    activeFilter === "all"
+      ? products
+      : products.filter((p) => p.filterGroup === activeFilter);
 
-      const selectedProducts = productSlugs
-        ? filtered.filter((product) => productSlugs.includes(product.slug))
-        : filtered;
+  const selectedProducts = productSlugs
+    ? filtered.filter((product) => productSlugs.includes(product.slug))
+    : filtered;
 
-      // Rank only the requested surface; preserve catalog order for other callers.
-      const priority = new Map(prioritySlugs?.map((slug, index) => [slug, index]));
-      const orderedProducts = prioritySlugs
-        ? [...selectedProducts].sort(
-            (a, b) =>
-              (priority.get(a.slug) ?? Number.MAX_SAFE_INTEGER) -
-              (priority.get(b.slug) ?? Number.MAX_SAFE_INTEGER),
-          )
-        : selectedProducts;
+  // Rank only the requested surface; preserve catalog order for other callers.
+  const priority = new Map(prioritySlugs?.map((slug, index) => [slug, index]));
+  const orderedProducts = prioritySlugs
+    ? [...selectedProducts].sort(
+        (a, b) =>
+          (priority.get(a.slug) ?? Number.MAX_SAFE_INTEGER) -
+          (priority.get(b.slug) ?? Number.MAX_SAFE_INTEGER),
+      )
+    : selectedProducts;
 
-      return limit ? orderedProducts.slice(0, limit) : orderedProducts;
-    },
-    [activeFilter, limit, productSlugs, prioritySlugs],
-  );
+  const visibleProducts = limit ? orderedProducts.slice(0, limit) : orderedProducts;
+
+  // New products are prepended to the catalog. Editing an older item does not promote it.
+  const arrivals = newSquishyCount > 0
+    ? products.filter((item) => item.filterGroup === "squishy").slice(0, newSquishyCount)
+    : [];
+  const remaining = arrivals.length ? visibleProducts.filter((p) => !arrivals.includes(p)) : visibleProducts;
 
   return (
     <section id="products" className="section v7-products">
       <div className="shell">
-        <div className="v7-heading">
+        {arrivals.length > 0 && (
+          <section id="new-squishy-toys" className="mb-12 scroll-mt-28" aria-labelledby="new-squishy-heading">
+            <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+              <h2 id="new-squishy-heading" className="text-3xl font-black tracking-tight text-slate-950">New squishy toys</h2>
+              <Link href="#more-products" className="text-sm font-bold text-blue-700 hover:underline">Browse the rest of the catalog ↓</Link>
+            </div>
+            <div className="v7-product-grid">
+              {arrivals.map((item) => (
+                <Link key={item.slug} href={`/products/${item.slug}`} className="group flex min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:border-blue-400 hover:shadow-md">
+                  <Image src={item.images.hero} alt={item.alt} width={600} height={600} sizes="(max-width: 980px) 46vw, 275px" className="aspect-square w-full object-contain p-2" />
+                  <div className="flex flex-1 flex-col border-t border-slate-100 p-3 sm:p-5">
+                    <span className="text-xs font-bold text-blue-700">{item.tag}</span>
+                    <h3 className="mb-4 mt-2 text-sm font-extrabold leading-snug text-slate-950 group-hover:text-blue-700 sm:text-lg">{item.name}</h3>
+                    <span className="mt-auto text-xs font-bold text-slate-600 sm:text-sm">
+                      {item.minimumOrderQuantity ? `From ${item.minimumOrderQuantity} pieces` : "See order details"} →
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+        <div id={newSquishyCount ? "more-products" : undefined} className="v7-heading scroll-mt-28">
           <div>
             <span className="eyebrow">{eyebrow}</span>
             <h2>{heading}</h2>
@@ -99,7 +124,7 @@ export default function ProductShowcase({
           ))}
         </div>}
         <div className="v7-product-grid">
-          {visibleProducts.map((p, index) => {
+          {remaining.map((p, index) => {
 
             return (
               <article className="v7-card" key={p.slug}>
@@ -109,7 +134,7 @@ export default function ProductShowcase({
                     alt={p.alt ?? p.name}
                     width={1200}
                     height={900}
-                    style={{ objectFit: p.slug === "house-squishy" || p.images.hero.includes("/stretchy-toys/") ? "contain" : imageFit }}
+                    style={{ objectFit: p.slug === "custom-food-squishy-fidget-toys" || p.slug === "house-squishy" || p.images.hero.includes("/stretchy-toys/") ? "contain" : imageFit }}
                     sizes="(max-width: 620px) 50vw, (max-width: 980px) 50vw, 25vw"
                     unoptimized={p.images.hero.includes("ready-stock-halloween-butter-bar-squishy") || p.images.hero.includes("ready-stock-chocolate-bar-squishy") || p.images.hero.includes("squeaky-tongue-popping-animal-squishy")}
                   />

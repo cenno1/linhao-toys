@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const reviewedPaths: Record<string, string> = {
     "/products": "2026-12-13",
     "/products/custom-food-grade-silicone-squishy": "2026-10-25",
-    "/custom-squishy-toy-manufacturer": "2026-11-19",
+    "/custom-squishy-toy-manufacturer": "2026-12-13",
     "/wholesale-squishy-toys": "2026-11-19",
     "/contact": "2026-11-19",
     "/custom-stress-ball-manufacturer": "2026-12-10",
@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/custom-blind-box-toys-manufacturer": "2026-11-23",
     "/slow-rising-squishy-wholesale": "2026-11-18",
     "": "2026-11-22",
-    "/resources": "2026-12-10",
+    "/resources": "2026-12-13",
     "/custom-pu-squishy-manufacturer": "2026-10-25",
     "/custom-pu-squishy-case-studies": "2026-11-08",
     "/custom-pu-squishy-case-studies/soft-foam-sampling": "2026-11-08",

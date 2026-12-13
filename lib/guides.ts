@@ -14,6 +14,8 @@ export type BuyerGuide = {
     heading: string;
     paragraphs: string[];
     figure?: { image: string; alt: string; caption: string; href: string; linkLabel: string };
+    comparison?: { image: string; alt: string; label: string; caption: string; href?: string }[];
+    demo?: { src: string; poster: string; label: string; caption: string; href: string };
     checklist?: string[];
     sources?: Array<{ label: string; href: string }>;
     table?: { columns: string[]; rows: string[][] };
@@ -1966,58 +1968,105 @@ export const buyerGuides: BuyerGuide[] = [
   },
   {
     slug: "pu-vs-tpr-vs-silicone-squishy-material-guide",
-    title: "PU vs. TPR vs. Silicone Squishy Toys: A Buyer Material Guide",
-    seoTitle: "PU vs TPR vs Silicone Squishy Material Guide",
-    description:
-      "Compare PU slow-rise, TPR or gel-style and silicone routes for custom squishy toys by feel, appearance, shape, packaging and sampling requirements.",
+    title: "All Types of Squishies by Material and Feel",
+    seoTitle: "All Types of Squishies | PU, TPR & Silicone",
+    description: "Compare slow-rising foam, stretchy shells, shifting fillings and soft silicone. Match the feel you want to a real toy and decide what to check on a sample.",
     eyebrow: "MATERIAL SELECTION",
-    updated: "2026-08-02",
-    readTime: "8 min read",
-    quickAnswer: "There is no single best squishy material. Choose the route that can meet the approved shape, squeeze feel, recovery, appearance, surface behavior, packaging and destination-market requirements, then verify the actual formulation through a physical sample.",
-    keywords: ["PU vs TPR squishy", "silicone squishy material", "squishy toy materials", "PU slow rise squishy", "TPR gel squishy"],
+    updated: "2026-12-13",
+    readTime: "4 min read",
+    quickAnswer: "Start with the action. For a dent that slowly disappears, try PU foam. For a shape you can knead or stretch, ask what is inside the TPR shell. A block-filled bar crackles, a sand-filled cat changes shape and a jelly-filled cube feels like thick syrup. For a silicone toy, compare the surface and flex of the actual piece.",
+    keywords: ["all types of squishies","types of squishy toys","PU vs TPR squishy","silicone squishy material","slow rising foam","sand filled squishies","sugar squishy"],
     sections: [
       {
-        heading: "Start with the required performance, not the material name",
-        paragraphs: [
-          "A buyer brief should describe what the finished product needs to do: target dimensions, squeeze resistance, recovery speed, surface feel, transparency, printed detail, intended age grade, sales channel and packaging. A material label by itself does not define the final experience because formulations and constructions vary.",
-          "Ask the manufacturer to recommend a practical route against the same written brief. Compare physical samples rather than assuming that products using a similar material name will feel or perform identically.",
+        "heading": "Which squishy matches the feel you want?",
+        "paragraphs": [
+          "Two bars can look like butter on a shelf and feel completely different in your hand. A molded foam bar forms a dent that rises back up. Loose blocks inside a flexible bar move against each other as you squeeze. Ask for the construction as well as the shape."
         ],
-        checklist: [
-          "Softness or squeeze resistance",
-          "Fast, slow or limited recovery",
-          "Opaque, translucent or transparent appearance",
-          "Required shape and surface detail",
-          "Expected handling and retail environment",
-          "Protective and retail packaging format",
-        ],
+        "table": {
+          "columns": [
+            "What the shopper does",
+            "Material and example",
+            "What to compare"
+          ],
+          "rows": [
+            [
+              "Press and watch it rise",
+              "Molded PU foam · butter stick",
+              "Press the long face. Watch the middle and corners recover."
+            ],
+            [
+              "Squeeze for a crackle",
+              "TPR shell with moving blocks · butter bar",
+              "Compare the sound and the movement of the pieces under the wrapper."
+            ],
+            [
+              "Knead and reshape",
+              "TPR shell with sand · striped cat",
+              "Feel how the filling shifts and how easily the body can be reshaped."
+            ],
+            [
+              "Compress with steady pressure",
+              "TPR shell with petroleum jelly · ice cube",
+              "Compare the syrup-like resistance and the movement at the corners."
+            ],
+            [
+              "Stretch between two hands",
+              "Flexible TPR strands · wavy noodles",
+              "Compare the pull of one strand with a small bundle. Watch the ends after release."
+            ],
+            [
+              "Press a flexible molded shape",
+              "Silicone · rabbit",
+              "Compare softness, surface tack and fine details in and out of the bag."
+            ],
+            [
+              "Squeeze through fabric",
+              "Plush cover over slow-rise PU foam",
+              "Check how the cover follows the core as it rises and whether the seams bunch up."
+            ]
+          ]
+        }
       },
       {
-        heading: "When a PU slow-rise route may fit",
-        paragraphs: [
-          "Molded PU foam routes are commonly considered for lightweight character, food and novelty shapes where buyers want a compressible body and visible recovery after squeezing. Density, skin, coating, print and geometry can all change the perceived feel and recovery.",
-          "The sample should be checked for recovery consistency, coating and print adhesion, odor expectations, shape return and how the surface behaves after repeated handling. Large thin areas and deep details may need feasibility adjustments.",
+        "heading": "Two butter squishies, two different orders",
+        "paragraphs": [
+          "If your store demonstration is a slow rise, request the foam version. If it depends on a crackling sound, request the moving-block version. Put the intended action next to the SKU in the order so the buying team and the factory can tell which sample to send."
         ],
+        "comparison": [
+          {
+            "image": "/images/products/ultra-slow-rising-realistic-pu-food-squishy/butter-stick.jpg",
+            "alt": "Yellow PU butter stick with green lettering",
+            "label": "Slow-rising PU foam",
+            "caption": "Watch the dent rise after the shopper lets go.",
+            "href": "/products/ultra-slow-rising-realistic-pu-food-squishy"
+          },
+          {
+            "image": "/images/products/custom-crunchy-butter-squishy/hero.png",
+            "alt": "Pink and mint TPR butter bars with printed wrappers",
+            "label": "Block-filled TPR",
+            "caption": "Squeeze the bar to move the blocks and hear the crackle.",
+            "href": "/products/custom-crunchy-butter-squishy"
+          }
+        ]
       },
       {
-        heading: "When a TPR or gel-style route may fit",
-        paragraphs: [
-          "TPR and related gel-style constructions may be reviewed for very soft, elastic, translucent or sticky sensory directions. The exact formulation, fill or skin construction and finished surface must be confirmed because market terms such as jelly, gel and taba do not identify one standardized material system.",
-          "Pay particular attention to surface transfer, dust pickup, leakage resistance where relevant, long-term deformation and protective packaging. The retail pack may be part of the functional product specification rather than a decorative afterthought.",
-        ],
+        "heading": "What does “sugar squishy” tell you about the filling?",
+        "paragraphs": [
+          "It describes a feel. LINHAO’s glitter, marble and ocean cubes use petroleum jelly inside a TPR shell. The slow movement feels like thick syrup. For another supplier’s cube, ask for the actual shell and filling before writing the packaging copy.",
+          "The word “taba” also leaves the construction open. Ask whether you are ordering molded silicone, a filled shell or another design. If the sample comes in a bag, check which surface the customer is meant to touch."
+        ]
       },
       {
-        heading: "When a silicone route may fit",
-        paragraphs: [
-          "A silicone route may be evaluated for flexible molded products requiring a different elastic feel, surface finish or detail level. It should not be selected only because the word silicone sounds premium; tooling, formulation, decoration, product size and commercial target still need review.",
-          "Confirm the approved grade or formulation, color, hardness reference, surface finish, print or molded details and the exact intended use. Ask for the recommendation to be tied to the product specification and destination market.",
+        "heading": "Choose a material for your design",
+        "paragraphs": [
+          "For a custom mascot, mark the edges that need to keep their shape and the features that can compress. LINHAO develops original PU shapes and offers customization on existing TPR molds. Confirm the silicone design and finish separately with a sample."
         ],
-      },
-      {
-        heading: "Approve a material through a product-specific sample",
-        paragraphs: [
-          "Request samples that represent the planned dimensions, geometry, color, surface and packaging as closely as practical. A material chip or unrelated stock toy can be useful for early discussion but should not replace approval of the actual product construction.",
-          "Record the agreed feel and behavior in writing and retain the approved reference. Final testing and documentation should match the selected material, colors, age grade and destination market rather than another product that only looks similar.",
-        ],
+        "checklist": [
+          "Describe the action you want a shopper to try.",
+          "Specify the exterior, core or filling and the surface finish.",
+          "Compare two samples of the same size under the same conditions.",
+          "Repeat the check after the toy has been packed and unpacked."
+        ]
       },
     ],
     faqs: [
@@ -2027,23 +2076,135 @@ export const buyerGuides: BuyerGuide[] = [
       { question: "What should be tested on a material sample?", answer: "Check squeeze feel, recovery, shape return, surface behavior, color, decoration, odor expectations, packaging compatibility and the requirements of the intended market." },
     ],
     relatedLinks: [
-      { label: "Custom squishy toy manufacturing", href: "/custom-squishy-toy-manufacturer" },
-      { label: "Taba-style sensory toy development", href: "/taba-squishy-manufacturer" },
-      { label: "Prepare a custom squishy brief", href: "/resources/how-to-prepare-custom-squishy-toy-brief" },
+      {
+        "label": "Sugar squishy cubes",
+        "href": "/products/transparent-gel-cube-squishy"
+      },
+      {
+        "label": "Sand-filled cats",
+        "href": "/products/stretchable-animal-toys"
+      },
+      {
+        "label": "Stretchy noodles",
+        "href": "/products/stretchy-noodle-fidget-toys"
+      },
+      {
+        "label": "Silicone rabbit",
+        "href": "/products/custom-food-grade-silicone-squishy"
+      },
+      {
+        "label": "Plush-covered PU designs",
+        "href": "/products/custom-plush-slow-rise-pu-foam-squishy"
+      },
+      {
+        "label": "Butter squishy comparison",
+        "href": "/resources/butter-squishy-crunchy-tpr-or-slow-rising-pu"
+      },
+      {
+        "label": "Sample approval checklist",
+        "href": "/resources/custom-squishy-toy-sample-approval-checklist"
+      },
+      {
+        "label": "Custom squishy manufacturing",
+        "href": "/custom-squishy-toy-manufacturer"
+      },
+      {
+        "label": "Taba toy options",
+        "href": "/taba-squishy-manufacturer"
+      }
     ],
   },
   {
     slug: "custom-squishy-toy-sample-approval-checklist",
-    title: "Custom Squishy Toy Sample Approval Checklist",
-    seoTitle: "Squishy Toy Sample Approval Checklist",
-    description:
-      "Use a practical checklist to approve custom squishy shape, dimensions, color, print, squeeze feel, recovery, packaging and production references.",
+    title: "How to Check High-Quality Squishies Before a Bulk Order",
+    seoTitle: "High-Quality Squishies | Sample Approval Checklist",
+    description: "See a real PU squeeze test frame by frame. Use the checklist to compare recovery, print, dimensions and packaging before approving your production sample.",
     eyebrow: "SAMPLING & QUALITY",
-    updated: "2026-08-02",
-    readTime: "7 min read",
-    quickAnswer: "Approve a custom squishy sample against one written specification covering shape, dimensions, appearance, squeeze behavior, decoration, accessories and packaging. Record every accepted change and keep the signed sample as the mass-production reference.",
-    keywords: ["squishy toy sample checklist", "custom squishy sample approval", "OEM toy sampling", "pre production sample toy", "squishy toy quality control"],
+    updated: "2026-12-13",
+    readTime: "6 min read",
+    quickAnswer: "Ask for two samples of the same design, one to keep as the approved reference and one to handle. Press the same area of each, compare how the shape returns and inspect the printed details. Check the packed toy again before signing off.",
+    keywords: ["high quality squishies","squishy toy sample checklist","custom squishy sample approval","squishy toy quality control","PU foam recovery test"],
     sections: [
+      {
+        "heading": "What a hand squeeze can show",
+        "paragraphs": [
+          "Watch the upper right edge of the blue PU sample in LINHAO’s workshop clip. The grip compresses the foam. Once the fingers open, a crease is still visible. Later in the same shot the edge looks rounder and the crease is less pronounced."
+        ],
+        "comparison": [
+          {
+            "image": "/images/cases/soft-foam-sampling/soft-pu-10.2.jpg",
+            "alt": "Fingers compressing a light blue foam sample under the thumb",
+            "label": "10.2 s · Grip",
+            "caption": "The hand holds the foam tightly."
+          },
+          {
+            "image": "/images/cases/soft-foam-sampling/soft-pu-11.9.jpg",
+            "alt": "Blue sample in an open palm with a visible indentation near the upper right edge",
+            "label": "11.9 s · Release",
+            "caption": "A fold remains at the upper right."
+          },
+          {
+            "image": "/images/cases/soft-foam-sampling/soft-pu-16.9.jpg",
+            "alt": "The same foam sample with a rounder outline and a shallower crease",
+            "label": "16.9 s · Recovery",
+            "caption": "The upper edge has rounded out."
+          }
+        ],
+        "demo": {
+          "src": "/videos/soft-foam-sampling-anonymized.mp4",
+          "poster": "/images/cases/soft-foam-sampling/sample-poster.webp",
+          "label": "Watch the 17-second PU sample squeeze test",
+          "caption": "These are timestamps in the original-speed clip. The client’s logo is obscured and the audio has been removed. The buyer requested an 8–12 second recovery. Verifying that target requires a timed test with a defined starting shape and end point.",
+          "href": "/custom-pu-squishy-case-studies/soft-foam-sampling"
+        }
+      },
+      {
+        "heading": "How to compare recovery between two samples",
+        "paragraphs": [
+          "Set both samples on the same surface, with a ruler in view and a camera fixed at the side. Record each starting height. Agree on a compression depth, hold time and recovery point with the supplier before you begin."
+        ],
+        "checklist": [
+          "Mark the press point and use the same depth and hold time on both pieces.",
+          "Start timing at release. Stop at the agreed height and keep the full clip.",
+          "Repeat under the same conditions. Record each result, including any remaining crease.",
+          "Try the same check after unpacking a sample from the proposed retail box."
+        ]
+      },
+      {
+        "heading": "Record the decision for each check",
+        "paragraphs": [
+          "Use one row per check and sample revision. If the print is approved but the box needs a change, name the open item and request a new packed sample. Keep the agreed reference with the purchase order."
+        ],
+        "table": {
+          "columns": [
+            "Check",
+            "Evidence to keep",
+            "When to request a revision"
+          ],
+          "rows": [
+            [
+              "Shape and size",
+              "Front and side photos with measurements",
+              "A key dimension falls outside the agreed tolerance."
+            ],
+            [
+              "Foam recovery",
+              "Original video, test conditions and times for each trial",
+              "The result misses the agreed range or a fold persists beyond the agreed check point."
+            ],
+            [
+              "Logo and paint",
+              "Close-up of the same area before and after handling",
+              "The print shifts from the proof or the finish cracks."
+            ],
+            [
+              "Packing",
+              "Photo before closing the box and immediately after opening",
+              "The lid presses on a raised feature or leaves a lasting dent."
+            ]
+          ]
+        }
+      },
       {
         heading: "Identify the exact sample version",
         paragraphs: [
@@ -2100,6 +2261,7 @@ export const buyerGuides: BuyerGuide[] = [
       { question: "Should packaging be approved with the product inside?", answer: "Yes. Fit, protection, sealing, display orientation, labeling and carton quantity should be reviewed as a complete packed unit." },
     ],
     relatedLinks: [
+      {"label":"Compare PU, TPR and silicone by feel","href":"/resources/pu-vs-tpr-vs-silicone-squishy-material-guide"},
       { label: "Prepare the manufacturing brief", href: "/resources/how-to-prepare-custom-squishy-toy-brief" },
       { label: "Custom squishy manufacturing service", href: "/custom-squishy-toy-manufacturer" },
       { label: "Discuss sampling requirements", href: "/contact" },

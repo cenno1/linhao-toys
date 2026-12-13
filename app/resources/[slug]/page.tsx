@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guide = getBuyerGuide((await params).slug);
   if (!guide) return {};
   const title = guide.seoTitle ?? guide.title;
-  const cover = guide.caseStudy ?? guide.sections.find((section) => section.figure)?.figure;
+  const cover = guide.caseStudy ?? guide.sections.find((section) => section.figure)?.figure ?? guide.sections.find((section) => section.comparison)?.comparison?.[0];
   return {
     title,
     description: guide.description,
@@ -47,7 +47,7 @@ export default async function GuidePage({ params }: Props) {
   if (!guide) notFound();
 
   const url = absoluteUrl(`/resources/${guide.slug}`);
-  const cover = guide.caseStudy ?? guide.sections.find((section) => section.figure)?.figure;
+  const cover = guide.caseStudy ?? guide.sections.find((section) => section.figure)?.figure ?? guide.sections.find((section) => section.comparison)?.comparison?.[0];
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -136,6 +136,45 @@ export default async function GuidePage({ params }: Props) {
                     <p key={paragraph} className="text-base leading-8 text-slate-600">{paragraph}</p>
                   ))}
                 </div>
+                {section.comparison && (
+                  <div className={`mt-7 grid gap-3 sm:gap-5 ${section.comparison.length === 3 ? "grid-cols-3" : "grid-cols-1 sm:grid-cols-2"}`}>
+                    {section.comparison.map((view) => (
+                      <figure key={view.image} className="min-w-0">
+                        <Image
+                          src={view.image}
+                          alt={view.alt}
+                          width={view.href ? 900 : 720}
+                          height={view.href ? 900 : 1280}
+                          sizes={view.href ? "(min-width: 640px) 408px, 95vw" : "(min-width: 896px) 270px, 30vw"}
+                          className={`w-full rounded-xl border border-slate-200 bg-white object-contain ${view.href ? "aspect-square" : "aspect-[9/16]"}`}
+                        />
+                        <figcaption className="mt-3 text-xs leading-5 text-slate-600 sm:text-sm sm:leading-6">
+                          {view.href ? (
+                            <Link href={view.href} className="block font-bold text-blue-700 underline underline-offset-4">{view.label} →</Link>
+                          ) : <strong className="block text-slate-950">{view.label}</strong>}
+                          {view.caption}
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                )}
+                {section.demo && (
+                  <div className="mt-6 rounded-2xl bg-slate-50 p-5">
+                    <p className="text-sm leading-6 text-slate-700">{section.demo.caption}</p>
+                    <details className="mt-4">
+                      <summary className="cursor-pointer font-bold text-blue-700">{section.demo.label}</summary>
+                      <video
+                        controls playsInline muted preload="none"
+                        poster={section.demo.poster}
+                        aria-label={section.demo.label}
+                        className="mx-auto mt-5 aspect-[9/16] w-full max-w-xs rounded-xl"
+                      >
+                        <source src={section.demo.src} type="video/mp4" />
+                      </video>
+                    </details>
+                    <Link href={section.demo.href} className="mt-3 inline-block text-sm font-bold text-blue-700 underline">Read the original sample brief →</Link>
+                  </div>
+                )}
                 {section.figure && (
                   <figure className="mt-8 overflow-hidden rounded-3xl border border-slate-200">
                     <Link href={section.figure.href}>

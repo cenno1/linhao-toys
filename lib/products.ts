@@ -1213,21 +1213,23 @@ export const products: Product[] = [
 },
 {
   "slug": "custom-food-squishy-fidget-toys",
-  "name": "Custom Food Squishy Fidget Toys — Wholesale Bulk & Blind Bags",
+  "name": "Custom Fast Food Squishies – Burger, Fries & Soda Set",
   "customMaterial": "PU",
-  "category": "Custom PU Food Squishy / Wholesale Bulk",
-  "tag": "Custom Fidget Toys · Food Blind-Bag Series",
-  "note": "Create custom food squishy fidget toys in slow-rising PU for wholesale bulk orders, collectible blind bags and desk gift collections. The supplied product case shows smiling burger, popcorn, soda, taco, pizza, donut and fries designs with individual boxes and a countertop display. Customize original food shapes, dimensions, facial expressions, colors, softness or hardness, recovery feel, optional scent, logo details and packaging. For squishy toys wholesale bulk programs, specify the selected designs, quantity per shape and color, assortment ratios and unit packing. Blind bags, individual boxes and branded displays can be developed for your collection; the photo shows boxed display packaging rather than a finished blind-bag format. Final artwork, feel and packing follow the approved physical sample. MOQ is 500 pieces per shape and 500 pieces per color. Send your artwork for 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days, excluding sample delivery, approval and freight transit. These are non-edible PU squeeze toys for food-themed novelty retail, office desk gifting and promotional assortments.",
-  "seoTitle": "Custom Food Squishy Fidget Toys | Wholesale Bulk & Blind Bags",
-  "seoDescription": "Custom PU food squishy fidget toys for wholesale bulk and blind-bag collections. Original shapes, faces, scent and branded packaging. MOQ 500 per shape and color.",
-  "alt": "PU food squishy assortment with smiling burger popcorn soda taco pizza donuts and fries beside individual boxes and a countertop display",
+  "category": "Slow-Rising PU Foam / Wholesale",
+  "tag": "Three-piece combo",
+  "note": "Build a set of slow-rising PU foam toys with a smiling burger, a carton of fries and a soda can. For 500 complete sets in one colorway per shape, request 500 of each design, or 1,500 toys in total. The photo shows individual boxes in a counter display. Ask for a separate quote to pack all three toys together.",
+  "seoTitle": "Fast Food Squishies | Burger, Fries & Soda Sets",
+  "seoDescription": "Order custom PU fast food squishies in bulk. Get a quote for burger, fries and soda toys in individual boxes or a three-piece set. MOQ 500 per shape and color.",
+  "alt": "Smiling burger, green soda can and fries in a blue carton among other PU food squishies on a boxed counter display",
   "keywords": [
-    "custom fidget toys",
-    "squishy toys wholesale bulk",
-    "custom food squishy toys",
+    "fast food squishies",
+    "burger squishy",
+    "french fries squishy",
+    "soda can squishy",
+    "custom food squishy fidget toys",
     "food squishy manufacturer",
-    "slow rising food squishies blind bag",
-    "PU food squishy wholesale"
+    "wholesale food squishies",
+    "food squishy blind bags"
   ],
   "images": {
     "hero": "/images/products/custom-food-squishy-fidget-toys.png"
@@ -1236,10 +1238,10 @@ export const products: Product[] = [
     {
       "id": "hero",
       "src": "/images/products/custom-food-squishy-fidget-toys.png",
-      "label": "Food squishy case · individual boxes and countertop display"
+      "label": "Boxed food squishies on a counter display"
     }
   ],
-  "lastModified": "2026-10-14",
+  "lastModified": "2026-12-13",
   "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import SeoLandingPage from "@/components/SeoLandingPage";
 import ProductInquiryForm from "@/components/ProductInquiryForm";
 import SourcingEvidence from "@/components/SourcingEvidence";
 
 export const metadata: Metadata = {
   title: "Custom Squishy Toys Manufacturer | PU OEM & Private Label",
-  description: "Custom squishy toys manufacturer for original PU food, animal and mascot designs. MOQ 500 per shape and color. Custom softness, scent, logo and packaging.",
+  description: "Meet LINHAO Toys, a squishy company making custom PU toys from your artwork. See real mascot, fruit and packaging samples. MOQ 500 per shape and color.",
   alternates: { canonical: "/custom-squishy-toy-manufacturer" },
-  keywords: ["custom squishy toys", "custom squishy toys manufacturer", "custom squishy toy manufacturer", "custom PU squishy toys", "OEM PU squishy manufacturer", "custom slow rising squishy toys", "custom TPR squeeze toys"],
+  keywords: ["squishy company", "custom squishy toys", "custom squishy toys manufacturer", "custom squishy toy manufacturer", "custom PU squishy toys", "OEM PU squishy manufacturer", "custom slow rising squishy toys", "custom TPR squeeze toys"],
   openGraph: {
     title: "Custom Squishy Toys Manufacturer | PU OEM & Private Label",
     description: "Custom PU shapes, recovery speeds, painted details and private-label packaging, plus selected TPR cube and smiley-face projects.",
@@ -24,19 +25,46 @@ export const metadata: Metadata = {
   },
 };
 
+const sampleCases = [
+  {
+    id: "animal-character",
+    image: "character-with-box.jpg",
+    alt: "PU animal character in an orange shirt and blue trousers beside its printed box",
+    title: "Character and retail box",
+    text: "The shirt and trousers give the character a distinct outline. Compare the toy with its box artwork, then check the fit of your packed sample.",
+    link: "View both character photos",
+  },
+  {
+    id: "robot-mascot",
+    image: "robot-mascot.jpg",
+    alt: "White PU robot mascot with a green expression on a black face panel",
+    title: "Mascot decoration",
+    text: "The robot’s green smile sits on a black panel. For a branded mascot, mark the position of each facial feature on the front view before reviewing the paint on the curved surface.",
+    link: "See the robot mascot",
+  },
+  {
+    id: "strawberry",
+    image: "strawberry.jpg",
+    alt: "Red PU strawberry with recessed seed details and a sculpted green top",
+    title: "Molded fruit texture",
+    text: "The strawberry’s recessed seeds give it texture. Specify which details should be molded into the foam and where the painted leaves should meet the red fruit.",
+    link: "Inspect the strawberry texture",
+  },
+];
+
 export default function Page() {
   return <SeoLandingPage
     path="/custom-squishy-toy-manufacturer"
     eyebrow="CUSTOM SQUISHY TOYS · FACTORY OEM & PRIVATE LABEL"
     title="Custom squishy toys manufacturer for original PU designs."
-    introduction="LINHAO is a custom squishy toys manufacturer developing PU foam toys from customer artwork for brands, retailers and promotional buyers. Create original character figures, realistic food, animal forms and other shapes. Customize dimensions, colors, hardness or softness, scent, printed or painted details and packaging. TPR customization is limited to existing molds and supports logo printing, colors, hand feel and custom packaging."
-    buyerNote="MOQ is 500 pieces per shape and 500 pieces per color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate."
+    introduction="LINHAO Toys is a squishy company that turns brand artwork into custom PU foam toys. We develop the shape, tune the squeeze and recovery, and prepare a decorated sample with your packaging for approval. For TPR toys, choose an existing mold and specify the colors, logo, feel and packaging."
+    buyerNote="Custom PU orders start at 500 pieces per shape and per color. Allow 12–15 days for sampling and typically 25–30 days for production after approval. Sample delivery, revisions and freight add time."
     productSlugs={["premium-custom-pu-character-figure","ultra-slow-rising-realistic-pu-food-squishy","capybara-squishy-assortment","dumpling-squishy-blind-box","custom-smiling-burger-squishy","custom-croissant-squishy","custom-pu-toast-squishy-blind-box","custom-pu-ice-skate-squishy","custom-pu-high-rebound-ball","custom-tpr-squishy-brand-inserts"]}
     preserveProductOrder
     productEyebrow="PU CASES & DESIGN REFERENCES"
     quoteLabel="Request a Custom Quote"
     quoteHref="#custom-squishy-quote"
-    lastReviewed="2026-11-19"
+    lastReviewed="2026-12-13"
     browseLabel="Explore custom designs"
     beforeProducts={
       <>
@@ -44,11 +72,48 @@ export default function Page() {
         <div className="mx-auto grid max-w-5xl gap-8 px-5 sm:px-6 lg:grid-cols-[.8fr_1.2fr]">
           <div>
             <h2 id="custom-quote-title" className="text-3xl font-black tracking-tight text-slate-950">Get a quote for your custom squishy</h2>
-            <p className="mt-4 leading-7 text-slate-600">Start with your email, estimated quantity and delivery country. Add your shape, logo or artwork if available; we can clarify the remaining details with you.</p>
-            <p className="mt-4 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-7 text-slate-800"><strong>MOQ: 500 pieces per shape and per color.</strong> Sampling: 12–15 days. Bulk production: 25–30 days. Confirm your order schedule; shipping time is separate.</p>
+            <p className="mt-4 leading-7 text-slate-600">Start with your email, estimated quantity and delivery country. Include a link to your design if available. We can clarify the remaining details with you.</p>
+            <p className="mt-4 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-7 text-slate-800"><strong>Have a similar design in mind?</strong> <Link href="#custom-samples" className="font-bold text-blue-700 underline">Compare three photographed samples</Link> and tell us which features matter most for your design.</p>
           </div>
           <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
             <ProductInquiryForm productName="Custom squishy toy manufacturing" />
+          </div>
+        </div>
+      </section>
+      <section id="custom-samples" aria-labelledby="custom-sample-title" className="scroll-mt-24 bg-white py-12">
+        <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+          <p className="text-xs font-black uppercase tracking-widest text-blue-700">Photographed PU samples</p>
+          <h2 id="custom-sample-title" className="mt-3 text-3xl font-black tracking-tight text-slate-950">What to check before you approve a custom toy</h2>
+          <div className="mt-7 grid gap-6 md:grid-cols-3">
+            {sampleCases.map((item) => (
+              <article key={item.id} className="flex flex-col overflow-hidden rounded-2xl border border-slate-200">
+                <Image
+                  src={`/images/cases/custom-pu/${item.image}`}
+                  alt={item.alt}
+                  width={1200}
+                  height={1600}
+                  sizes="(min-width: 1280px) 384px, (min-width: 768px) 31vw, 95vw"
+                  className="h-72 w-full bg-slate-50 object-contain lg:h-80"
+                />
+                <div className="flex flex-1 flex-col p-6">
+                  <h3 className="text-xl font-bold text-slate-950">{item.title}</h3>
+                  <p className="mb-5 mt-3 leading-7 text-slate-600">{item.text}</p>
+                  <Link href={`/custom-pu-squishy-case-studies#${item.id}`} className="mt-auto font-bold text-blue-700 hover:underline">{item.link} →</Link>
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="mt-6 grid gap-6 rounded-2xl bg-blue-50 p-6 md:grid-cols-2 sm:p-8">
+            <div>
+              <h3 className="text-xl font-bold text-slate-950">Check recovery on a physical sample</h3>
+              <p className="mt-3 leading-7 text-slate-700">A buyer requested an 8–12 second recovery time for a soft PU design. The workshop clip shows the sample being squeezed by hand. The timing in the brief was a target, so confirm recovery with a separate timed test.</p>
+              <Link href="/custom-pu-squishy-case-studies/soft-foam-sampling" className="mt-4 inline-block font-bold text-blue-700 hover:underline">Watch the 17-second sample video →</Link>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-slate-950">Match production to the approved sample</h3>
+              <p className="mt-3 leading-7 text-slate-700">Keep one approved sample with the latest artwork and written specifications. Agree on dimensions, color boundaries and squeeze checks with the factory, then verify labels and carton counts for each design.</p>
+              <Link href="/factory" className="mt-4 inline-block font-bold text-blue-700 hover:underline">Review our factory checks →</Link>
+            </div>
           </div>
         </div>
       </section>
@@ -69,12 +134,6 @@ export default function Page() {
               </article>
             ))}
           </div>
-          <aside className="mt-8 rounded-2xl border border-blue-200 bg-blue-50 p-7">
-            <p className="text-xs font-bold uppercase tracking-widest text-blue-700">Documented customer project</p>
-            <h3 className="mt-3 text-2xl font-bold text-slate-950">How do you check the feel of a custom PU sample?</h3>
-            <p className="mt-3 max-w-3xl leading-7 text-slate-600">In this anonymized project, the buyer asked for a soft PU shape with an 8–12 second recovery target. Watch the 17-second, original-speed clip to see how the sample responds to a hand squeeze. The case shows the buyer’s brief, design views and packaging concept alongside the sample video.</p>
-            <Link href="/custom-pu-squishy-case-studies/soft-foam-sampling" className="mt-5 inline-block font-bold text-blue-700 hover:underline">Watch the 17-second sample video →</Link>
-          </aside>
         </div>
       </section>
       </>
