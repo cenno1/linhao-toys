@@ -29,6 +29,43 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "house-squishy": {
+    "specifications": [
+      {
+        "label": "Material and feel",
+        "value": "Slow-rising polyurethane (PU) foam. Squeeze the house and release it to watch the roof and walls gradually return to shape."
+      },
+      {
+        "label": "Roof shape",
+        "value": "The wide charcoal roof leaves a long, smooth panel for a wordmark. The teal roof has a raised chimney, so keep the artwork below it."
+      },
+      {
+        "label": "Cottage design",
+        "value": "The round cottage has a textured red roof. For this style, ask about placing a short logo on the yellow wall or on a printed card."
+      },
+      {
+        "label": "Sample review",
+        "value": "The images are AI-rendered design references. Check the size, logo contrast and foam recovery on a physical sample before approving production."
+      }
+    ],
+    "customization": [
+      "House style and roof color",
+      "Logo size and print position",
+      "Door and window artwork",
+      "Individual packing or printed gift card"
+    ],
+    "useCases": [
+      "Real estate agents can pair a branded house squishy with a key handover card at closing.",
+      "Construction companies can use the wide roof for a builder’s name at a model home opening.",
+      "Home insurance agencies can print a short logo on the roof and put contact details on a separate card."
+    ],
+    "buyerBrief": [
+      "House style, target dimensions and quantity for each design",
+      "Logo artwork, print colors and preferred placement",
+      "Packing preferences, delivery postcode, country and event date"
+    ],
+    "packagingAnswer": "Tell us whether each house will go inside a welcome box or be handed out on its own. Send the box dimensions or card artwork so we can check the fit, including the chimney."
+  },
   "stretchable-animal-toys": {
     "specifications": [
       {
@@ -2609,6 +2646,7 @@ const promotionalStressToySlugs = [
   "custom-tooth-shaped-pu-stress-balls",
   "custom-football-player-slow-rising-squishy",
   "premium-custom-pu-character-figure",
+  "house-squishy",
 ];
 
 export function getRelatedProducts(product: Product, limit = 3): Product[] {
@@ -2655,6 +2693,24 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "house-squishy": [
+      {
+        "question": "Can you put our company logo on a house squishy?",
+        "answer": "Yes. The white LINHAO print on the teal roof is a placement mockup. Send your artwork for a layout that leaves room around the chimney and roof edges. We’ll confirm the printable area for your chosen size."
+      },
+      {
+        "question": "Which house shape works best for a real estate giveaway?",
+        "answer": "For a long brokerage name, choose the wide charcoal roof. For a simple symbol or short agency name, the compact teal roof works well. If you need a phone number and address too, put them on a card so the logo stays easy to read."
+      },
+      {
+        "question": "What is the minimum order for custom house stress balls?",
+        "answer": "Orders start at 500 pieces. If you want more than one shape, color or logo, send the quantity for each version so we can confirm the minimum and price for your mix."
+      },
+      {
+        "question": "What should we check on a slow-rising foam sample?",
+        "answer": "Squeeze the roof, release it and watch how the ridge and corners recover. Check that the logo is legible from the front when the house sits on a desk. For a boxed gift, measure the full height to the top of the chimney."
+      }
+    ],
     "stretchable-animal-toys": [
       {
         "question": "Can I order 500 stretchy cats in four colors?",

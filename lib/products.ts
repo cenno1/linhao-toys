@@ -49,6 +49,55 @@ function images(slug: string, hero: string): ProductImageSet {
 
 export const products: Product[] = [
   {
+    "slug": "house-squishy",
+    "name": "Custom House Squishy – Slow-Rising PU Foam Stress Ball",
+    "category": "House-Shaped Stress Balls / Custom Logo Gifts",
+    "tag": "Roof logo option",
+    "note": "Put your logo on the roof of a slow-rising PU foam house. Choose a wide roof for a long company name, a compact house for a short logo, or a round cottage with painted garden details. Orders start at 500 pieces.",
+    "seoTitle": "Custom House Squishy | PU Foam House Stress Balls",
+    "seoDescription": "Order slow-rising PU foam house stress balls with your logo. Compare three house designs for real estate, construction and insurance giveaways. MOQ 500 pieces.",
+    "alt": "Custom house squishy with white walls, a red door and a LINHAO logo mockup on the teal roof",
+    "keywords": [
+      "house squishy",
+      "house shaped stress balls",
+      "custom house stress balls with logo",
+      "slow rising PU foam squishy",
+      "real estate promotional gifts",
+      "construction company giveaways",
+      "home insurance promotional items"
+    ],
+    "images": {
+      "hero": "/images/products/house-squishy/linhao-house-squishy-logo-mockup.png",
+      "detail": "/images/products/house-squishy/teal-roof-house-squishy.png"
+    },
+    "gallery": [
+      {
+        "id": "roof-logo",
+        "src": "/images/products/house-squishy/linhao-house-squishy-logo-mockup.png",
+        "label": "LINHAO roof logo mockup"
+      },
+      {
+        "id": "plain-roof",
+        "src": "/images/products/house-squishy/teal-roof-house-squishy.png",
+        "label": "Plain teal roof"
+      },
+      {
+        "id": "wide-roof",
+        "src": "/images/products/house-squishy/dark-roof-house-stress-ball.png",
+        "label": "Wide charcoal roof"
+      },
+      {
+        "id": "round-cottage",
+        "src": "/images/products/house-squishy/round-cottage-squishy.png",
+        "label": "Round cottage, front and back"
+      }
+    ],
+    "lastModified": "2026-12-13",
+    "minimumOrderQuantity": 500,
+    "detailsOnRequest": true,
+    "filterGroup": "squishy"
+  },
+  {
     "slug": "stretchable-animal-toys",
     "name": "Stretchable Animal Toys — Sand-Filled Striped Cats",
     "category": "TPR Stretchy Cats / Wholesale",
