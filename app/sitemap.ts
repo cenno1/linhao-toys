@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { products } from "@/lib/products";
+import { productPicks } from "@/lib/product-picks";
 import { buyerGuides } from "@/lib/guides";
 import {
   localizedAlternates,
@@ -23,7 +24,7 @@ function absoluteLanguages(
 export default function sitemap(): MetadataRoute.Sitemap {
   // Keep dates tied to material page changes, not the date of each build.
   const reviewedPaths: Record<string, string> = {
-    "/products": "2026-12-13",
+    "/products": "2026-12-15",
     "/products/custom-food-grade-silicone-squishy": "2026-10-25",
     "/custom-squishy-toy-manufacturer": "2026-12-13",
     "/wholesale-squishy-toys": "2026-11-19",
@@ -36,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ai-sourcing-profile": "2026-11-19",
     "/custom-blind-box-toys-manufacturer": "2026-11-23",
     "/slow-rising-squishy-wholesale": "2026-11-18",
-    "": "2026-11-22",
+    "": "2026-12-15",
     "/resources": "2026-12-13",
     "/custom-pu-squishy-manufacturer": "2026-10-25",
     "/custom-pu-squishy-case-studies": "2026-11-08",
@@ -140,10 +141,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const hasLocalizedVersion = localizedProductSlugs.some(
         (localizedSlug) => localizedSlug === product.slug,
       );
+      // Only the reviewed catalog received the December 15 comparison cards.
+      const lastModified = [
+        product.lastModified,
+        reviewedPaths[`/products/${product.slug}`],
+        productPicks[product.slug] ? "2026-12-15" : undefined,
+      ].filter((date): date is string => Boolean(date)).sort().at(-1);
 
       return {
         url: absoluteUrl(`/products/${product.slug}`),
-        lastModified: reviewedPaths[`/products/${product.slug}`] ?? product.lastModified ?? (
+        lastModified: lastModified ?? (
           product.detailsOnRequest || product.availability === "ready-stock"
             ? SITE_LAST_MODIFIED
             : "2026-09-05"),

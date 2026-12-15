@@ -2687,41 +2687,6 @@ const promotionalStressToySlugs = [
   "house-squishy",
 ];
 
-export function getRelatedProducts(product: Product, limit = 3): Product[] {
-  if (limit <= 0) return [];
-  const candidates = products.filter((item) => item.slug !== product.slug);
-  const puCases = [
-    "premium-custom-pu-character-figure",
-    "ultra-slow-rising-realistic-pu-food-squishy",
-    "custom-pu-fruit-animal-figures",
-    "pu-slow-rise-animal-keychain",
-    "custom-pu-high-rebound-ball",
-  ];
-  const casePriority = (item: Product) => {
-    const index = puCases.indexOf(item.slug);
-    return product.customMaterial === "PU" && index >= 0 ? index : puCases.length;
-  };
-  // Prefer the confirmed material route, then the broader catalog category.
-  const score = (item: Product) =>
-    product.customMaterial && item.customMaterial === product.customMaterial
-      ? 0
-      : item.filterGroup === product.filterGroup
-        ? 1
-        : 2;
-  const ranked = [...candidates].sort(
-    (a, b) => score(a) - score(b) || casePriority(a) - casePriority(b),
-  );
-  if (promotionalStressToySlugs.includes(product.slug)) {
-    const curated = promotionalStressToySlugs
-      .map((slug) => candidates.find((item) => item.slug === slug))
-      .filter((item): item is Product => Boolean(item));
-    const selectedSlugs = new Set(curated.map((item) => item.slug));
-    return [...curated, ...ranked.filter((item) => !selectedSlugs.has(item.slug))]
-      .slice(0, limit);
-  }
-  return ranked.slice(0, limit);
-}
-
 export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, slug?: string): string {
   if (slug && promotionalStressToySlugs.includes(slug)) return "/custom-stress-ball-manufacturer";
   if (filterGroup === "squishy") return "/wholesale-squishy-toys";

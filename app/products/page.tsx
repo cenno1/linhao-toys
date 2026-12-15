@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import ProductShowcase from "@/components/ProductShowcase";
+import { priorityDescriptions, prioritySlugs, priorityTags } from "@/lib/product-picks";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 import PriorityBuyerGuides from "@/components/PriorityBuyerGuides";
@@ -28,6 +29,9 @@ export default function Products() {
       </div>
       <ProductShowcase
         newSquishyCount={4}
+        prioritySlugs={prioritySlugs}
+        cardTags={priorityTags}
+        cardDescriptions={priorityDescriptions}
         eyebrow="Wholesale & custom orders"
         heading="More designs by category"
         description="Open a design to see its materials, minimum order and customization options. Ask for a sample to confirm the finish and feel."

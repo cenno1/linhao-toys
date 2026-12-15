@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import TrustStrip from "@/components/TrustStrip";
 import ProductShowcase from "@/components/ProductShowcase";
+import { priorityDescriptions, prioritySlugs, priorityTags } from "@/lib/product-picks";
 import Capabilities from "@/components/Capabilities";
 import FactoryStory from "@/components/FactoryStory";
 import Certificates from "@/components/Certificates";
@@ -45,46 +46,40 @@ export const metadata: Metadata = {
 
 const homepagePrioritySlugs = [
   "custom-toast-waffle-pu-squishy-toys",
+  ...prioritySlugs,
   "custom-crunchy-butter-squishy",
-  "premium-custom-pu-character-figure",
   "ultra-slow-rising-realistic-pu-food-squishy",
   "custom-tpr-squishy-brand-inserts",
   "caramel-pudding-building-block-clay-squishy",
   "kawaii-smiley-banana-squishy-toys",
   "dumpling-squishy-blind-box",
   "pu-slow-rise-animal-keychain",
-  "grape-building-block-clay-squishy",
-  "custom-pu-ice-skate-squishy",
   "custom-pu-foam-realistic-fruit-squishy",
 ];
 
 const homepageDescriptions: Record<string, string> = {
+  ...priorityDescriptions,
   "custom-toast-waffle-pu-squishy-toys": "Turn your bakery artwork into slow-rising PU foam toys. See the toast and waffle sketches beside the finished shapes. MOQ 500 per shape and color.",
   "custom-crunchy-butter-squishy": "Existing TPR butter-bar mold with moving block filling and crackling sound. Customize colors, print and packaging.",
-  "premium-custom-pu-character-figure": "Actual PU sample photo and video. Custom character shapes, colors and packaging. MOQ 500 per shape and color.",
   "ultra-slow-rising-realistic-pu-food-squishy": "Real PU food samples and squeeze video. Customize shape, softness, scent and packaging. MOQ 500 per shape and color.",
   "custom-tpr-squishy-brand-inserts": "Existing TPR cube with custom logo-shaped inserts and retail packaging. Confirm insert design, minimum quantity and movement on a sample.",
   "caramel-pudding-building-block-clay-squishy": "TPR shell with clay and petroleum jelly filling. Clear retail packs and a countertop display. Wholesale MOQ 500 per style.",
   "kawaii-smiley-banana-squishy-toys": "Kawaii banana with a TPR shell and clay-based filling. Clear individual boxes and display tray. Wholesale MOQ 500 per style.",
   "dumpling-squishy-blind-box": "Custom PU dumplings with branded blind-box packaging. MOQ 500 per shape and color. View design references and a sample squeeze video.",
   "pu-slow-rise-animal-keychain": "PU animal keychains for blind-box and collectible ranges. Customize characters, colors and packaging; confirm assortment and quantities in your quote.",
-  "grape-building-block-clay-squishy": "Grape-shaped TPR shell with clay and petroleum jelly filling. Clear retail boxes and a fruit display tray. Wholesale MOQ 500 per style.",
-  "custom-pu-ice-skate-squishy": "Sports-themed PU ice-skate design with sculpted details. Customize colors, size and recovery feel. MOQ 500 per shape and color.",
   "custom-pu-foam-realistic-fruit-squishy": "Realistic PU strawberry reference with a hand-squeeze demonstration. Develop fruit shapes, colors and packaging. MOQ 500 per shape and color.",
 };
 
 const homepageTags: Record<string, string> = {
+  ...priorityTags,
   "custom-toast-waffle-pu-squishy-toys": "From Your Artwork",
   "custom-crunchy-butter-squishy": "Crunchy TPR",
-  "premium-custom-pu-character-figure": "Custom PU Character",
   "ultra-slow-rising-realistic-pu-food-squishy": "Slow-Rise PU Food",
   "custom-tpr-squishy-brand-inserts": "Custom Logo Inserts",
   "caramel-pudding-building-block-clay-squishy": "Retail Display",
   "kawaii-smiley-banana-squishy-toys": "Kawaii · MOQ 500",
   "dumpling-squishy-blind-box": "Custom PU Blind Box",
   "pu-slow-rise-animal-keychain": "PU Animal Keychains",
-  "grape-building-block-clay-squishy": "Retail Packaging",
-  "custom-pu-ice-skate-squishy": "Custom Sports Shape",
   "custom-pu-foam-realistic-fruit-squishy": "Realistic PU Fruit",
 };
 

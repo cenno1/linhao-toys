@@ -9,6 +9,8 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import PriorityBuyerGuides from "@/components/PriorityBuyerGuides";
 import PuCustomBuyingGuide from "@/components/PuCustomBuyingGuide";
 import type { Product } from "@/lib/products";
+import { characterSlug, priorityDescriptions } from "@/lib/product-picks";
+import { getRelatedProducts } from "@/lib/related-products";
 import {
   getCustomizationOptions,
   getProductCategoryLandingPath,
@@ -17,7 +19,6 @@ import {
   getProductGallery,
   getProductSpecifications,
   getProductUseCases,
-  getRelatedProducts,
 } from "@/lib/product-utils";
 
 const complianceDocs = [
@@ -51,6 +52,11 @@ export default function ProductDetail({ product }: ProductDetailProps) {
   const useCases = getProductUseCases(product);
   const buyerBrief = getProductBuyerBrief(product);
   const relatedProducts = getRelatedProducts(product);
+  // The food case study already links to this sample in its buying guide.
+  const showPaintSample = product.customMaterial === "PU" && !isReadyStock
+    && product.slug !== characterSlug
+    && product.slug !== "ultra-slow-rising-realistic-pu-food-squishy"
+    && !relatedProducts.some(item => item.slug === characterSlug);
   const faqs = getProductFAQs(product);
   const categoryPath = getProductCategoryLandingPath(product.filterGroup, product.slug);
 
@@ -267,6 +273,14 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                 </li>
               ))}
             </ul>
+            {showPaintSample && (
+              <p className="mt-5 text-sm leading-6 text-slate-300">
+                Choosing a paint finish? See how fine details look when the foam is squeezed in our{" "}
+                <Link href={`/products/${characterSlug}`} className="font-bold text-blue-300 underline underline-offset-4">
+                  PU character sample video
+                </Link>.
+              </p>
+            )}
             <Link href={categoryPath} className="mt-8 inline-flex text-sm font-black text-blue-400 hover:underline">
               Explore the related collection →
             </Link>
@@ -293,7 +307,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                     {item.name}
                   </Link>
                 </h3>
-                <p className="mt-3 line-clamp-3 text-sm leading-6 text-slate-600">{item.note}</p>
+                <p className="mt-3 line-clamp-3 text-sm leading-6 text-slate-600">{priorityDescriptions[item.slug] ?? item.note}</p>
                 <Link href={`/products/${item.slug}`} className="mt-5 inline-flex text-sm font-black text-blue-600">
                   View product →
                 </Link>
