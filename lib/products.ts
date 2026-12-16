@@ -1,3 +1,5 @@
+import { MINIMUM_ORDER_QUANTITY } from "./order-minimum";
+
 export type ProductFilterGroup =
   | "squishy"
   | "plush"
@@ -29,7 +31,7 @@ export type Product = {
   video?: string;
   videoUploadDate?: string;
   lastModified?: string;
-  minimumOrderQuantity?: number;
+  minimumOrderQuantity: number;
   featured?: boolean;
   bestseller?: boolean;
   availability?: "ready-stock";
@@ -47,15 +49,15 @@ function images(slug: string, hero: string): ProductImageSet {
   };
 }
 
-export const products: Product[] = [
+const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
   {
     "slug": "house-squishy",
     "name": "Custom House Squishy – Slow-Rising PU Foam Stress Ball",
     "category": "House-Shaped Stress Balls / Custom Logo Gifts",
     "tag": "Roof logo option",
-    "note": "Put your logo on the roof of a slow-rising PU foam house. Choose a wide roof for a long company name, a compact house for a short logo, or a round cottage with painted garden details. Orders start at 500 pieces.",
+    "note": "Put your logo on the roof of a slow-rising PU foam house. Choose a wide roof for a long company name, a compact house for a short logo, or a round cottage with painted garden details. Orders start at 1,000 pieces.",
     "seoTitle": "Custom House Squishy | PU Foam House Stress Balls",
-    "seoDescription": "Order slow-rising PU foam house stress balls with your logo. Compare three house designs for real estate, construction and insurance giveaways. MOQ 500 pieces.",
+    "seoDescription": "Order slow-rising PU foam house stress balls with your logo. Compare three house designs for real estate, construction and insurance giveaways. MOQ 1,000 pieces.",
     "alt": "Custom house squishy with white walls, a red door and a LINHAO logo mockup on the teal roof",
     "keywords": [
       "house squishy",
@@ -93,7 +95,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-13",
-    "minimumOrderQuantity": 500,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -102,9 +103,9 @@ export const products: Product[] = [
     "name": "Stretchable Animal Toys — Sand-Filled Striped Cats",
     "category": "TPR Stretchy Cats / Wholesale",
     "tag": "4 cat colors",
-    "note": "These striped cats have a rounded body, short paws and a curled tail. Pull gently across the body to stretch the flexible TPR shell, or squeeze the sand filling to reshape the cat. Order from 500 pieces per style and mix the four cat colors in one order.",
+    "note": "These striped cats have a rounded body, short paws and a curled tail. Pull gently across the body to stretch the flexible TPR shell, or squeeze the sand filling to reshape the cat. Order from 1,000 pieces per style and mix the four cat colors in one order.",
     "seoTitle": "Stretchable Animal Toys | Sand-Filled TPR Cats",
-    "seoDescription": "Wholesale stretchy cat toys with a TPR shell and sand filling. Mix four striped cat colors from 500 pieces per style. Request a quote for your assortment.",
+    "seoDescription": "Wholesale stretchy cat toys with a TPR shell and sand filling. Mix four striped cat colors from 1,000 pieces per style. Request a quote for your assortment.",
     "alt": "White, charcoal, gray and orange stretchable cat toys with contrasting stripes and curled tails",
     "keywords": [
       "stretchable animal toys",
@@ -131,7 +132,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-13",
-    "minimumOrderQuantity": 500,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -140,9 +140,9 @@ export const products: Product[] = [
     "name": "Stretchy Sea Animals — Stretchy Shark, Dolphin, Squid & Turtle",
     "category": "Sand-Filled TPR Animals / Wholesale",
     "tag": "4 sea animals",
-    "note": "Choose the stretchy shark with an open jaw and upright dorsal fin, or build an ocean display with the dolphin, squid and turtle. Each toy has a flexible TPR shell filled with sand. Order from 500 pieces per style, with mixed colors available within each style.",
+    "note": "Choose the stretchy shark with an open jaw and upright dorsal fin, or build an ocean display with the dolphin, squid and turtle. Each toy has a flexible TPR shell filled with sand. Order from 1,000 pieces per style, with mixed colors available within each style.",
     "seoTitle": "Stretchy Sea Animals | Stretchy Shark & TPR Toys",
-    "seoDescription": "Source sand-filled TPR sea animals in bulk. Choose a stretchy shark, dolphin, squid or turtle. Mix colors within each style from 500 pieces per style.",
+    "seoDescription": "Source sand-filled TPR sea animals in bulk. Choose a stretchy shark, dolphin, squid or turtle. Mix colors within each style from 1,000 pieces per style.",
     "alt": "Sand-filled TPR sea animals including a speckled dolphin, blue squid, orange-shelled turtle and golden shark",
     "keywords": [
       "stretchy sea animals",
@@ -170,7 +170,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-13",
-    "minimumOrderQuantity": 500,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -179,9 +178,9 @@ export const products: Product[] = [
     "name": "Stretchy Noodle Fidget Toys — Wavy TPR Sensory Strings",
     "category": "TPR Sensory Toys / Wholesale",
     "tag": "6 colors shown",
-    "note": "Each stretchy noodle toy gathers multiple wavy TPR strands into a soft bundle. Pull the strands gently, fan them out or gather them in one hand. Choose a single color or mix colors from 500 pieces per style. Tell us how many bundles you want in each retail pack.",
+    "note": "Each stretchy noodle toy gathers multiple wavy TPR strands into a soft bundle. Pull the strands gently, fan them out or gather them in one hand. Choose a single color or mix colors from 1,000 pieces per style. Tell us how many bundles you want in each retail pack.",
     "seoTitle": "Stretchy Noodle Fidget Toys | TPR Sensory Strings",
-    "seoDescription": "Wholesale stretchy noodles with multiple wavy TPR strands. Choose a color mix from 500 pieces per style and request pricing for individual packs or assortments.",
+    "seoDescription": "Wholesale stretchy noodles with multiple wavy TPR strands. Choose a color mix from 1,000 pieces per style and request pricing for individual packs or assortments.",
     "alt": "Six bundles of wavy TPR fidget noodles draped over a hand in pink, green, yellow, red, blue and purple",
     "keywords": [
       "stretchy noodle fidget toys",
@@ -202,7 +201,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-13",
-    "minimumOrderQuantity": 500,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -210,10 +208,10 @@ export const products: Product[] = [
     "slug": "apple-squishy",
     "name": "Apple Squishy — Red & Green TPR Fruit Squeeze Toys",
     "category": "TPR Fruit Squishy / Wholesale",
-    "tag": "Mix colors · 500 total",
-    "note": "Order red and green apple squishies together from 500 pieces total. Each apple has a flexible TPR shell, a petroleum jelly filling and a glossy, glittery finish. The red apple has a clear leaf and stem, while the green apple has a short clear stem. Tell us how many of each color you want and how you plan to pack them for retail.",
+    "tag": "Mix colors · 1,000 total",
+    "note": "Order red and green apple squishies together from 1,000 pieces total. Each apple has a flexible TPR shell, a petroleum jelly filling and a glossy, glittery finish. The red apple has a clear leaf and stem, while the green apple has a short clear stem. Tell us how many of each color you want and how you plan to pack them for retail.",
     "seoTitle": "Apple Squishy Wholesale | Red & Green TPR Fruit Toys",
-    "seoDescription": "Buy red and green TPR apple squishies with petroleum jelly filling. Mix both colors in a 500-piece order. Request wholesale pricing and packaging options.",
+    "seoDescription": "Buy red and green TPR apple squishies with petroleum jelly filling. Mix both colors in a 1,000-piece order. Request wholesale pricing and packaging options.",
     "alt": "Glossy red apple squishy with fine glitter, a clear stem and a translucent leaf",
     "keywords": [
       "apple squishy",
@@ -243,7 +241,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-12",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -252,10 +249,10 @@ export const products: Product[] = [
     "slug": "custom-bull-mascot-stress-toy",
     "name": "Custom Bull Mascot Stress Toy — Logo & QR Code Gifts",
     "category": "PU Mascot Stress Toy / Brand Promotional Gifts",
-    "tag": "PU Foam · Custom Logo & QR Code · MOQ 500",
-    "note": "Develop a bull mascot stress toy for brand merchandise, event giveaways and corporate gift programs. This PU foam design provides a starting point for reviewing character artwork, body colors and company logo placement. The green bull image is an AI-edited LINHAO branding mockup for logo-placement review, with the original branding replaced. It is a presentation reference, not a customer project record. If you need QR code printing, send your chosen destination URL, logo artwork, preferred code position, target dimensions and quantity for a separate artwork review. Review QR contrast, printed size, clear space and placement on the curved foam surface, then scan the decorated physical sample before approving any QR printing for production. MOQ is 500 pieces; confirm the design, color and packing allocation in the quotation. Approve the squeeze feel, finish and final artwork on the sample. Sampling, production and delivery timing are quoted for the agreed specification and destination.",
+    "tag": "PU Foam · Custom Logo & QR Code · MOQ 1,000",
+    "note": "Develop a bull mascot stress toy for brand merchandise, event giveaways and corporate gift programs. This PU foam design provides a starting point for reviewing character artwork, body colors and company logo placement. The green bull image is an AI-edited LINHAO branding mockup for logo-placement review, with the original branding replaced. It is a presentation reference, not a customer project record. If you need QR code printing, send your chosen destination URL, logo artwork, preferred code position, target dimensions and quantity for a separate artwork review. Review QR contrast, printed size, clear space and placement on the curved foam surface, then scan the decorated physical sample before approving any QR printing for production. MOQ is 1,000 pieces; confirm the design, color and packing allocation in the quotation. Approve the squeeze feel, finish and final artwork on the sample. Sampling, production and delivery timing are quoted for the agreed specification and destination.",
     "seoTitle": "Custom Bull Mascot Stress Toys | Logo & QR Code",
-    "seoDescription": "Custom PU bull mascot stress toys with company logo and QR code artwork. MOQ 500 pieces. Review URL, print placement and sample scanning, then request a quote.",
+    "seoDescription": "Custom PU bull mascot stress toys with company logo and QR code artwork. MOQ 1,000 pieces. Review URL, print placement and sample scanning, then request a quote.",
     "alt": "Green bull mascot PU stress toy shown in an AI-edited LINHAO logo branding mockup",
     "keywords": [
       "custom bull mascot stress toy",
@@ -280,7 +277,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-10",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -289,10 +285,10 @@ export const products: Product[] = [
     "slug": "custom-twisted-marshmallow-squishy",
     "name": "Custom Twisted Marshmallow Squishy — Pastel PU Slow-Rising Toy",
     "category": "PU Slow-Rising Squishy / Pastel Candy Toys",
-    "tag": "Slow Rising · PU Foam · MOQ 500 Pieces",
-    "note": "Develop a twisted marshmallow squishy assortment for toy shops, gift retailers and candy-themed merchandise. This slow-rising PU foam squeeze toy has rounded spiral ridges that wrap around a marshmallow-style body. The supplied appearance photo shows pastel pink, light blue and yellow bands, with the twist visible from the sides and ends. Send the reference or your artwork, preferred color layout, target dimensions and packaging requirements for a custom wholesale quotation. MOQ is 500 pieces. Confirm the shape, color placement, surface finish and slow-rise feel on a physical sample before approving production. Sampling, packing and delivery timing are quoted for the agreed specification and destination. This is a non-edible toy. The group photo illustrates the product appearance; the number of toys in each retail pack is confirmed with the order.",
+    "tag": "Slow Rising · PU Foam · MOQ 1,000 Pieces",
+    "note": "Develop a twisted marshmallow squishy assortment for toy shops, gift retailers and candy-themed merchandise. This slow-rising PU foam squeeze toy has rounded spiral ridges that wrap around a marshmallow-style body. The supplied appearance photo shows pastel pink, light blue and yellow bands, with the twist visible from the sides and ends. Send the reference or your artwork, preferred color layout, target dimensions and packaging requirements for a custom wholesale quotation. MOQ is 1,000 pieces. Confirm the shape, color placement, surface finish and slow-rise feel on a physical sample before approving production. Sampling, packing and delivery timing are quoted for the agreed specification and destination. This is a non-edible toy. The group photo illustrates the product appearance; the number of toys in each retail pack is confirmed with the order.",
     "seoTitle": "Marshmallow Squishy | Custom Twisted PU Toys Wholesale",
-    "seoDescription": "Custom twisted marshmallow squishy toys in slow-rising PU foam. Pastel candy-style design, artwork and packing review, MOQ 500 pieces. Get a wholesale quote.",
+    "seoDescription": "Custom twisted marshmallow squishy toys in slow-rising PU foam. Pastel candy-style design, artwork and packing review, MOQ 1,000 pieces. Get a wholesale quote.",
     "alt": "Four twisted marshmallow squishy toy references with rounded pastel pink, light blue and yellow spiral bands on a white background",
     "keywords": [
       "marshmallow squishy",
@@ -317,7 +313,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-06",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -326,10 +321,10 @@ export const products: Product[] = [
     "slug": "custom-tpr-kitten-squishy-multipack",
     "name": "Teenie Cool Kittens Multipack — Custom TPR Cat Squishy Set",
     "category": "TPR Cat Squishy / Custom Logo Multipacks",
-    "tag": "Custom Logo · TPR · MOQ 500 Pieces",
-    "note": "Source a TPR kitten squishy multipack for retail gift assortments and branded promotional programs. The supplied packaging reference shows four cat-shaped squeeze toys in pink, purple, green and orange, displayed in a black window box. The purple close-up provides an additional kitten appearance reference. Logo customization is supported: send your artwork and mark the proposed position on the toy or carton so we can review the usable area and confirm the finished result on a sample. MOQ is 500 pieces; confirm the quantity allocation and the number of finished multipacks in the quotation. This listing follows the existing kitten style. The main image is an AI-edited packaging reference; confirm the final shape, surface detail, color mix and printed artwork on a physical sample. Send your quantity, logo file, packing requirements, delivery postcode and required arrival date for a wholesale quotation.",
-    "seoTitle": "TPR Cat Squishy Multipack | Custom Logo, MOQ 500",
-    "seoDescription": "Teenie Cool Kittens Multipack: TPR cat squishy toys with custom logo options. Four-cat packaging reference, MOQ 500 pieces. Request wholesale pricing.",
+    "tag": "Custom Logo · TPR · MOQ 1,000 Pieces",
+    "note": "Source a TPR kitten squishy multipack for retail gift assortments and branded promotional programs. The supplied packaging reference shows four cat-shaped squeeze toys in pink, purple, green and orange, displayed in a black window box. The purple close-up provides an additional kitten appearance reference. Logo customization is supported: send your artwork and mark the proposed position on the toy or carton so we can review the usable area and confirm the finished result on a sample. MOQ is 1,000 pieces; confirm the quantity allocation and the number of finished multipacks in the quotation. This listing follows the existing kitten style. The main image is an AI-edited packaging reference; confirm the final shape, surface detail, color mix and printed artwork on a physical sample. Send your quantity, logo file, packing requirements, delivery postcode and required arrival date for a wholesale quotation.",
+    "seoTitle": "TPR Cat Squishy Multipack | Custom Logo, MOQ 1,000",
+    "seoDescription": "Teenie Cool Kittens Multipack: TPR cat squishy toys with custom logo options. Four-cat packaging reference, MOQ 1,000 pieces. Request wholesale pricing.",
     "alt": "Edited packaging reference showing four pink, purple, green and orange TPR kitten squishy toys in a black window box",
     "keywords": [
       "Teenie Cool Kittens Multipack",
@@ -359,7 +354,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-06",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -368,11 +362,11 @@ export const products: Product[] = [
     "slug": "custom-tooth-shaped-pu-stress-balls",
     "name": "Custom Tooth-Shaped PU Stress Balls — Dental Logo Gifts",
     "category": "Custom PU Foam / Dental Promotional Gifts",
-    "tag": "Custom Dental Logo · MOQ 500",
+    "tag": "Custom Dental Logo · MOQ 1,000",
     "customMaterial": "PU",
-    "note": "Source a custom tooth shaped PU stress ball for dental-practice giveaways, dental trade shows and branded gift programs. The white molar reference has a rounded crown, molded grooves and broad sides for logo decoration. Choose a plain molar or develop an original smiling tooth character, with custom foam softness, colors and packaging. Reference printing illustrates logo placement; your order uses your approved artwork. The smiling illustration is an AI-generated design concept, not a product photograph. MOQ is 500 pieces per shape and per color. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the confirmed schedule; approval, sample shipment and freight transit are separate. Send the target dimensions, quantity split, logo file, packaging choice, delivery postcode and arrival date for a wholesale quotation. Approve the shape, squeeze feel, recovery and print legibility on a physical sample before production.",
+    "note": "Source a custom tooth shaped PU stress ball for dental-practice giveaways, dental trade shows and branded gift programs. The white molar reference has a rounded crown, molded grooves and broad sides for logo decoration. Choose a plain molar or develop an original smiling tooth character, with custom foam softness, colors and packaging. Reference printing illustrates logo placement; your order uses your approved artwork. The smiling illustration is an AI-generated design concept, not a product photograph. MOQ is 1,000 pieces per shape and per color. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the confirmed schedule; approval, sample shipment and freight transit are separate. Send the target dimensions, quantity split, logo file, packaging choice, delivery postcode and arrival date for a wholesale quotation. Approve the shape, squeeze feel, recovery and print legibility on a physical sample before production.",
     "seoTitle": "Tooth-Shaped PU Stress Balls | Custom Dental Logo Gifts",
-    "seoDescription": "Custom tooth shaped PU stress balls for dental logo gifts and wholesale promotions. Choose molar shape, foam feel, colors and packaging. MOQ 500 per shape and color.",
+    "seoDescription": "Custom tooth shaped PU stress balls for dental logo gifts and wholesale promotions. Choose molar shape, foam feel, colors and packaging. MOQ 1,000 per shape and color.",
     "alt": "Two white molar-shaped stress ball references showing molded crown grooves and a blue dental logo placement example",
     "keywords": [
       "tooth shaped PU stress ball",
@@ -402,7 +396,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-06",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -411,11 +404,11 @@ export const products: Product[] = [
     "slug": "custom-mushroom-pu-squishy-toys",
     "name": "Custom Mushroom Squishy Toys — Slow-Rising PU Stress Balls",
     "category": "Custom PU Foam / Mushroom Character Toys",
-    "tag": "Custom Cap, Colors & Face · MOQ 500",
+    "tag": "Custom Cap, Colors & Face · MOQ 1,000",
     "customMaterial": "PU",
-    "note": "Create a mushroom squishy range for gift shops, character merchandise or branded giveaways. The main reference photo shows a red cap with white spots above a yellow stem with large eyes and pink cheeks. Customize the cap outline, stem proportions, surface pattern and original face artwork in slow-rising polyurethane (PU) foam. The multicolor sheet offers additional cap and face directions for review; choose your preferred style and confirm its PU foam construction on a sample. The small red-cap illustration is an AI-generated design concept, not a product photograph. This listing covers non-electronic mushroom squeeze toys. For a private-label or promotional mushroom stress ball, send your logo and mark the preferred decoration area. MOQ is 500 pieces per shape and per color. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the agreed project schedule; approval, sample shipment and freight transit are separate. Send the target height, cap width, quantity split, retail packaging choice, delivery postcode and arrival date for a wholesale quotation. Approve the softness, recovery response, dimensions and finish on the physical sample before production. No measured size, unit weight or recovery time is established by the reference images.",
+    "note": "Create a mushroom squishy range for gift shops, character merchandise or branded giveaways. The main reference photo shows a red cap with white spots above a yellow stem with large eyes and pink cheeks. Customize the cap outline, stem proportions, surface pattern and original face artwork in slow-rising polyurethane (PU) foam. The multicolor sheet offers additional cap and face directions for review; choose your preferred style and confirm its PU foam construction on a sample. The small red-cap illustration is an AI-generated design concept, not a product photograph. This listing covers non-electronic mushroom squeeze toys. For a private-label or promotional mushroom stress ball, send your logo and mark the preferred decoration area. MOQ is 1,000 pieces per shape and per color. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the agreed project schedule; approval, sample shipment and freight transit are separate. Send the target height, cap width, quantity split, retail packaging choice, delivery postcode and arrival date for a wholesale quotation. Approve the softness, recovery response, dimensions and finish on the physical sample before production. No measured size, unit weight or recovery time is established by the reference images.",
     "seoTitle": "Mushroom Squishy Toys | Custom PU Stress Balls Wholesale",
-    "seoDescription": "Custom mushroom squishy toys in slow-rising PU foam. Choose cap shapes, kawaii faces, colors, logos and retail packaging. MOQ 500 per shape and color. Get a quote.",
+    "seoDescription": "Custom mushroom squishy toys in slow-rising PU foam. Choose cap shapes, kawaii faces, colors, logos and retail packaging. MOQ 1,000 per shape and color. Get a quote.",
     "alt": "Red mushroom squishy reference with white cap spots, a yellow stem, large black eyes and pink cheeks",
     "keywords": [
       "mushroom squishy",
@@ -450,7 +443,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-06",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -459,11 +451,11 @@ export const products: Product[] = [
     "slug": "custom-pickle-squishy-stress-balls",
     "name": "Custom Pickle Squishy & Logo Stress Balls — Slow-Rising Squeeze Toys",
     "category": "Custom PU Foam / Food-Shaped Promotional Toys",
-    "tag": "Pickle & Cucumber Shapes · MOQ 500",
+    "tag": "Pickle & Cucumber Shapes · MOQ 1,000",
     "customMaterial": "PU",
-    "note": "Develop a custom pickle squishy for a food-themed gift collection, novelty retail range or branded giveaway. The handheld reference shows a dark-green cucumber-shaped squeeze toy with molded bumps and a smiling face. Use that silhouette as a starting point, or send your own pickle character drawing for a slow-rising PU foam design. Review the curve, body length, surface texture, face artwork, green color and logo area before sampling. The lighter-green illustration is an AI-generated design concept, not a product photograph or a second approved sample. Custom pickle stress balls can be quoted with logo decoration and individual retail packaging. MOQ is 500 pieces per shape and per color. Send your target dimensions, quantity split, logo file, packing requirements, delivery postcode and required arrival date for a wholesale quotation. Approve the softness, recovery response, surface finish and final dimensions on a physical sample; no recovery time or measured size is established by these images. These food-shaped squeeze toys are non-edible.",
+    "note": "Develop a custom pickle squishy for a food-themed gift collection, novelty retail range or branded giveaway. The handheld reference shows a dark-green cucumber-shaped squeeze toy with molded bumps and a smiling face. Use that silhouette as a starting point, or send your own pickle character drawing for a slow-rising PU foam design. Review the curve, body length, surface texture, face artwork, green color and logo area before sampling. The lighter-green illustration is an AI-generated design concept, not a product photograph or a second approved sample. Custom pickle stress balls can be quoted with logo decoration and individual retail packaging. MOQ is 1,000 pieces per shape and per color. Send your target dimensions, quantity split, logo file, packing requirements, delivery postcode and required arrival date for a wholesale quotation. Approve the softness, recovery response, surface finish and final dimensions on a physical sample; no recovery time or measured size is established by these images. These food-shaped squeeze toys are non-edible.",
     "seoTitle": "Custom Pickle Squishy & Stress Balls | Slow-Rising Toys",
-    "seoDescription": "Custom pickle squishy toys and logo stress balls in slow-rising PU foam. Cucumber shapes, colors and retail packaging. MOQ 500 per shape and color. Get a quote.",
+    "seoDescription": "Custom pickle squishy toys and logo stress balls in slow-rising PU foam. Cucumber shapes, colors and retail packaging. MOQ 1,000 per shape and color. Get a quote.",
     "alt": "Hand holding a dark-green pickle-shaped squeeze toy with molded bumps, black eyes and a smiling face",
     "keywords": [
       "pickle squishy",
@@ -493,7 +485,6 @@ export const products: Product[] = [
       }
     ],
     "lastModified": "2026-12-06",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -503,7 +494,7 @@ export const products: Product[] = [
     "name": "Jumbo Cookie Squishy Toy & Custom Pillow",
     "category": "Food Squishy / Novelty Cushions",
     "tag": "Jumbo Size · Slow Rise",
-    "note": "Add a jumbo cookie squishy to a bakery-themed gift or novelty cushion range. This slow-rising design has a round, golden-orange biscuit face, raised candy-colored dots and a small smile. Choose a throw-pillow or back-cushion size for your project and send the required diameter and thickness; the photograph is a style reference, not a measured size specification. For wholesale comparison, ask for the same face artwork and packing at each proposed size. We can review colors, squeeze feel and retail packaging before sampling. Our usual factory minimum is 500 pieces; confirm the allocation by design and color for your chosen construction. The final material, dimensions, weight and packing are confirmed in the quotation and sample.",
+    "note": "Add a jumbo cookie squishy to a bakery-themed gift or novelty cushion range. This slow-rising design has a round, golden-orange biscuit face, raised candy-colored dots and a small smile. Choose a throw-pillow or back-cushion size for your project and send the required diameter and thickness; the photograph is a style reference, not a measured size specification. For wholesale comparison, ask for the same face artwork and packing at each proposed size. We can review colors, squeeze feel and retail packaging before sampling. Our usual factory minimum is 1,000 pieces; confirm the allocation by design and color for your chosen construction. The final material, dimensions, weight and packing are confirmed in the quotation and sample.",
     "seoTitle": "Jumbo Cookie Squishy Toys | Custom Slow-Rising Pillows",
     "seoDescription": "Source jumbo cookie squishy toys in a custom pillow format. Compare diameter, thickness, squeeze feel and packed size, then request a wholesale quote.",
     "alt": "Round orange cookie squishy pillow with raised multicolored candy dots, black eyes with white highlights and pink cheeks",
@@ -535,9 +526,9 @@ export const products: Product[] = [
   "category": "Custom PU Foam / Food & Character Designs",
   "tag": "From Your Artwork · Slow-Rising PU",
   "customMaterial": "PU",
-  "note": "Turn your artwork into custom slow-rising PU squishy toys, with smiling toast-sandwich and waffle designs as the main food-shape references. The toast-style character combines orange bread layers, a white filling and chocolate-colored details; the round waffle has a molded grid, chocolate-style topping and a yellow butter detail. Request your own bread, cake, dessert or character shape, dimensions, colors, face artwork, logo and packaging. The original hand-squeeze collage shows how these references compress; approve softness, recovery response and surface finish on a physical sample. The English presentation images are localized from the supplied references, while the multi-view sheet also illustrates bear and character design directions. MOQ is 500 pieces per shape and per color. Send front and side artwork, target dimensions, quantity per color, delivery country and required arrival date for an OEM quotation. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the agreed project schedule; approval, sample shipment and freight transit are separate. Final size, weight, recovery time and packing are confirmed during development. These are non-edible toys.",
+  "note": "Turn your artwork into custom slow-rising PU squishy toys, with smiling toast-sandwich and waffle designs as the main food-shape references. The toast-style character combines orange bread layers, a white filling and chocolate-colored details; the round waffle has a molded grid, chocolate-style topping and a yellow butter detail. Request your own bread, cake, dessert or character shape, dimensions, colors, face artwork, logo and packaging. The original hand-squeeze collage shows how these references compress; approve softness, recovery response and surface finish on a physical sample. The English presentation images are localized from the supplied references, while the multi-view sheet also illustrates bear and character design directions. MOQ is 1,000 pieces per shape and per color. Send front and side artwork, target dimensions, quantity per color, delivery country and required arrival date for an OEM quotation. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the agreed project schedule; approval, sample shipment and freight transit are separate. Final size, weight, recovery time and packing are confirmed during development. These are non-edible toys.",
   "seoTitle": "Custom Toast & Waffle PU Squishy Toys | Slow-Rising OEM",
-  "seoDescription": "Custom toast and waffle PU squishy toys made from your artwork. Slow-rising foam, custom colors, logos and packaging. MOQ 500 per shape and color. Get a quote.",
+  "seoDescription": "Custom toast and waffle PU squishy toys made from your artwork. Slow-rising foam, custom colors, logos and packaging. MOQ 1,000 per shape and color. Get a quote.",
   "alt": "English presentation of smiling orange-and-white toast sandwich and round waffle PU squishy toys, including a hand-squeezed toast reference",
   "keywords": [
     "custom toast squishy",
@@ -575,7 +566,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-11-22",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -584,16 +574,15 @@ export const products: Product[] = [
     slug: "kawaii-smiley-banana-squishy-toys",
     name: "Kawaii Squishy Toys — Smiley Banana",
     category: "TPR + Building Block Clay / Wholesale",
-    tag: "Cute Fruit Style · MOQ 500",
-    note: "These kawaii squishy toys pair a yellow smiley banana shape with green tips, individual clear boxes and a matching countertop tray, as shown in the catalog. The TPR outer shell contains building block clay and petroleum jelly filling. Wholesale orders start at 500 pieces per style, with listed outer-carton options of 144 or 288 pieces. Review the filled squeeze feel on a sample and confirm the final packing allocation. Ask about color, face artwork, retail labels and display-artwork changes for this existing style. Send your quantity, delivery postcode, packing requirements and arrival date for a wholesale quote. These are non-edible toys.",
-    seoTitle: "Kawaii Squishy Toys Wholesale | Smiley Banana, MOQ 500",
-    seoDescription: "Wholesale kawaii squishy toys in a smiley banana design. TPR shell with clay and petroleum jelly filling, clear retail boxes and MOQ 500 per style. Request a quote.",
+    tag: "Cute Fruit Style · MOQ 1,000",
+    note: "These kawaii squishy toys pair a yellow smiley banana shape with green tips, individual clear boxes and a matching countertop tray, as shown in the catalog. The TPR outer shell contains building block clay and petroleum jelly filling. Wholesale orders start at 1,000 pieces per style, with listed outer-carton options of 144 or 288 pieces. Review the filled squeeze feel on a sample and confirm the final packing allocation. Ask about color, face artwork, retail labels and display-artwork changes for this existing style. Send your quantity, delivery postcode, packing requirements and arrival date for a wholesale quote. These are non-edible toys.",
+    seoTitle: "Kawaii Squishy Toys Wholesale | Smiley Banana, MOQ 1,000",
+    seoDescription: "Wholesale kawaii squishy toys in a smiley banana design. TPR shell with clay and petroleum jelly filling, clear retail boxes and MOQ 1,000 per style. Request a quote.",
     alt: "Yellow smiley banana squishy toys with green tips, individual clear retail boxes and a banana-themed display tray",
     keywords: ["kawaii squishy toys", "kawaii squishy toys wholesale", "smiley banana squishy", "cute squishy toys bulk", "banana squishy wholesale", "clay filled fruit squishy"],
     images: { hero: "/images/products/kawaii-smiley-banana-squishy-toys/catalog-display.jpg" },
     gallery: [{ id: "catalog-display", src: "/images/products/kawaii-smiley-banana-squishy-toys/catalog-display.jpg", label: "Catalog smiley banana and retail display" }],
     lastModified: "2026-11-18",
-    minimumOrderQuantity: 500,
     featured: true,
     detailsOnRequest: true,
     filterGroup: "squishy",
@@ -603,7 +592,7 @@ export const products: Product[] = [
   "name": "Caramel Pudding Building Block Clay Squishy",
   "category": "TPR + Building Block Clay / Wholesale",
   "tag": "Petroleum Jelly Fill · Retail Display",
-  "note": "A caramel pudding character in a clear individual pack, presented in a countertop display marked 12 packs per display box. This food-shaped squeeze toy combines a TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog range. Compare the filled squeeze feel with a physical sample when choosing an assortment for your gift shop, novelty store or sensory-toy range. The catalog photograph shows 12 individual packs in a countertop display box. Confirm the final display count and outer shipping carton separately. Ask about the selected color, retail labels, display artwork and mixed-style order options. Send the quantity per style, destination country, packaging requirements and requested receiving date for a wholesale quotation. Confirm dimensions, unit weight, minimum quantity, availability and dispatch timing for your order. The food shape is a non-edible toy. Approve the intended age grade, labeling and product-specific testing documentation for your destination market.",
+  "note": "A caramel pudding character in a clear individual pack, presented in a countertop display marked 12 packs per display box. This food-shaped squeeze toy combines a TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog range. Compare the filled squeeze feel with a physical sample when choosing an assortment for your gift shop, novelty store or sensory-toy range. The catalog photograph shows 12 individual packs in a countertop display box. Confirm the final display count and outer shipping carton separately. Ask about the selected color, retail labels, display artwork and mixed-style order options. Send the quantity per style, destination country, packaging requirements and requested receiving date for a wholesale quotation. The minimum is 1,000 pieces per style. Confirm dimensions, unit weight, availability and dispatch timing for your order. The food shape is a non-edible toy. Approve the intended age grade, labeling and product-specific testing documentation for your destination market.",
   "seoTitle": "Caramel Pudding Building Block Clay Squishy Wholesale",
   "seoDescription": "Wholesale caramel pudding building block clay squishy with TPR shell, petroleum jelly fill and retail display packaging. Request samples, packing details and bulk pricing.",
   "alt": "A caramel pudding character in a clear individual pack, presented in a countertop display marked 12 packs per display box.",
@@ -635,7 +624,7 @@ export const products: Product[] = [
   "name": "Sweet Corn Petroleum Jelly Filled Squishy",
   "category": "TPR + Building Block Clay / Wholesale",
   "tag": "Petroleum Jelly Fill · Retail Display",
-  "note": "A yellow corn cob with molded kernel texture, packed in individual clear bags in a yellow countertop display. This food-shaped squeeze toy combines a TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog range. Compare the filled squeeze feel with a physical sample when choosing an assortment for your gift shop, novelty store or sensory-toy range. Individual clear bags and a yellow corn-themed countertop display are pictured. Confirm pieces per display and displays per shipping carton. Ask about the selected color, retail labels, display artwork and mixed-style order options. Send the quantity per style, destination country, packaging requirements and requested receiving date for a wholesale quotation. Confirm dimensions, unit weight, minimum quantity, availability and dispatch timing for your order. The food shape is a non-edible toy. Approve the intended age grade, labeling and product-specific testing documentation for your destination market.",
+  "note": "A yellow corn cob with molded kernel texture, packed in individual clear bags in a yellow countertop display. This food-shaped squeeze toy combines a TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog range. Compare the filled squeeze feel with a physical sample when choosing an assortment for your gift shop, novelty store or sensory-toy range. Individual clear bags and a yellow corn-themed countertop display are pictured. Confirm pieces per display and displays per shipping carton. Ask about the selected color, retail labels, display artwork and mixed-style order options. Send the quantity per style, destination country, packaging requirements and requested receiving date for a wholesale quotation. The minimum is 1,000 pieces per style. Confirm dimensions, unit weight, availability and dispatch timing for your order. The food shape is a non-edible toy. Approve the intended age grade, labeling and product-specific testing documentation for your destination market.",
   "seoTitle": "Sweet Corn Petroleum Jelly Filled Squishy Wholesale",
   "seoDescription": "Wholesale sweet corn petroleum jelly filled squishy with TPR shell, petroleum jelly fill and retail display packaging. Request samples, packing details and bulk pricing.",
   "alt": "A yellow corn cob with molded kernel texture, packed in individual clear bags in a yellow countertop display.",
@@ -667,7 +656,7 @@ export const products: Product[] = [
   "name": "Grape Building Block Clay Squishy",
   "category": "TPR + Building Block Clay / Wholesale",
   "tag": "Petroleum Jelly Fill · Retail Display",
-  "note": "A purple grape bunch with rounded grape details and a green leaf, shown with individual clear display boxes in a fruit-themed countertop tray. This food-shaped squeeze toy combines a TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog range. Compare the filled squeeze feel with a physical sample when choosing an assortment for your gift shop, novelty store or sensory-toy range. Individual clear display boxes and a fruit-themed countertop tray are pictured. Confirm the final count, printed artwork and outer-carton details. Ask about the selected color, retail labels, display artwork and mixed-style order options. Send the quantity per style, destination country, packaging requirements and requested receiving date for a wholesale quotation. Confirm dimensions, unit weight, minimum quantity, availability and dispatch timing for your order. The food shape is a non-edible toy. Approve the intended age grade, labeling and product-specific testing documentation for your destination market.",
+  "note": "A purple grape bunch with rounded grape details and a green leaf, shown with individual clear display boxes in a fruit-themed countertop tray. This food-shaped squeeze toy combines a TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog range. Compare the filled squeeze feel with a physical sample when choosing an assortment for your gift shop, novelty store or sensory-toy range. Individual clear display boxes and a fruit-themed countertop tray are pictured. Confirm the final count, printed artwork and outer-carton details. Ask about the selected color, retail labels, display artwork and mixed-style order options. Send the quantity per style, destination country, packaging requirements and requested receiving date for a wholesale quotation. The minimum is 1,000 pieces per style. Confirm dimensions, unit weight, availability and dispatch timing for your order. The food shape is a non-edible toy. Approve the intended age grade, labeling and product-specific testing documentation for your destination market.",
   "seoTitle": "Grape Building Block Clay Squishy Wholesale",
   "seoDescription": "Wholesale grape building block clay squishy with TPR shell, petroleum jelly fill and retail display packaging. Request samples, packing details and bulk pricing.",
   "alt": "A purple grape bunch with rounded grape details and a green leaf, shown with individual clear display boxes in a fruit-themed countertop tray.",
@@ -700,7 +689,7 @@ export const products: Product[] = [
   "category": "Custom PU Foam / Character Shapes",
   "tag": "Custom Shapes · Colors & Logo",
   "customMaterial": "PU",
-  "note": "Develop custom shaped stress balls and foam squishy toys from your original character artwork or product silhouette. These two appearance references show a white unicorn resting on a yellow crescent moon and a green cactus character in a terracotta-colored pot with a red flower. Select a theme or send your own design to review shape, dimensions, colors, facial details, logo placement and retail packaging. PU foam softness and slow-rise recovery are approved on a physical sample. For the crescent design, review the horn, legs, tail and raised details; for the cactus, review the flower and side projections together with the finished surface. The supplied photos show existing surface texture and creases, so agree the acceptable finish and handling criteria during sampling. Suitable project directions include brand promotional merchandise, character gift collections and wholesale novelty assortments. Send target dimensions, quantity per design and color, artwork, destination and packaging requirements for a quotation. Final size, weight, minimum order, sampling cost, production schedule and market-specific testing scope are confirmed for the selected project.",
+  "note": "Develop custom shaped stress balls and foam squishy toys from your original character artwork or product silhouette. These two appearance references show a white unicorn resting on a yellow crescent moon and a green cactus character in a terracotta-colored pot with a red flower. Select a theme or send your own design to review shape, dimensions, colors, facial details, logo placement and retail packaging. PU foam softness and slow-rise recovery are approved on a physical sample. For the crescent design, review the horn, legs, tail and raised details; for the cactus, review the flower and side projections together with the finished surface. The supplied photos show existing surface texture and creases, so agree the acceptable finish and handling criteria during sampling. Suitable project directions include brand promotional merchandise, character gift collections and wholesale novelty assortments. Send target dimensions, quantity per design and color, artwork, destination and packaging requirements for a quotation. Orders start at 1,000 pieces. Final size, weight, sampling cost, production schedule and market-specific testing scope are confirmed for the selected project.",
   "seoTitle": "Custom Shaped Stress Balls | Foam Squishy Toys",
   "seoDescription": "Custom shaped stress balls and PU foam squishy toys in unicorn moon, cactus or your own design. Customize colors, logos and packaging. Request a sample quote.",
   "alt": "White unicorn foam squishy toy resting on a yellow crescent moon with rainbow-colored details",
@@ -775,15 +764,14 @@ export const products: Product[] = [
   "filterGroup": "plush"
 },
 {
-  "minimumOrderQuantity": 500,
   "slug": "custom-pu-airplane-stress-ball",
   "name": "Custom Airplane Stress Balls with Logo",
   "category": "Custom PU Foam / Airplane Stress Toys",
   "tag": "Custom Aircraft Shapes · Logo & Colors",
   "customMaterial": "PU",
-  "note": "Create a custom airplane stress ball for aviation promotions, travel campaigns or transport-themed gift ranges. Choose the red-tail plane with gray wings or the rounded white aircraft with blue windows as your starting reference. These are separate design directions. Send your target length, wingspan and height, then mark the preferred logo position on a top or side view. We review the artwork area, colors, softness and packaging before sampling. MOQ is 500 pieces per shape and per color. Ask for the same aircraft and packing at each quantity you want quoted, with any mold or sample charges identified separately. Approve the wing and tail construction, decoration and squeeze response on a physical sample. The airport scene is a presentation reference, not a scale photograph or airline endorsement. These foam squeeze toys are not designed to fly or provide calibrated grip-training resistance.",
+  "note": "Create a custom airplane stress ball for aviation promotions, travel campaigns or transport-themed gift ranges. Choose the red-tail plane with gray wings or the rounded white aircraft with blue windows as your starting reference. These are separate design directions. Send your target length, wingspan and height, then mark the preferred logo position on a top or side view. We review the artwork area, colors, softness and packaging before sampling. MOQ is 1,000 pieces per shape and per color. Ask for the same aircraft and packing at each quantity you want quoted, with any mold or sample charges identified separately. Approve the wing and tail construction, decoration and squeeze response on a physical sample. The airport scene is a presentation reference, not a scale photograph or airline endorsement. These foam squeeze toys are not designed to fly or provide calibrated grip-training resistance.",
   "seoTitle": "Custom Airplane Stress Balls with Logo | PU Foam Toys",
-  "seoDescription": "Custom PU airplane stress balls for aviation gifts. Compare two aircraft styles, mark your logo position and request a quote from 500 pieces per shape and color.",
+  "seoDescription": "Custom PU airplane stress balls for aviation gifts. Compare two aircraft styles, mark your logo position and request a quote from 1,000 pieces per shape and color.",
   "alt": "White PU airplane squeeze-toy reference with gray wings, printed windows and a red tail",
   "keywords": [
     "airplane stress ball",
@@ -937,7 +925,7 @@ export const products: Product[] = [
   "name": "PU Slow-Rising Coffee & Cola Cup Squishy Toys",
   "category": "PU Squishy / Drink Cup Toys",
   "tag": "Drink Cup Shapes · Slow-Rising PU",
-  "note": "Add drink-inspired squeeze toys to your novelty and gift assortment with these PU slow-rising coffee and cola cup squishies. The supplied photos show two separate styles: a pink cup with a whipped-cream-style top and purple straw detail, and a blue takeaway cup with a black lid. The cup, lid and topping features form the toy design. These are cup-shaped foam toys, not drink containers. Request a sample to review the squeeze feel, recovery speed, size, unit weight and surface finish of your selected style. Send your preferred cup style, required quantity, destination and packaging needs for a wholesale quotation. Available colors, material specification, minimum order, packing and delivery timing are confirmed for the selected item. Any logo, color or packaging changes are reviewed before confirmation.",
+  "note": "Add drink-inspired squeeze toys to your novelty and gift assortment with these PU slow-rising coffee and cola cup squishies. The supplied photos show two separate styles: a pink cup with a whipped-cream-style top and purple straw detail, and a blue takeaway cup with a black lid. The cup, lid and topping features form the toy design. These are cup-shaped foam toys, not drink containers. Request a sample to review the squeeze feel, recovery speed, size, unit weight and surface finish of your selected style. Send your preferred cup style, required quantity, destination and packaging needs for a wholesale quotation. Orders start at 1,000 pieces. Available colors, material specification, packing and delivery timing are confirmed for the selected item. Any logo, color or packaging changes are reviewed before confirmation.",
   "seoTitle": "PU Coffee & Cola Cup Squishy | Slow-Rising Drink Toys",
   "seoDescription": "PU slow-rising coffee and cola cup squishy toys in pink whipped-top and blue takeaway styles. Request samples, dimensions, packing and a wholesale quote.",
   "alt": "Pink PU drink cup squishy with a white whipped-cream-style top and purple straw detail",
@@ -1013,7 +1001,7 @@ export const products: Product[] = [
   name: "Cute Cat Soft Rubber Squishy Toys",
   category: "Cat Squishy / Wholesale Squeeze Toys",
   tag: "Three Styles · Wholesale Inquiries",
-  note: "Bring expressive kitten characters to your squeeze-toy and gift collection. These soft rubber cat squishy toys are presented in three distinct styles: an orange-and-white kitten in a flower-decorated basket with a pink bow, an orange tabby with a lace collar and mint bow, and a pink fantasy kitten with decorative tails. Compare the facial details, colors and accessory presentation to select the right style for your assortment. Request samples to review the squeeze feel, finish and selected model. Send your preferred style, quantity, destination and packaging requirements for a wholesale quotation. Dimensions, material specification, minimum order, included accessories and delivery timing are confirmed for the selected item.",
+  note: "Bring expressive kitten characters to your squeeze-toy and gift collection. These soft rubber cat squishy toys are presented in three distinct styles: an orange-and-white kitten in a flower-decorated basket with a pink bow, an orange tabby with a lace collar and mint bow, and a pink fantasy kitten with decorative tails. Compare the facial details, colors and accessory presentation to select the right style for your assortment. Request samples to review the squeeze feel, finish and selected model. Send your preferred style, quantity, destination and packaging requirements for a wholesale quotation. Orders start at 1,000 pieces. Dimensions, material specification, included accessories and delivery timing are confirmed for the selected item.",
   seoTitle: "Cat Squishy Toys Wholesale | Soft Rubber Kitten Gifts",
   seoDescription: "Explore cute soft rubber cat squishy toys in basket, lace-collar and fantasy-tail styles. Request samples, packing details and a wholesale quotation.",
   alt: "Orange-and-white cat squishy toy with a pink bow in a flower-decorated cream basket",
@@ -1033,10 +1021,10 @@ export const products: Product[] = [
   "slug": "silicone-mushroom-night-light-squishy",
   "name": "Mushroom Silicone Night Light Squishy — USB Rechargeable",
   "category": "Silicone Night Light / Mushroom Lamp",
-  "tag": "USB Rechargeable · MOQ 100",
-  "note": "Add a soft-touch mushroom lamp to your bedside, bedroom or dorm-room gift range. This silicone night light squishy combines a squeezable silicone touch surface with USB charging, tap control and a timer function, as specified for this product range. The supplied style references show a mushroom-house design, a red-cap character and a seated beige mushroom. Select the exact model and confirm its controls, timer setting, light appearance and included accessories before ordering. Squishy describes the tactile silicone surface; confirm the feel on the selected lamp sample. MOQ is 100 pieces for this lamp listing. Allocation across models and colors, availability, packaging and delivery timing are confirmed in the quotation. Send your preferred reference, quantity, destination market and required arrival date for a model-specific offer. Battery capacity, charging connector, dimensions, brightness settings and timer duration are supplied with the confirmed model specification. Electrical, battery and destination-market documentation must match the selected finished lamp; no product-specific certification or waterproof claim is made here.",
+  "tag": "USB Rechargeable · MOQ 1,000",
+  "note": "Add a soft-touch mushroom lamp to your bedside, bedroom or dorm-room gift range. This silicone night light squishy combines a squeezable silicone touch surface with USB charging, tap control and a timer function, as specified for this product range. The supplied style references show a mushroom-house design, a red-cap character and a seated beige mushroom. Select the exact model and confirm its controls, timer setting, light appearance and included accessories before ordering. Squishy describes the tactile silicone surface; confirm the feel on the selected lamp sample. MOQ is 1,000 pieces for this lamp listing. Allocation across models and colors, availability, packaging and delivery timing are confirmed in the quotation. Send your preferred reference, quantity, destination market and required arrival date for a model-specific offer. Battery capacity, charging connector, dimensions, brightness settings and timer duration are supplied with the confirmed model specification. Electrical, battery and destination-market documentation must match the selected finished lamp; no product-specific certification or waterproof claim is made here.",
   "seoTitle": "Silicone Night Light Squishy | USB Mushroom Lamp",
-  "seoDescription": "Mushroom silicone night light squishy with USB charging, tap control and timer. Cute bedroom, bedside and dorm-room gift styles. Wholesale MOQ 100 pieces.",
+  "seoDescription": "Mushroom silicone night light squishy with USB charging, tap control and timer. Cute bedroom, bedside and dorm-room gift styles. Wholesale MOQ 1,000 pieces.",
   "alt": "Warm glowing mushroom-house silicone night light style reference with a small decorative rabbit figure",
   "keywords": [
     "silicone night light squishy",
@@ -1067,7 +1055,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-10-29",
-  "minimumOrderQuantity": 100,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "emotional-gifts"
@@ -1078,9 +1065,9 @@ export const products: Product[] = [
   "category": "PU Squishy Keychain / Cosmetic Tube OEM",
   "tag": "Custom Logo & Patterns · PU Foam",
   "customMaterial": "PU",
-  "note": "Create a PU foam slow-rising squishy keychain in a cosmetic tube shape, customized with your brand logo, patterns and colors. Develop original silhouettes, dimensions, artwork placement, softness or hardness, optional fragrance and branded packaging for beauty-brand merchandise, gift-with-purchase programs and promotional collections. The supplied blue tube and gold-tone chain/clasp visual is a design and appearance reference; final printing, fittings, attachment construction and squeeze response are approved on a physical sample. This is a PU foam novelty toy and decorative accessory. Cosmetic wording, ingredient names and capacity markings in the reference are artwork only and do not describe toy contents or a working cosmetic container. MOQ is 500 pieces per shape AND per color; one shape in two colors starts at 1,000 pieces. Send your artwork for design review, 3D rendering, sampling and sample shipment for approval. PU sampling takes 12–15 days; bulk production takes 25–30 days after sample approval. Buyer approval, revisions and freight transit are separate. Confirm dimensions, logo readability, surface finish, recovery and the keychain connection on the finished packed sample.",
+  "note": "Create a PU foam slow-rising squishy keychain in a cosmetic tube shape, customized with your brand logo, patterns and colors. Develop original silhouettes, dimensions, artwork placement, softness or hardness, optional fragrance and branded packaging for beauty-brand merchandise, gift-with-purchase programs and promotional collections. The supplied blue tube and gold-tone chain/clasp visual is a design and appearance reference; final printing, fittings, attachment construction and squeeze response are approved on a physical sample. This is a PU foam novelty toy and decorative accessory. Cosmetic wording, ingredient names and capacity markings in the reference are artwork only and do not describe toy contents or a working cosmetic container. MOQ is 1,000 pieces per shape and per color; one shape in two colors starts at 2,000 pieces. Send your artwork for design review, 3D rendering, sampling and sample shipment for approval. PU sampling takes 12–15 days; bulk production takes 25–30 days after sample approval. Buyer approval, revisions and freight transit are separate. Confirm dimensions, logo readability, surface finish, recovery and the keychain connection on the finished packed sample.",
   "seoTitle": "Custom PU Cosmetic Tube Squishy Keychain | Logo Printing",
-  "seoDescription": "Custom PU slow-rising cosmetic tube squishy keychains with your brand logo, patterns, colors and packaging. Factory OEM, MOQ 500 per shape and color.",
+  "seoDescription": "Custom PU slow-rising cosmetic tube squishy keychains with your brand logo, patterns, colors and packaging. Factory OEM, MOQ 1,000 per shape and color.",
   "alt": "Blue cosmetic tube shaped PU squishy keychain design reference with custom gold-colored branding, chain and clasp",
   "keywords": [
     "custom PU squishy keychain",
@@ -1101,7 +1088,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-10-29",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1143,7 +1129,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-10-24",
-  "minimumOrderQuantity": 1000,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1152,10 +1137,10 @@ export const products: Product[] = [
   "slug": "custom-tpr-squishy-3d-accessories",
   "name": "Custom TPR Jelly Squishy with 3D Accessories",
   "category": "TPR Filled Squishy / Custom 3D Accessories",
-  "tag": "Petroleum Jelly Filling · MOQ 2,000",
-  "note": "Source custom TPR jelly squishy toys with a soft TPR exterior, petroleum jelly filling and custom 3D-shaped accessories. Develop original dinosaur, rabbit, panda or brand-specific accessory designs for sensory toy assortments, promotional gifts and private-label collections. Select an available outer-body mold, then specify colors, logo printing, hand feel, 3D accessory artwork and branded packaging. The supplied visuals show apple-style and rounded cube directions; accessory position, attachment and final construction are confirmed against an approved physical sample. The factory photo shows colorful cube-style samples with character accessories. MOQ for this product is 2,000 pieces. Confirm the quantity split by accessory design and color with your quotation. Send artwork or a 3D reference, preferred outer mold, target quantity and packaging requirements for feasibility review, rendering, sampling and sample shipment for approval. The exact sample and bulk schedule is confirmed for the selected accessory design and construction. This is a sensory squeeze toy; petroleum jelly describes the filling, not a skincare function. Product-specific dimensions, accessory material, durability checks and destination-market testing are confirmed during development.",
-  "seoTitle": "Custom TPR Squishy with 3D Accessories | MOQ 2,000",
-  "seoDescription": "Custom TPR jelly squishy toys with petroleum jelly filling and bespoke 3D accessories. Existing outer molds, logo, colors and packaging. MOQ 2,000 pieces.",
+  "tag": "Petroleum Jelly Filling · MOQ 1,000",
+  "note": "Source custom TPR jelly squishy toys with a soft TPR exterior, petroleum jelly filling and custom 3D-shaped accessories. Develop original dinosaur, rabbit, panda or brand-specific accessory designs for sensory toy assortments, promotional gifts and private-label collections. Select an available outer-body mold, then specify colors, logo printing, hand feel, 3D accessory artwork and branded packaging. The supplied visuals show apple-style and rounded cube directions; accessory position, attachment and final construction are confirmed against an approved physical sample. The factory photo shows colorful cube-style samples with character accessories. MOQ for this product is 1,000 pieces. Confirm the quantity split by accessory design and color with your quotation. Send artwork or a 3D reference, preferred outer mold, target quantity and packaging requirements for feasibility review, rendering, sampling and sample shipment for approval. The exact sample and bulk schedule is confirmed for the selected accessory design and construction. This is a sensory squeeze toy; petroleum jelly describes the filling, not a skincare function. Product-specific dimensions, accessory material, durability checks and destination-market testing are confirmed during development.",
+  "seoTitle": "Custom TPR Squishy with 3D Accessories | MOQ 1,000",
+  "seoDescription": "Custom TPR jelly squishy toys with petroleum jelly filling and bespoke 3D accessories. Existing outer molds, logo, colors and packaging. MOQ 1,000 pieces.",
   "alt": "TPR squishy reference assortment with transparent apple-style bodies and dinosaur rabbit and panda accessories",
   "keywords": [
     "custom TPR squishy with 3D accessories",
@@ -1187,7 +1172,6 @@ export const products: Product[] = [
   "video": "/images/products/custom-tpr-squishy-3d-accessories-demo.mp4",
   "videoUploadDate": "2026-10-23T10:00:00+08:00",
   "lastModified": "2026-10-23",
-  "minimumOrderQuantity": 2000,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1198,15 +1182,14 @@ export const products: Product[] = [
   customMaterial: "PU",
   category: "Custom PU Vehicle Squishy / OEM",
   tag: "Cruise Ship · Custom Design Concept",
-  note: "Develop a custom PU cruise ship squishy for travel souvenirs, nautical gift collections and branded promotional merchandise. This design concept illustrates a white multi-deck ship with blue windows, a blue funnel and flowing blue and turquoise hull graphics. Customize the ship silhouette, deck details, dimensions, colors, logo placement, painted artwork, softness or hardness, optional scent and branded packaging. A smooth, soft slow-rising feel is a development target to approve on a physical sample; exact recovery time and surface durability are confirmed through sampling. The supplied image is a design rendering, including the squeeze illustration and rear view, rather than a finished production sample or measured performance result. Your project uses buyer-approved artwork and branding. MOQ is 500 pieces per shape and 500 pieces per color; one shape in two colors starts at 1,000 pieces. Send your artwork for 3D rendering, sampling and sample shipment for approval before bulk production. Sampling takes 12–15 days and bulk production takes 25–30 days, excluding revisions, approval, sample delivery and freight transit. Request a factory quotation with your preferred ship design, quantity per color, destination market and packaging brief.",
+  note: "Develop a custom PU cruise ship squishy for travel souvenirs, nautical gift collections and branded promotional merchandise. This design concept illustrates a white multi-deck ship with blue windows, a blue funnel and flowing blue and turquoise hull graphics. Customize the ship silhouette, deck details, dimensions, colors, logo placement, painted artwork, softness or hardness, optional scent and branded packaging. A smooth, soft slow-rising feel is a development target to approve on a physical sample; exact recovery time and surface durability are confirmed through sampling. The supplied image is a design rendering, including the squeeze illustration and rear view, rather than a finished production sample or measured performance result. Your project uses buyer-approved artwork and branding. MOQ is 1,000 pieces per shape and per color; one shape in two colors starts at 2,000 pieces. Send your artwork for 3D rendering, sampling and sample shipment for approval before bulk production. Sampling takes 12–15 days and bulk production takes 25–30 days, excluding revisions, approval, sample delivery and freight transit. Request a factory quotation with your preferred ship design, quantity per color, destination market and packaging brief.",
   seoTitle: "Custom PU Cruise Ship Squishy | OEM Toy Manufacturer",
-  seoDescription: "Custom PU cruise ship squishy toys for souvenir and promotional programs. Customize shape, colors, logo, softness and packaging. MOQ 500 per shape and color.",
+  seoDescription: "Custom PU cruise ship squishy toys for souvenir and promotional programs. Customize shape, colors, logo, softness and packaging. MOQ 1,000 per shape and color.",
   alt: "Design rendering of a custom white PU cruise ship squishy with blue decks and turquoise wave artwork, with illustrated squeeze and rear views",
   keywords: ["custom cruise ship squishy", "PU cruise ship squishy manufacturer", "custom ship stress toy", "slow rising boat squishy", "custom souvenir squishy toys", "custom fidget toys wholesale bulk"],
   images: { hero: "/images/products/custom-pu-cruise-ship-squishy-concept.webp" },
   gallery: [{ id: "concept", src: "/images/products/custom-pu-cruise-ship-squishy-concept.webp", label: "Design concept · squeeze and rear views are illustrations; final finish by approved sample" }],
   lastModified: "2026-10-22",
-  minimumOrderQuantity: 500,
   featured: true,
   detailsOnRequest: true,
   filterGroup: "squishy"
@@ -1217,9 +1200,9 @@ export const products: Product[] = [
   "customMaterial": "PU",
   "category": "Slow-Rising PU Foam / Wholesale",
   "tag": "Three-piece combo",
-  "note": "Build a set of slow-rising PU foam toys with a smiling burger, a carton of fries and a soda can. For 500 complete sets in one colorway per shape, request 500 of each design, or 1,500 toys in total. The photo shows individual boxes in a counter display. Ask for a separate quote to pack all three toys together.",
+  "note": "Build a set of slow-rising PU foam toys with a smiling burger, a carton of fries and a soda can. For 1,000 complete sets in one colorway per shape, request 1,000 of each design, or 3,000 toys in total. The photo shows individual boxes in a counter display. Ask for a separate quote to pack all three toys together.",
   "seoTitle": "Fast Food Squishies | Burger, Fries & Soda Sets",
-  "seoDescription": "Order custom PU fast food squishies in bulk. Get a quote for burger, fries and soda toys in individual boxes or a three-piece set. MOQ 500 per shape and color.",
+  "seoDescription": "Order custom PU fast food squishies in bulk. Get a quote for burger, fries and soda toys in individual boxes or a three-piece set. MOQ 1,000 per shape and color.",
   "alt": "Smiling burger, green soda can and fries in a blue carton among other PU food squishies on a boxed counter display",
   "keywords": [
     "fast food squishies",
@@ -1242,7 +1225,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-12-13",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1253,9 +1235,9 @@ export const products: Product[] = [
   "customMaterial": "PU",
   "category": "Custom PU Animal Squishy / OEM",
   "tag": "Ocean Animal · Custom Faces & Colors",
-  "note": "Develop custom PU octopus squishy toys for ocean-animal collections, novelty gifts and branded sensory assortments. The supplied product images show a purple octopus with large round eyes, rosy cheeks, rounded tentacles, a pink base and a glossy-looking painted finish. Customize the original body shape, dimensions, facial expression, colors, softness or hardness, slow-rising recovery feel, optional scent, logo details and branded packaging. Surface appearance and recovery are confirmed against an approved physical sample. MOQ is 500 pieces per shape and 500 pieces per color; one shape in two colors starts at 1,000 pieces. Send your artwork for 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery, approval and freight transit separate. These are non-edible PU squeeze toys. Intended age grade and testing requirements are confirmed for the destination market before supply.",
+  "note": "Develop custom PU octopus squishy toys for ocean-animal collections, novelty gifts and branded sensory assortments. The supplied product images show a purple octopus with large round eyes, rosy cheeks, rounded tentacles, a pink base and a glossy-looking painted finish. Customize the original body shape, dimensions, facial expression, colors, softness or hardness, slow-rising recovery feel, optional scent, logo details and branded packaging. Surface appearance and recovery are confirmed against an approved physical sample. MOQ is 1,000 pieces per shape and per color; one shape in two colors starts at 2,000 pieces. Send your artwork for 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery, approval and freight transit separate. These are non-edible PU squeeze toys. Intended age grade and testing requirements are confirmed for the destination market before supply.",
   "seoTitle": "Custom PU Octopus Squishy | Slow-Rising Toy Manufacturer",
-  "seoDescription": "Custom PU octopus slow-rising squishy toys with original shapes, faces, colors, softness, scent and branded packaging. MOQ 500 per shape and color. Get a factory quote.",
+  "seoDescription": "Custom PU octopus slow-rising squishy toys with original shapes, faces, colors, softness, scent and branded packaging. MOQ 1,000 per shape and color. Get a factory quote.",
   "alt": "Purple PU octopus squishy with large round eyes rosy cheeks rounded tentacles and a pink base",
   "keywords": [
     "custom octopus squishy",
@@ -1281,7 +1263,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-10-14",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1292,9 +1273,9 @@ export const products: Product[] = [
   "customMaterial": "TPR",
   "category": "Custom TPR Squishy / OEM",
   "tag": "Squeeze Tube · Custom Logo & Colors",
-  "note": "Source custom TPR tube squishy toys using our existing squeeze-tube mold. The supplied product photos show translucent red, green, yellow and blue designs with visible decorative pieces, glitter and printed artwork; the hand-pressed photo and reference video demonstrate the squeeze action. Customize body colors, logo printing, hand feel and branded packaging. Confirm the final filling composition, available decorative insert options, dimensions and squeeze feel against a physical sample. Reference printing is shown for appearance only; your order uses approved artwork. MOQ is 500 pieces per shape and 500 pieces per color. Send your artwork and select an available mold, review the rendering and physical sample, then approve the shipped sample before bulk production. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery, approval and freight transit separate. This is a non-edible sensory squeeze toy with a toothpaste-style tube appearance, not toothpaste or a skincare product.",
+  "note": "Source custom TPR tube squishy toys using our existing squeeze-tube mold. The supplied product photos show translucent red, green, yellow and blue designs with visible decorative pieces, glitter and printed artwork; the hand-pressed photo and reference video demonstrate the squeeze action. Customize body colors, logo printing, hand feel and branded packaging. Confirm the final filling composition, available decorative insert options, dimensions and squeeze feel against a physical sample. Reference printing is shown for appearance only; your order uses approved artwork. MOQ is 1,000 pieces per shape and per color. Send your artwork and select an available mold, review the rendering and physical sample, then approve the shipped sample before bulk production. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery, approval and freight transit separate. This is a non-edible sensory squeeze toy with a toothpaste-style tube appearance, not toothpaste or a skincare product.",
   "seoTitle": "Custom TPR Tube Squishy | Squeeze Toy Manufacturer",
-  "seoDescription": "Custom TPR squeeze-tube squishy toys using existing molds. Customize colors, logo, hand feel and packaging. MOQ 500 per shape and color. Request a factory quote.",
+  "seoDescription": "Custom TPR squeeze-tube squishy toys using existing molds. Customize colors, logo, hand feel and packaging. MOQ 1,000 per shape and color. Request a factory quote.",
   "alt": "Transparent red green yellow and blue TPR tube squishy toys with glitter decorative inserts and caps",
   "keywords": [
     "custom TPR tube squishy",
@@ -1322,7 +1303,6 @@ export const products: Product[] = [
   "video": "/images/products/custom-tpr-tube-squishy-demo.mp4",
   "videoUploadDate": "2026-10-14T11:00:00+08:00",
   "lastModified": "2026-10-14",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1333,9 +1313,9 @@ export const products: Product[] = [
   "customMaterial": "PU",
   "category": "Custom PU Food Squishy / OEM",
   "tag": "Bakery Texture · Custom Scent",
-  "note": "Create a custom croissant squishy in PU with layered bakery texture, golden toasted shading and a soft slow-rising squeeze feel. The supplied reference photos show a plain croissant-style design and a hand-pressed view. Optional chocolate-drizzle decoration, custom scent, colors, dimensions, logo printing and branded packaging can be developed for your project; these options are confirmed on the approved sample. MOQ is 500 pieces per shape and 500 pieces per color. Send your artwork for 3D rendering, sampling and sample shipment. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery and freight transit separate. This is a non-edible squeeze toy for bakery-themed retail, gift and promotional collections.",
+  "note": "Create a custom croissant squishy in PU with layered bakery texture, golden toasted shading and a soft slow-rising squeeze feel. The supplied reference photos show a plain croissant-style design and a hand-pressed view. Optional chocolate-drizzle decoration, custom scent, colors, dimensions, logo printing and branded packaging can be developed for your project; these options are confirmed on the approved sample. MOQ is 1,000 pieces per shape and per color. Send your artwork for 3D rendering, sampling and sample shipment. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery and freight transit separate. This is a non-edible squeeze toy for bakery-themed retail, gift and promotional collections.",
   "seoTitle": "Custom Croissant Squishy | PU OEM Manufacturer",
-  "seoDescription": "Custom PU croissant squishy with realistic bakery texture, optional chocolate drizzle, scent, logo and packaging. MOQ 500 per shape and color. Request an OEM quote.",
+  "seoDescription": "Custom PU croissant squishy with realistic bakery texture, optional chocolate drizzle, scent, logo and packaging. MOQ 1,000 per shape and color. Request an OEM quote.",
   "alt": "Golden croissant-shaped PU squishy with layered bakery texture held in a hand",
   "keywords": [
     "custom croissant squishy",
@@ -1366,7 +1346,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-10-09",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1412,9 +1391,9 @@ export const products: Product[] = [
     customMaterial: "PU",
   "category": "Custom PU Food Squishy / OEM",
   "tag": "Three Toast Designs · Custom Blind Box",
-  "note": "Develop a custom toast squishy blind box collection in PU from your artwork, with character faces, bread texture, topping shapes and detailed painted finishes. The supplied design references show Honey Butter, Strawberry Cream and Matcha directions. Work with LINHAO Toys to define colors, dimensions, squeeze feel, recovery speed and finish details through physical sampling. For retail programs, plan individual blind boxes, variant ratios, box artwork and display packing together. Agree on paint appearance and durability checks using an approved sample before bulk production. MOQ from 500 pieces; confirm quantities per design and packaging with the quotation. Images show design concepts, not finished production samples. These are non-edible toys.",
+  "note": "Develop a custom toast squishy blind box collection in PU from your artwork, with character faces, bread texture, topping shapes and detailed painted finishes. The supplied design references show Honey Butter, Strawberry Cream and Matcha directions. Work with LINHAO Toys to define colors, dimensions, squeeze feel, recovery speed and finish details through physical sampling. For retail programs, plan individual blind boxes, variant ratios, box artwork and display packing together. Agree on paint appearance and durability checks using an approved sample before bulk production. MOQ from 1,000 pieces; confirm quantities per design and packaging with the quotation. Images show design concepts, not finished production samples. These are non-edible toys.",
   "seoTitle": "Custom Toast Squishy Blind Box | PU Bread OEM",
-  "seoDescription": "Develop a custom toast squishy blind box in PU with painted faces, topping designs and branded packaging. Honey, strawberry and matcha references. MOQ from 500.",
+  "seoDescription": "Develop a custom toast squishy blind box in PU with painted faces, topping designs and branded packaging. Honey, strawberry and matcha references. MOQ from 1,000.",
   "alt": "Custom PU toast squishy design reference showing honey butter topping, smiling face and detailed bread texture",
   "keywords": ["custom toast squishy blind box","custom toast squishy blind box manufacturer","custom toast squishy blind box OEM"],
   "images": {
@@ -1438,7 +1417,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-09-26",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1451,7 +1429,7 @@ export const products: Product[] = [
   "tag": "Custom Colors & Smiling Face",
   "note": "LINHAO Toys can make a custom PU foam burger squishy from your artwork. Choose the bun and filling colors, change the smiling face or specify where your logo should go. For a different bun shape, size or arrangement of sculpted layers, send front and side views so we can review the mold and quote the design. The image is an AI-prepared design reference for this non-edible toy. Approve the colors, hand feel and recovery on a physical sample before production.",
   "seoTitle": "Custom Burger Squishy Toys | PU Foam, Logos & Packaging",
-  "seoDescription": "Customize a PU foam burger squishy with bun colors, face artwork, a logo and retail packaging. MOQ 500 per shape and color. Send your design for a factory quote.",
+  "seoDescription": "Customize a PU foam burger squishy with bun colors, face artwork, a logo and retail packaging. MOQ 1,000 per shape and color. Send your design for a factory quote.",
   "alt": "Design reference for an orange smiling hamburger squishy with green lettuce, yellow cheese and a brown patty",
   "keywords": ["custom PU burger squishy","custom PU burger squishy manufacturer","custom PU burger squishy OEM"],
   "images": {
@@ -1464,7 +1442,6 @@ export const products: Product[] = [
       "src": "/images/products/custom-smiling-burger-squishy/hero.webp"
     }
   ],
-  "minimumOrderQuantity": 500,
   "lastModified": "2026-11-15",
   "featured": true,
   "detailsOnRequest": true,
@@ -1507,9 +1484,9 @@ export const products: Product[] = [
     customMaterial: "PU",
   "category": "Custom PU Squishy / OEM",
   "tag": "Ice Skate Design · Custom PU",
-  "note": "A custom PU ice skate squishy with sculpted laces, stitched-look details, a rounded boot and a skate-shaped base for an original sports-themed collection. The design shown combines mint green, pale yellow, cream and light blue with a sun motif. Customize the appearance, colors, dimensions and recovery speed to suit your collection. Review the front-angle, side and squeeze-reference images, then send your artwork and requirements for a quotation. MOQ from 500 pieces. This is a decorative squeeze toy, not wearable skating equipment.",
-  "seoTitle": "Custom PU Ice Skate Squishy | OEM from 500 Pieces",
-  "seoDescription": "Custom PU ice skate squishy toys with sculpted laces and buyer-defined colors, dimensions and recovery speed. MOQ from 500 pieces. Request a design quote.",
+  "note": "A custom PU ice skate squishy with sculpted laces, stitched-look details, a rounded boot and a skate-shaped base for an original sports-themed collection. The design shown combines mint green, pale yellow, cream and light blue with a sun motif. Customize the appearance, colors, dimensions and recovery speed to suit your collection. Review the front-angle, side and squeeze-reference images, then send your artwork and requirements for a quotation. MOQ from 1,000 pieces. This is a decorative squeeze toy, not wearable skating equipment.",
+  "seoTitle": "Custom PU Ice Skate Squishy | OEM from 1,000 Pieces",
+  "seoDescription": "Custom PU ice skate squishy toys with sculpted laces and buyer-defined colors, dimensions and recovery speed. MOQ from 1,000 pieces. Request a design quote.",
   "alt": "Mint green PU ice skate squishy toy with pale yellow laces, cream panels, a sun motif and a light blue skate-shaped base",
   "keywords": ["custom PU ice skate squishy","custom PU ice skate squishy manufacturer","custom PU ice skate squishy OEM"],
   "images": {
@@ -1533,7 +1510,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-09-26",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1544,9 +1520,9 @@ export const products: Product[] = [
     customMaterial: "PU",
     "category": "Realistic PU Food Squishy / Wholesale",
     "tag": "Ultra-Slow Recovery & Moist Feel",
-    "note": "Custom PU food squishy toys combine lifelike food shapes, detailed surface textures and ultra-slow recovery for original retail collections. The soft, moist-feeling touch is designed to evoke the feel of real food. Explore five photographed styles, including textured bread, a golden round design, a brown square design, strawberry and butter stick, and watch the actual squeeze demonstration. Discuss custom shapes, colors, surface details and recovery preferences for your collection. MOQ from 500 pieces; confirm your selected styles and quantities when requesting a quotation. These are non-edible squishy toys.",
+    "note": "Custom PU food squishy toys combine lifelike food shapes, detailed surface textures and ultra-slow recovery for original retail collections. The soft, moist-feeling touch is designed to evoke the feel of real food. Explore five photographed styles, including textured bread, a golden round design, a brown square design, strawberry and butter stick, and watch the actual squeeze demonstration. Discuss custom shapes, colors, surface details and recovery preferences for your collection. MOQ from 1,000 pieces; confirm your selected styles and quantities when requesting a quotation. These are non-edible squishy toys.",
     "seoTitle": "Custom Food Squishy Manufacturer | Realistic PU OEM",
-    "seoDescription": "Custom food squishy manufacturer for realistic PU shapes, ultra-slow recovery and moist-feeling textures. View samples and video. MOQ from 500 pieces.",
+    "seoDescription": "Custom food squishy manufacturer for realistic PU shapes, ultra-slow recovery and moist-feeling textures. View samples and video. MOQ from 1,000 pieces.",
     "alt": "Highly realistic textured golden bread bun PU squishy from the ultra-slow-rising food series",
     "keywords": ["custom food squishy manufacturer","custom PU food squishy toys","realistic food squishy OEM","custom slow rising food squishy"],
     "images": {
@@ -1582,7 +1558,6 @@ export const products: Product[] = [
     "video": "/videos/ultra-slow-rising-realistic-pu-food-squishy.mp4",
     "videoUploadDate": "2026-09-20",
     "lastModified": "2026-10-04",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -1593,9 +1568,9 @@ export const products: Product[] = [
     customMaterial: "PU",
     "category": "Custom PU Character / OEM",
     "tag": "Fine Detail & Paint Finish",
-    "note": "Custom PU character squishy figures combine sculpted facial features, crisp clothing lines and detailed painted finishes for buyer-defined character projects. The photographed design combines expressive eyes, cap artwork, a white top, black trousers and silver-tone decorative accents. Customize the character appearance, colors and recovery speed to match your project. View the actual product photo and demonstration video, then send your artwork and requirements for a quotation. MOQ from 500 pieces.",
+    "note": "Custom PU character squishy figures combine sculpted facial features, crisp clothing lines and detailed painted finishes for buyer-defined character projects. The photographed design combines expressive eyes, cap artwork, a white top, black trousers and silver-tone decorative accents. Customize the character appearance, colors and recovery speed to match your project. View the actual product photo and demonstration video, then send your artwork and requirements for a quotation. MOQ from 1,000 pieces.",
     "seoTitle": "Custom Character Squishy Manufacturer | PU Figure OEM",
-    "seoDescription": "Custom character squishy manufacturer for original PU figures, sculpted details and painted finishes. Customize recovery speed and packaging. MOQ from 500.",
+    "seoDescription": "Custom character squishy manufacturer for original PU figures, sculpted details and painted finishes. Customize recovery speed and packaging. MOQ from 1,000.",
     "alt": "Custom PU character figure with a gray printed cap, expressive eyes, white shirt, black trousers and silver-tone details",
     "keywords": ["custom character squishy manufacturer","custom PU character squishy","custom mascot squishy toys","PU character figure OEM"],
     "images": {
@@ -1604,7 +1579,6 @@ export const products: Product[] = [
     "video": "/videos/premium-custom-pu-character-figure.mp4",
     "videoUploadDate": "2026-09-19",
     "lastModified": "2026-10-04",
-    "minimumOrderQuantity": 500,
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -2155,9 +2129,9 @@ export const products: Product[] = [
   "customMaterial": "PU",
   "category": "Custom PU Food Squishy / OEM",
   "tag": "Custom Pleats · Expressions · Packaging",
-  "note": "Source crescent-shaped PU dumpling squishies for your retail line. Choose the pleat pattern, face artwork and body color. The minimum is 500 toys per shape and per color. For a wholesale quote, send your reference drawing, target dimensions, quantity in each color and the number of toys you want in each retail pack. We can review an individual blind box or a steamer-style presentation pack with your artwork. You can also specify the softness, recovery feel and optional scent for sampling. The golden studio image is an AI-edited photo reference with revised faces and background. The cream-and-sage artwork is a design concept. The squeeze video shows a reference sample with a different face. We review your drawing in 3D and send a physical sample for approval. Allow 12–15 days for sampling and 25–30 days for bulk production after sample approval. Allow additional time for sample delivery, revisions and freight. These are non-edible toys.",
+  "note": "Source crescent-shaped PU dumpling squishies for your retail line. Choose the pleat pattern, face artwork and body color. The minimum is 1,000 toys per shape and per color. For a wholesale quote, send your reference drawing, target dimensions, quantity in each color and the number of toys you want in each retail pack. We can review an individual blind box or a steamer-style presentation pack with your artwork. You can also specify the softness, recovery feel and optional scent for sampling. The golden studio image is an AI-edited photo reference with revised faces and background. The cream-and-sage artwork is a design concept. The squeeze video shows a reference sample with a different face. We review your drawing in 3D and send a physical sample for approval. Allow 12–15 days for sampling and 25–30 days for bulk production after sample approval. Allow additional time for sample delivery, revisions and freight. These are non-edible toys.",
   "seoTitle": "Wholesale Dumpling Squishy Toys | Custom PU Dumplings",
-  "seoDescription": "Order custom PU dumpling squishies for resale from 500 pieces per shape and color. Choose the faces and pack format, then request a quote for your first run.",
+  "seoDescription": "Order custom PU dumpling squishies for resale from 1,000 pieces per shape and color. Choose the faces and pack format, then request a quote for your first run.",
   "alt": "Golden PU dumpling squishy design visualization with three revised smiling expressions on a cream studio background",
   "keywords": [
     "wholesale dumpling squishy",
@@ -2185,7 +2159,6 @@ export const products: Product[] = [
   "video": "/videos/custom-pu-dumpling-squishy.mp4",
   "videoUploadDate": "2026-10-09T12:00:00+08:00",
   "lastModified": "2026-12-02",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -2194,10 +2167,10 @@ export const products: Product[] = [
   "slug": "transparent-gel-cube-squishy",
   "name": "Sugar Squishy Ice Cubes — Glitter, Marble & Ocean Styles",
   "category": "TPR Ice Cube Squishy / Wholesale",
-  "tag": "500 per style · Mix colors",
-  "note": "Choose glitter, marble-pattern or ocean-animal ice cube squishies for your sensory toy range. Each cube has a TPR outer shell and petroleum jelly filling with a dense, maltose-like squeeze feel. The minimum order is 500 pieces per style, with mixed colors allowed within that style. Send your style selection, color quantities and packing requirements for a wholesale quote.",
-  "seoTitle": "Sugar Squishy Ice Cubes Wholesale | TPR, MOQ 500",
-  "seoDescription": "TPR sugar squishy ice cubes with petroleum jelly filling and maltose-like feel. Choose glitter, marble or ocean styles. MOQ 500 per style; mixed colors allowed.",
+  "tag": "1,000 per style · Mix colors",
+  "note": "Choose glitter, marble-pattern or ocean-animal ice cube squishies for your sensory toy range. Each cube has a TPR outer shell and petroleum jelly filling with a dense, maltose-like squeeze feel. The minimum order is 1,000 pieces per style, with mixed colors allowed within that style. Send your style selection, color quantities and packing requirements for a wholesale quote.",
+  "seoTitle": "Sugar Squishy Ice Cubes Wholesale | TPR, MOQ 1,000",
+  "seoDescription": "TPR sugar squishy ice cubes with petroleum jelly filling and maltose-like feel. Choose glitter, marble or ocean styles. MOQ 1,000 per style; mixed colors allowed.",
   "alt": "Pink, blue, purple and yellow glitter sugar squishy ice cubes with rounded corners",
   "keywords": [
     "sugar squishy",
@@ -2234,7 +2207,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-12-12",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -2245,9 +2217,9 @@ export const products: Product[] = [
   "customMaterial": "PU",
   "category": "Custom PU Animal Squishy / OEM",
   "tag": "Costumes · Expressions · Backpacks",
-  "note": "Develop custom capybara squishy toys in PU foam with original body shapes, costumes, facial expressions and sculpted accessories. The supplied product photos show swimming and fruit-themed outfits, headphones, a popcorn-style costume, animal-shaped backpacks and different expressions. Customize dimensions, colors, softness or hardness, scent, printed details and branded packaging, including blind boxes or retail display sets. Confirm the final design, decoration, squeeze feel and recovery against your physical sample. MOQ is 500 pieces per shape and 500 pieces per color; one shape in two colors starts at 1,000 pieces. Send artwork for 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery, approval and freight transit separate. These are non-edible toys for animal-character, collectible and promotional gift collections.",
+  "note": "Develop custom capybara squishy toys in PU foam with original body shapes, costumes, facial expressions and sculpted accessories. The supplied product photos show swimming and fruit-themed outfits, headphones, a popcorn-style costume, animal-shaped backpacks and different expressions. Customize dimensions, colors, softness or hardness, scent, printed details and branded packaging, including blind boxes or retail display sets. Confirm the final design, decoration, squeeze feel and recovery against your physical sample. MOQ is 1,000 pieces per shape and per color; one shape in two colors starts at 2,000 pieces. Send artwork for 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery, approval and freight transit separate. These are non-edible toys for animal-character, collectible and promotional gift collections.",
   "seoTitle": "Custom Capybara PU Squishy | OEM Manufacturer",
-  "seoDescription": "Custom PU capybara squishy toys with costumes, expressions, backpacks, colors, softness, scent and branded packaging. MOQ 500 per shape and color. Request a quote.",
+  "seoDescription": "Custom PU capybara squishy toys with costumes, expressions, backpacks, colors, softness, scent and branded packaging. MOQ 1,000 per shape and color. Request a quote.",
   "alt": "Six custom PU capybara squishy characters with colorful costumes, headphones and sculpted accessories",
   "keywords": [
     "custom capybara squishy",
@@ -2274,7 +2246,6 @@ export const products: Product[] = [
     }
   ],
   "lastModified": "2026-10-11",
-  "minimumOrderQuantity": 500,
   "featured": true,
   "filterGroup": "squishy"
 },
@@ -2847,3 +2818,8 @@ export const products: Product[] = [
     filterGroup: "oem",
   },
 ];
+
+export const products: Product[] = productCatalog.map((product) => ({
+  ...product,
+  minimumOrderQuantity: MINIMUM_ORDER_QUANTITY,
+}));

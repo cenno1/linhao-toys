@@ -4,7 +4,7 @@ import ProductInquiryForm from "@/components/ProductInquiryForm";
 import SeoLandingPage from "@/components/SeoLandingPage";
 
 const title = "Slow Rising Toys Wholesale | Custom PU Squishy Manufacturer";
-const description = "Source PU slow rebound toys and slow-rising squishies from 500 pieces per shape and color. Review actual samples, custom designs and branded packaging.";
+const description = "Source PU slow rebound toys and slow-rising squishies from 1,000 pieces per shape and color. Review actual samples, custom designs and branded packaging.";
 
 export const metadata: Metadata = {
   title,
@@ -46,7 +46,7 @@ export default function Page() {
       eyebrow="SLOW-RISING SQUISHY WHOLESALE"
       title="Slow rising toys for wholesale"
       introduction="Develop soft PU foam squishies that gradually return to their shape after squeezing. For buyers sourcing slow rebound toys, LINHAO offers original food, fruit, animal, mascot and keychain designs, with custom colors, logo artwork, hand feel and retail packaging."
-      buyerNote="Custom PU orders start at 500 pieces per shape and per color. Allow 12–15 days for sampling and 25–30 days for bulk production after sample approval; buyer review, revisions, sample delivery and freight transit are separate."
+      buyerNote="Custom PU orders start at 1,000 pieces per shape and per color. Allow 12–15 days for sampling and 25–30 days for bulk production after sample approval; buyer review, revisions, sample delivery and freight transit are separate."
       quoteHref="#slow-rise-quote"
       quoteLabel="Get a slow-rise toy quote"
       browseLabel="Compare PU styles"
@@ -72,7 +72,7 @@ export default function Page() {
             </div>
             <dl className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                ["Minimum order", "500 pieces per shape and per color. One shape in two colors starts at 1,000 pieces."],
+                ["Minimum order", "1,000 pieces per shape and per color. One shape in two colors starts at 2,000 pieces."],
                 ["Sampling", "12–15 days for sampling. Delivery, buyer review and revisions are separate."],
                 ["Bulk production", "25–30 days after sample approval. Confirm the order schedule and freight separately."],
                 ["Packing", "Specify individual bags or boxes, display trays, barcodes and outer cartons for a quote."],
@@ -94,7 +94,7 @@ export default function Page() {
         "custom-pu-octopus-squishy",
       ]}
       preserveProductOrder
-      lastReviewed="2026-11-18"
+      lastReviewed="2026-12-16"
       serviceType="Custom PU slow-rising squishy wholesale and private-label manufacturing"
       productHeading="Slow-rise formats for food, character and collectible programs."
       productDescription="Review PU food samples, bakery assortments, animal keychains and character designs as starting points for an original wholesale collection."
@@ -132,9 +132,9 @@ export default function Page() {
         { question: "What are slow rising toys and slow rebound toys?", answer: "Both expressions are used here for soft PU foam squishies that gradually regain their shape after squeezing. They do not define a fixed recovery time. Agree the feel, recovery range and sample test method for your selected design." },
         { question: "Can LINHAO make a slow-rising squishy from our character artwork?", answer: "Yes. Send the artwork, required dimensions, quantity, recovery reference, print details, packaging and destination market for feasibility review." },
         { question: "How is slow-rise recovery time specified?", answer: "Use an approved physical sample and a repeatable test method, including squeeze conditions, temperature and timing. A marketing phrase alone is not sufficient for bulk control." },
-        { question: "What is the MOQ for custom PU slow-rise squishies?", answer: "MOQ is 500 pieces per shape and 500 pieces per color. One shape in two colors starts at 1,000 pieces. Send the quantity split and packaging requirements for a quotation." },
+        { question: "What is the MOQ for custom PU slow-rise squishies?", answer: "MOQ is 1,000 pieces per shape and color. One shape in two colors starts at 2,000 pieces. Send the quantity split and packaging requirements for a quotation." },
         { question: "How long do custom sampling and bulk production take?", answer: "Allow 12–15 days for PU sampling and 25–30 days for bulk production after sample approval. Buyer review, revisions, sample delivery and freight transit are separate. Confirm the schedule for the exact order and destination." },
-        { question: "Can food and animal designs be supplied as mixed assortments?", answer: "An assortment can be reviewed using 500 pieces per shape and per color. Confirm the selected designs, color split, retail packs and carton allocation in the quotation; a mixed pack does not remove the minimum for each custom design and color." },
+        { question: "Can food and animal designs be supplied as mixed assortments?", answer: "An assortment can be reviewed using 1,000 pieces per shape and per color. Confirm the selected designs, color split, retail packs and carton allocation in the quotation; a mixed pack does not remove the minimum for each custom design and color." },
         { question: "Are scented slow-rise squishies available?", answer: "A scent option can be reviewed. The scent, material, ventilation, packaging, claims and destination-market requirements must be approved for the exact product." },
         { question: "Can you provide private-label packaging?", answer: "Yes. Options may include individual bags, branded boxes, hangtags, inserts, barcode labels, display trays and export cartons, subject to the product and quantity." },
       ]}

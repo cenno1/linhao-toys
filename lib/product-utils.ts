@@ -45,7 +45,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       },
       {
         "label": "Set example",
-        "value": "One burger, one fries toy and one soda can per box. For 500 boxes, quote 500 of each shape in one colorway, plus the cost of packing them together."
+        "value": "One burger, one fries toy and one soda can per box. For 1,000 boxes, quote 1,000 of each shape in one colorway, plus the cost of packing them together."
       }
     ],
     "customization": [
@@ -116,7 +116,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       },
       {
         "label": "Mixed order",
-        "value": "500 pieces per style. A mix of 125 cats in each of the four colors meets the minimum."
+        "value": "1,000 pieces per style. A mix of 250 cats in each of the four colors meets the minimum."
       },
       {
         "label": "Display size",
@@ -160,7 +160,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       },
       {
         "label": "Color and quantity",
-        "value": "500 pieces per style. Colors can be mixed within the same animal shape."
+        "value": "1,000 pieces per style. Colors can be mixed within the same animal shape."
       },
       {
         "label": "Sample review",
@@ -201,7 +201,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       },
       {
         "label": "Mixed order",
-        "value": "500 pieces per style with colors mixed to your requested quantities"
+        "value": "1,000 pieces per style with colors mixed to your requested quantities"
       },
       {
         "label": "Sample review",
@@ -246,7 +246,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       },
       {
         "label": "Color mix",
-        "value": "Red and green count toward one combined minimum of 500 pieces."
+        "value": "Red and green count toward one combined minimum of 1,000 pieces."
       },
       {
         "label": "Dimensions",
@@ -264,7 +264,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
       "Apple-themed promotional gifts"
     ],
     "buyerBrief": [
-      "Number of red and green apples, totaling at least 500 pieces",
+      "Number of red and green apples, totaling at least 1,000 pieces",
       "Preferred individual packing or display count",
       "Logo artwork and intended position, if needed",
       "Delivery country, postcode and requested arrival date"
@@ -298,7 +298,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     buyerBrief: [
       "Your mascot reference or original character artwork",
       "Target height, width and depth, with measurement units",
-      "Total quantity, starting at 500 pieces, and requested color allocation",
+      "Total quantity, starting at 1,000 pieces, and requested color allocation",
       "Logo artwork with the desired position and print size marked",
       "Exact QR destination URL and preferred code position; include any existing QR artwork",
       "Packing format, pieces per retail pack and artwork requirements",
@@ -348,7 +348,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     "buyerBrief": [
       "Selected twist reference or your own product artwork",
       "Target length, width and height with measurement units",
-      "Total order quantity, starting at 500 pieces",
+      "Total order quantity, starting at 1,000 pieces",
       "Preferred pastel colors and their placement on the twist",
       "Required packing format and pieces per retail pack",
       "Destination country, postcode and required arrival date"
@@ -396,13 +396,13 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     ],
     "buyerBrief": [
       "Selected kitten appearance and preferred assortment",
-      "Total quantity, starting at 500 pieces, and requested number of finished multipacks",
+      "Total quantity, starting at 1,000 pieces, and requested number of finished multipacks",
       "Logo file with preferred placement and artwork size",
       "Required packing configuration and carton artwork",
       "Target market and any product-specific sample or testing requirements",
       "Delivery country, postcode and required arrival date"
     ],
-    "packagingAnswer": "The image shows a four-cat window-box presentation. Confirm the final assortment, pieces per box, logo layout, packing cost and shipping-carton quantity in the quotation. The 500-piece MOQ and the number of complete multipacks must be stated separately on the order."
+    "packagingAnswer": "The image shows a four-cat window-box presentation. Confirm the final assortment, pieces per box, logo layout, packing cost and shipping-carton quantity in the quotation. The 1,000-piece MOQ and the number of complete multipacks must be stated separately on the order."
   },
   "custom-tooth-shaped-pu-stress-balls": {
     "specifications": [
@@ -448,7 +448,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     "buyerBrief": [
       "Select the molar reference, smiling concept or your own tooth drawing",
       "Target overall height, width and depth, with units",
-      "Quantity per shape and color, starting at 500 each",
+      "Quantity per shape and color, starting at 1,000 each",
       "Your logo or face artwork with placement and size marked",
       "Required foam feel and sample-approval requirements",
       "Packaging choice, delivery postcode and required arrival date"
@@ -499,7 +499,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     "buyerBrief": [
       "Select the red-cap reference, a multicolor style or your own drawing",
       "Target height, maximum cap width and depth, with units",
-      "Quantity per shape and color, starting at 500 each",
+      "Quantity per shape and color, starting at 1,000 each",
       "Cap pattern, face artwork and logo file with placement marked",
       "Softness or squeeze-and-release reference for sampling",
       "Individual packaging and display requirements, destination postcode and arrival date"
@@ -550,7 +550,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     "buyerBrief": [
       "Select the handheld-reference silhouette, the illustrated concept or your own drawing",
       "Target length, widest width and thickness, with units",
-      "Quantity per shape and color, starting at 500 each",
+      "Quantity per shape and color, starting at 1,000 each",
       "Face artwork and logo file with the intended print area marked",
       "Softness or squeeze-and-release reference for sampling",
       "Individual pack and display requirements, destination postcode and arrival date"
@@ -642,7 +642,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   ],
   "buyerBrief": [
     "Front and side artwork or clear reference images",
-    "Dimensions and quantity for each shape and color; minimum 500 each",
+    "Dimensions and quantity for each shape and color; minimum 1,000 each",
     "Softness and recovery reference or target squeeze video",
     "Face details, logo artwork and color references",
     "Individual pack, retail box or display requirements",
@@ -655,7 +655,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     specifications: [
       { label: "Construction", value: "TPR outer shell with building block clay and petroleum jelly filling, as confirmed for this catalog collection" },
       { label: "Appearance", value: "Yellow banana shape with a cute printed face and green tips" },
-      { label: "Minimum order", value: "500 pieces per style; confirm the color and packing split in the quotation" },
+      { label: "Minimum order", value: "1,000 pieces per style; confirm the color and packing split in the quotation" },
       { label: "Retail packing", value: "Individual clear boxes in a banana-themed countertop display; confirm pieces per display and final artwork" },
       { label: "Outer carton options", value: "144 or 288 pieces per shipping carton, as listed in the product information sheet; confirm final allocation and any partial-carton packing" },
       { label: "Dimensions and weight", value: "Request toy dimensions, net unit weight, shipping-carton dimensions and gross weight for the selected packing option" },
@@ -663,7 +663,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     ],
     customization: ["Existing smiley banana style", "Color and face-artwork review", "Retail labels and barcodes", "Counter-display artwork review", "Individual box and carton configuration"],
     useCases: ["Kawaii gift-shop collections", "Fruit-themed novelty-store displays", "Wholesale cute squeeze-toy assortments", "Retailers planning countertop impulse displays"],
-    buyerBrief: ["Quantity of smiley banana squishies, starting at 500 pieces", "Preferred color, face artwork and any label changes", "Individual box and countertop-display requirements", "Preferred outer-carton option and any mixed-shipment request", "Delivery country, postcode and required arrival date", "Sample, age-grade and destination-market document requirements"],
+    buyerBrief: ["Quantity of smiley banana squishies, starting at 1,000 pieces", "Preferred color, face artwork and any label changes", "Individual box and countertop-display requirements", "Preferred outer-carton option and any mixed-shipment request", "Delivery country, postcode and required arrival date", "Sample, age-grade and destination-market document requirements"],
     packagingAnswer: "The catalog image shows individual clear boxes in a banana-themed countertop display. The product information sheet lists outer-carton options of 144 or 288 pieces. Confirm pieces per display, final carton allocation, any partial cartons, artwork and included packing costs in the quotation.",
   },
 "caramel-pudding-building-block-clay-squishy": {
@@ -921,7 +921,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   "buyerBrief": [
     "Select the red-tail or rounded-aircraft direction, or send your original drawing",
     "Target body length, total wingspan and height, with units",
-    "Quantity per aircraft shape and color, starting at 500 each",
+    "Quantity per aircraft shape and color, starting at 1,000 each",
     "Logo file plus a marked top or side view showing size, location and orientation",
     "Retail pack, destination postcode and required arrival date; identify the event date if applicable"
   ],
@@ -1146,7 +1146,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     },
     {
       "label": "Wholesale minimum",
-      "value": "100 pieces for this lamp listing; model/color allocation confirmed in the quotation"
+      "value": "1,000 pieces for this lamp listing; model/color allocation confirmed in the quotation"
     },
     {
       "label": "Dimensions and light settings",
@@ -1173,7 +1173,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   ],
   "buyerBrief": [
     "Preferred mushroom style or supplied reference image",
-    "Required quantity from 100 pieces and requested model/color split",
+    "Required quantity from 1,000 pieces and requested model/color split",
     "USB connector and charging-accessory requirements",
     "Required tap-control, timer and light-setting specification",
     "Packaging, destination market and applicable documentation requirements",
@@ -1201,7 +1201,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     },
     {
       "label": "MOQ allocation",
-      "value": "500 pieces per shape AND per color; one shape in two colors starts at 1,000 pieces"
+      "value": "1,000 pieces per shape and per color; one shape in two colors starts at 2,000 pieces"
     },
     {
       "label": "PU sampling",
@@ -1231,7 +1231,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   "buyerBrief": [
     "Original tube or other shape artwork and preferred dimensions",
     "Logo/vector artwork, patterns, text layout and color references",
-    "Quantity per shape and per color, from 500 pieces each",
+    "Quantity per shape and per color, from 1,000 pieces each",
     "Preferred softness, recovery reference and fragrance preference",
     "Chain/clasp style, finish, attachment requirements and intended use",
     "Individual packaging, destination market and requested arrival date"
@@ -1305,7 +1305,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     },
     {
       "label": "Minimum order",
-      "value": "2,000 pieces; design and color allocation confirmed in the quotation"
+      "value": "1,000 pieces; design and color allocation confirmed in the quotation"
     },
     {
       "label": "Customization",
@@ -1330,7 +1330,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   "buyerBrief": [
     "Outer-body mold and preferred dimensions",
     "3D accessory artwork and placement",
-    "Order quantity from 2,000 pieces and design/color split",
+    "Order quantity from 1,000 pieces and design/color split",
     "Packaging, destination market and requested schedule"
   ],
   "packagingAnswer": "Custom packaging is available; approve unit packing, labeling and assortment ratios with the quotation."
@@ -1402,7 +1402,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     "Send croissant artwork or shape references and target dimensions",
     "Choose plain shading or chocolate-drizzle decoration",
     "Specify softness, recovery and optional scent requirements",
-    "Provide quantity per shape and color, starting from 500 pieces each",
+    "Provide quantity per shape and color, starting from 1,000 pieces each",
     "Share logo artwork, packaging brief, destination and delivery target"
   ],
   "packagingAnswer": "Individual bags, branded retail boxes, hangtags and display packing can be quoted for your croissant design. The supplied photos are shape and finish references; final packaging artwork, construction and cost are approved separately."
@@ -1505,7 +1505,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   ],
   "buyerBrief": [
     "Character drawings or reference artwork for each toast variant",
-    "Target dimensions and quantity per design, starting from 500 pieces",
+    "Target dimensions and quantity per design, starting from 1,000 pieces",
     "Critical colors, topping shapes and painted details",
     "Desired squeeze feel and recovery reference",
     "Blind-box artwork, variant ratio, destination market and delivery target"
@@ -1645,7 +1645,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   "buyerBrief": [
     "Artwork or reference images",
     "Target dimensions and colors",
-    "Quantity starting from 500 pieces",
+    "Quantity starting from 1,000 pieces",
     "Preferred softness and recovery speed",
     "Packaging, destination market and delivery target"
   ],
@@ -1752,7 +1752,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   ],
   "buyerBrief": [
     "Character artwork or clear reference images",
-    "Target size and quantity, starting from 500 pieces",
+    "Target size and quantity, starting from 1,000 pieces",
     "Required colors and critical paint details",
     "Preferred recovery speed or a reference video",
     "Packaging requirements, destination and target delivery date"
@@ -2179,7 +2179,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     },
     {
       "label": "Minimum order per shape and color",
-      "value": "500 toys per shape and per color. One dumpling shape in two body colors starts at 1,000 toys, with 500 in each color."
+      "value": "1,000 toys per shape and per color. One dumpling shape in two body colors starts at 2,000 toys, with 1,000 in each color."
     },
     {
       "label": "Custom shape",
@@ -2225,7 +2225,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   ],
   "buyerBrief": [
     "Provide your dumpling design, pleat references and target dimensions",
-    "Share original face artwork and quantity per shape and color, from 500 pieces each",
+    "Share original face artwork and quantity per shape and color, from 1,000 pieces each",
     "Specify softness, recovery and scent preferences",
     "Choose steamer-style packing, blind boxes or another branded format",
     "Confirm assortment ratios, destination and target delivery schedule"
@@ -2259,7 +2259,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     },
     {
       "label": "Mixed-color MOQ",
-      "value": "500 pieces per style. You may mix colors within a style; separate styles each require 500 pieces."
+      "value": "1,000 pieces per style. You may mix colors within a style; separate styles each require 1,000 pieces."
     },
     {
       "label": "Size and packing",
@@ -2277,7 +2277,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
     "Ocean-themed or colorful desk gift collections"
   ],
   "buyerBrief": [
-    "Selected style — glitter, marble or ocean — and at least 500 pieces for each",
+    "Selected style — glitter, marble or ocean — and at least 1,000 pieces for each",
     "Color quantities within each selected style",
     "Required cube size and packing format",
     "Logo or packaging artwork if needed",
@@ -2592,11 +2592,13 @@ export function getProductSpecifications(product: Product): ProductSpecification
   const profile = productBuyingProfiles[product.slug];
   const isReadyStock = product.availability === "ready-stock";
 
+  const orderMinimum = `From ${product.minimumOrderQuantity.toLocaleString("en-US")} pieces${product.customMaterial ? " per shape and per color" : ""}`;
+
   if (product.detailsOnRequest) {
     return [
       { label: "Product", value: product.name },
       ...(profile?.specifications ?? []),
-      { label: "Order quantity", value: product.minimumOrderQuantity ? `From ${product.minimumOrderQuantity} pieces${product.customMaterial ? " per shape and per color" : ""}` : "Confirmed with requested quantity and packing" },
+      { label: "Order quantity", value: orderMinimum },
       { label: "Supply timing", value: "Confirmed after availability, packing and destination review" },
     ];
   }
@@ -2605,6 +2607,10 @@ export function getProductSpecifications(product: Product): ProductSpecification
     return [
       { label: "Product", value: product.name },
       ...(profile?.specifications ?? []),
+      {
+        label: "MOQ",
+        value: orderMinimum,
+      },
       {
         label: "Wholesale supply",
         value: "Ready-stock item supplied according to live inventory and carton availability",
@@ -2652,7 +2658,7 @@ export function getProductSpecifications(product: Product): ProductSpecification
     { label: "Product", value: product.name },
     ...(profile?.specifications ?? []),
     ...groupDetails[product.filterGroup],
-    { label: "MOQ", value: "Confirmed for the product, design, material and packaging specification" },
+    { label: "MOQ", value: orderMinimum },
     { label: "Sampling", value: "Schedule confirmed for the material, design and sample scope; bulk timing quoted separately" },
   ];
 }
@@ -2698,12 +2704,12 @@ export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
     "custom-food-squishy-fidget-toys": [
       {
-        "question": "Can I split 500 toys between the burger, fries and soda?",
-        "answer": "Each shape in each colorway starts at 500 pieces. For a first order of 500 toys, choose one design in one colorway. To include all three, plan for at least 1,500 toys."
+        "question": "Can I split 1,000 toys between the burger, fries and soda?",
+        "answer": "Each shape in each colorway starts at 1,000 pieces. For a first order of 1,000 toys, choose one design in one colorway. To include all three, plan for at least 3,000 toys."
       },
       {
         "question": "Can I sell the fast food squishies separately and as sets?",
-        "answer": "Yes. For example, 500 of each design gives you enough for 400 three-piece sets and 100 individual packs of each design. Specify both quantities so we can quote the two packing formats separately."
+        "answer": "Yes. For example, 1,000 of each design gives you enough for 800 three-piece sets and 200 individual packs of each design. Specify both quantities so we can quote the two packing formats separately."
       },
       {
         "question": "How do I order the collection in blind bags?",
@@ -2721,7 +2727,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "What is the minimum order for custom house stress balls?",
-        "answer": "Orders start at 500 pieces. If you want more than one shape, color or logo, send the quantity for each version so we can confirm the minimum and price for your mix."
+        "answer": "Orders start at 1,000 pieces. If you want more than one shape, color or logo, send the quantity for each version so we can confirm the minimum and price for your mix."
       },
       {
         "question": "What should we check on a slow-rising foam sample?",
@@ -2730,8 +2736,8 @@ export function getProductFAQs(product: Product) {
     ],
     "stretchable-animal-toys": [
       {
-        "question": "Can I order 500 stretchy cats in four colors?",
-        "answer": "Yes. The minimum is 500 pieces per style. For an even assortment, request 125 white, 125 charcoal, 125 gray and 125 orange cats. You can also specify a different color split."
+        "question": "Can I order 1,000 stretchy cats in four colors?",
+        "answer": "Yes. The minimum is 1,000 pieces per style. For an even assortment, request 250 white, 250 charcoal, 250 gray and 250 orange cats. You can also specify a different color split."
       },
       {
         "question": "What is inside each stretchable cat?",
@@ -2745,11 +2751,11 @@ export function getProductFAQs(product: Product) {
     "stretchy-sea-animals": [
       {
         "question": "Can I order the stretchy shark on its own?",
-        "answer": "Yes. Start with 500 sharks and tell us your preferred colors. The dolphin, squid and turtle are separate styles, each with its own 500-piece minimum."
+        "answer": "Yes. Start with 1,000 sharks and tell us your preferred colors. The dolphin, squid and turtle are separate styles, each with its own 1,000-piece minimum."
       },
       {
-        "question": "Can I combine sharks and dolphins to reach 500 pieces?",
-        "answer": "The mixed-color option applies within one style. An order of both sharks and dolphins starts at 500 of each, or 1,000 pieces in total."
+        "question": "Can I combine sharks and dolphins to reach 1,000 pieces?",
+        "answer": "The mixed-color option applies within one style. An order of both sharks and dolphins starts at 1,000 of each, or 2,000 pieces in total."
       },
       {
         "question": "What are the stretchy sea animals filled with?",
@@ -2767,7 +2773,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "Can I mix colors in the minimum order?",
-        "answer": "Yes. For example, 200 blue, 150 pink and 150 purple bundles meet the minimum of 500 pieces for the same style."
+        "answer": "Yes. For example, 400 blue, 300 pink and 300 purple bundles meet the minimum of 1,000 pieces for the same style."
       },
       {
         "question": "What dimensions should I check before choosing packaging?",
@@ -2780,12 +2786,12 @@ export function getProductFAQs(product: Product) {
     "answer": "It describes their dense, maltose-like squeeze feel. These cubes have a TPR outer shell and petroleum jelly filling, not a sugar or maltose filling. They are non-edible squeeze toys."
   },
   {
-    "question": "Can I mix colors in a 500-piece order?",
-    "answer": "Yes. You can mix colors within one style from 500 pieces. For example, 250 pink and 250 blue glitter cubes meet the glitter style minimum. Each additional style has its own 500-piece minimum."
+    "question": "Can I mix colors in a 1,000-piece order?",
+    "answer": "Yes. You can mix colors within one style from 1,000 pieces. For example, 600 pink and 400 blue glitter cubes meet the glitter style minimum. Each additional style has its own 1,000-piece minimum."
   },
   {
-    "question": "Can I split 500 pieces across glitter, marble and ocean styles?",
-    "answer": "Each style requires 500 pieces. If you order all three styles, the combined minimum is 1,500 pieces. You may choose a color mix within each style."
+    "question": "Can I split 1,000 pieces across glitter, marble and ocean styles?",
+    "answer": "Each style requires 1,000 pieces. If you order all three styles, the combined minimum is 3,000 pieces. You may choose a color mix within each style."
   },
   {
     "question": "How do the three ice cube squishy styles differ?",
@@ -2802,8 +2808,8 @@ export function getProductFAQs(product: Product) {
 ],
     "apple-squishy": [
       {
-        "question": "Can I mix red and green apple squishies in a 500-piece order?",
-        "answer": "Yes. The minimum is 500 pieces in total across both colors. For example, you can request 250 red apples and 250 green apples in one order."
+        "question": "Can I mix red and green apple squishies in a 1,000-piece order?",
+        "answer": "Yes. The minimum is 1,000 pieces in total across both colors. For example, you can request 600 red apples and 400 green apples in one order."
       },
       {
         "question": "What is inside the apple squishy?",
@@ -2833,7 +2839,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         question: "What is the minimum order for this custom bull stress toy?",
-        answer: "MOQ is 500 pieces. Send the total quantity and requested design, color and packaging allocation so the quotation can confirm the order configuration."
+        answer: "MOQ is 1,000 pieces. Send the total quantity and requested design, color and packaging allocation so the quotation can confirm the order configuration."
       },
       {
         question: "Does the product image show a finished customer order?",
@@ -2855,7 +2861,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "What is the minimum order quantity for the twisted marshmallow squishy?",
-        "answer": "MOQ is 500 pieces. Send the total quantity and your preferred color arrangement so the quotation can confirm the design allocation and packing configuration."
+        "answer": "MOQ is 1,000 pieces. Send the total quantity and your preferred color arrangement so the quotation can confirm the design allocation and packing configuration."
       },
       {
         "question": "Can I request different pastel colors or a design from my artwork?",
@@ -2889,7 +2895,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "What is the minimum order quantity for this TPR cat squishy?",
-        "answer": "MOQ is 500 pieces for this product. The reference shows a four-cat multipack; confirm the allocation of individual toys and the number of complete packs in the quotation."
+        "answer": "MOQ is 1,000 pieces for this product. The reference shows a four-cat multipack; confirm the allocation of individual toys and the number of complete packs in the quotation."
       },
       {
         "question": "Does the kitten multipack contain four colors?",
@@ -2923,7 +2929,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "Can I quote plain and logo-printed tooth stress balls together?",
-        "answer": "Yes. List the quantity for each version and the artwork required for the printed version. MOQ is 500 pieces per shape and per color; confirm how the plain and printed quantities are allocated in the quotation. Request separate unit prices and confirm any setup or packaging costs."
+        "answer": "Yes. List the quantity for each version and the artwork required for the printed version. MOQ is 1,000 pieces per shape and per color; confirm how the plain and printed quantities are allocated in the quotation. Request separate unit prices and confirm any setup or packaging costs."
       },
       {
         "question": "What do I need for a wholesale tooth stress ball quotation?",
@@ -2941,7 +2947,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "Can I order the mushroom color collection as a mixed assortment?",
-        "answer": "The multicolor image is a style reference. MOQ is 500 pieces per shape and per color. Send the styles and quantity split you want, then ask us to quote any mixed display packing separately. The illustrated concept is AI-generated and needs development and sample approval."
+        "answer": "The multicolor image is a style reference. MOQ is 1,000 pieces per shape and per color. Send the styles and quantity split you want, then ask us to quote any mixed display packing separately. The illustrated concept is AI-generated and needs development and sample approval."
       },
       {
         "question": "How slowly does the PU mushroom squishy recover after squeezing?",
@@ -2984,8 +2990,8 @@ export function getProductFAQs(product: Product) {
         "answer": "No. One reference has a red tail and gray wings; the other shows a rounded white aircraft with blue window details in an airport scene. Choose one direction for your quotation. Send body length, total wingspan and height because the images do not establish identical dimensions or scale."
       },
       {
-        "question": "Can I split 500 pieces between the two airplane shapes?",
-        "answer": "The minimum is 500 pieces per shape and per color. Two different aircraft shapes in one colorway each therefore start at 1,000 pieces. Send the full quantity split so the design, color and packing costs can be confirmed."
+        "question": "Can I split 1,000 pieces between the two airplane shapes?",
+        "answer": "The minimum is 1,000 pieces per shape and per color. Two different aircraft shapes in one colorway each therefore start at 2,000 pieces. Send the full quantity split so the design, color and packing costs can be confirmed."
       },
       {
         "question": "What should I confirm before ordering airplane stress balls for an event?",
@@ -3003,7 +3009,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "How many cookie cushions can I order for a custom project?",
-        "answer": "Our usual factory minimum is 500 pieces. Send your quantity per design and color so we can confirm the minimum for your cushion size, construction and retail pack."
+        "answer": "Our usual factory minimum is 1,000 pieces. Send your quantity per design and color so we can confirm the minimum for your cushion size, construction and retail pack."
       },
       {
         "question": "How do I compare freight for two jumbo cookie sizes?",
@@ -3024,8 +3030,8 @@ export function getProductFAQs(product: Product) {
     "answer": "Slow-rise recovery is part of the requested PU specification, but the photos do not establish a recovery time in seconds. Request an unedited squeeze-and-release video and approve the recovery, softness and surface finish on your sample."
   },
   {
-    "question": "Can I split 500 pieces between toast and waffle designs?",
-    "answer": "The MOQ is 500 pieces per shape and per color. One toast design in one colorway plus one waffle design in one colorway starts at 1,000 pieces. Confirm the allocation and packaging with your quotation."
+    "question": "Can I split 1,000 pieces between toast and waffle designs?",
+    "answer": "The MOQ is 1,000 pieces per shape and per color. One toast design in one colorway plus one waffle design in one colorway starts at 2,000 pieces. Confirm the allocation and packaging with your quotation."
   },
   {
     "question": "What packaging is included?",
@@ -3035,15 +3041,15 @@ export function getProductFAQs(product: Product) {
     "kawaii-smiley-banana-squishy-toys": [
       { question: "What makes these kawaii squishy toys suitable for a cute retail assortment?", answer: "The catalog style combines a yellow banana shape, a small expressive face and green tips with clear individual boxes and a matching countertop tray. Review the sample and final packaging for your store's range." },
       { question: "Are these banana squishies PU slow-rising foam toys?", answer: "This catalog style has a TPR outer shell with building block clay and petroleum jelly filling. Evaluate its filled squeeze feel and recovery on a physical sample; no PU foam construction or fixed recovery time is claimed for this item." },
-      { question: "What is the wholesale MOQ for this smiley banana style?", answer: "The minimum is 500 pieces per style. Confirm the color allocation and retail packing with the quotation. Combining different styles in a shipment does not remove each style's minimum." },
+      { question: "What is the wholesale MOQ for this smiley banana style?", answer: "The minimum is 1,000 pieces per style. Confirm the color allocation and retail packing with the quotation. Combining different styles in a shipment does not remove each style's minimum." },
       { question: "How are the toys packed for retail and shipping?", answer: "The catalog image shows individual clear boxes in a countertop display. Outer shipping-carton options are 144 or 288 pieces according to the product information sheet. Confirm the display count, final cartons and any partial-carton packing for your quantity." },
       { question: "Can I request custom artwork or packaging?", answer: "Send the face artwork, colors, barcode, label or display design you want for this existing style. Changes and their minimums or setup costs are reviewed before quotation. Confirm toy dimensions, packing, timing and product-specific documents with the sample." },
       { question: "What should I send for a wholesale quote?", answer: "Send the quantity, preferred retail and carton packing, destination country and postcode, required arrival date and any artwork changes. We will confirm unit pricing, availability, sample timing, dispatch and freight for the order." },
     ],
   "dumpling-squishy-blind-box": [
     {
-      "question": "Can my first 500 dumpling squishies include two colors or different faces?",
-      "answer": "A single shape in one body color starts at 500 toys. For the same shape in two colors, order at least 500 of each, or 1,000 total. If you want several printed expressions on one body color, send the artwork and quantity for each face. We will confirm the feasible split and how the approved designs can be mixed in each display."
+      "question": "Can my first 1,000 dumpling squishies include two colors or different faces?",
+      "answer": "A single shape in one body color starts at 1,000 toys. For the same shape in two colors, order at least 1,000 of each, or 2,000 total. If you want several printed expressions on one body color, send the artwork and quantity for each face. We will confirm the feasible split and how the approved designs can be mixed in each display."
     },
     {
       "question": "How do I compare blind-box and steamer-style packaging costs?",
@@ -3070,7 +3076,7 @@ export function getProductFAQs(product: Product) {
   ],
   "cat-soft-rubber-squishy-toys": [
     { question: "Which cat squishy styles can I request?", answer: "Choose the orange-and-white basket kitten with a pink bow, orange tabby with a lace collar and mint bow, or pink fantasy kitten with decorative tails. The images show separate style references; confirm availability and the quantity split for your order." },
-    { question: "What is the wholesale minimum order?", answer: "Send the selected style, quantity per style, packing requirement and destination. Minimum order, unit price and delivery timing are confirmed in the quotation for that item." },
+    { question: "What is the wholesale minimum order?", answer: "Orders start at 1,000 pieces. Send the selected style, quantity per style, packing requirement and destination so we can confirm the allocation, unit price and delivery timing." },
     { question: "Are the basket, collar and gift packaging included?", answer: "Accessory inclusion varies by style and must be confirmed in the packing list. Request the exact contents, unit packing and carton quantity. Decorative scene props are not assumed included." },
     { question: "Can these decorated cat squishies be washed?", answer: "Request care instructions for the selected toy, painted finish and accessories before washing. The basket, ribbon and collar may require different care from the squeeze-toy body; no universal washing method is specified for all three styles." },
     { question: "Can I check the squeeze feel and material before ordering?", answer: "Request the selected model specification and a physical sample. Review softness, recovery, surface finish, decorative details and packing. Confirm the intended age range and product-specific documents for your destination market." },
@@ -3078,7 +3084,7 @@ export function getProductFAQs(product: Product) {
 "silicone-mushroom-night-light-squishy": [
   {
     "question": "What is the MOQ for this silicone night light squishy?",
-    "answer": "MOQ is 100 pieces for this mushroom lamp listing. Confirm the quantity allocation across the selected models and colors in the quotation."
+    "answer": "MOQ is 1,000 pieces for this mushroom lamp listing. Confirm the quantity allocation across the selected models and colors in the quotation."
   },
   {
     "question": "Does the mushroom lamp support USB charging, tap control and a timer?",
@@ -3119,7 +3125,7 @@ export function getProductFAQs(product: Product) {
     "answer": "Provide a hand-feel or recovery reference and compare the finished decorated sample. Agree a recovery measurement method if seconds matter, and review print wear, surface tack and the connection area during the intended handling. The design image does not establish a measured test result."
   }
 ],
-"custom-food-grade-silicone-squishy": [{"question":"What is the MOQ for this custom silicone squishy?","answer":"MOQ is 1,000 pieces for this silicone product. Confirm the allocation across designs and colors in the quotation. PU and the specific TPR 3D-accessory product have separate order requirements."},{"question":"What packaging can be customized?","answer":"Review individual bags, printed cards, retail boxes and labels with the product. State whether a bag is for transport, display or repeated tactile use. Approve seams, closures, decoration and compatibility with the finished toy on the packed sample."},{"question":"How do we approve silicone hand feel?","answer":"Provide a physical softness and surface-tack reference. Compare the finished sample for squeeze resistance, recovery, dust pickup, residue or transfer, delicate details and the proposed cleaning method. Record actual observations; no universal recovery seconds or durability result is claimed."},{"question":"Which material documents should we request?","answer":"Request documentation identifying the exact silicone grade, formulation and intended use. Food-grade material does not automatically certify the finished toy. Review colorants, decoration, accessories and packaging for the intended age range and destination market; product-specific testing is confirmed for the project."},{"question":"Can we develop our own shape, and what is the process?","answer":"Yes. Send artwork, size, quantity split, preferred hand feel, packaging and destination. The route is feasibility review, 3D rendering, sampling, sample shipment and approval before bulk production. Silicone sampling and production timing are quoted for the final specification."}],
+"custom-food-grade-silicone-squishy": [{"question":"What is the MOQ for this custom silicone squishy?","answer":"MOQ is 1,000 pieces for this silicone product. Confirm the allocation across designs and colors in the quotation."},{"question":"What packaging can be customized?","answer":"Review individual bags, printed cards, retail boxes and labels with the product. State whether a bag is for transport, display or repeated tactile use. Approve seams, closures, decoration and compatibility with the finished toy on the packed sample."},{"question":"How do we approve silicone hand feel?","answer":"Provide a physical softness and surface-tack reference. Compare the finished sample for squeeze resistance, recovery, dust pickup, residue or transfer, delicate details and the proposed cleaning method. Record actual observations; no universal recovery seconds or durability result is claimed."},{"question":"Which material documents should we request?","answer":"Request documentation identifying the exact silicone grade, formulation and intended use. Food-grade material does not automatically certify the finished toy. Review colorants, decoration, accessories and packaging for the intended age range and destination market; product-specific testing is confirmed for the project."},{"question":"Can we develop our own shape, and what is the process?","answer":"Yes. Send artwork, size, quantity split, preferred hand feel, packaging and destination. The route is feasibility review, 3D rendering, sampling, sample shipment and approval before bulk production. Silicone sampling and production timing are quoted for the final specification."}],
   "ultra-slow-rising-realistic-pu-food-squishy": [
     {
       "question": "Can you manufacture custom food squishy toys in PU?",
@@ -3135,7 +3141,7 @@ export function getProductFAQs(product: Product) {
     },
     {
       "question": "What is the MOQ for custom PU food squishy toys?",
-      "answer": "MOQ is 500 pieces per shape and 500 pieces per color. Send your design, quantity per color and packaging format for a quotation."
+      "answer": "MOQ is 1,000 pieces per shape and per color. Send your design, quantity per color and packaging format for a quotation."
     },
     {
       "question": "What should I check before approving a food squishy sample?",
@@ -3165,7 +3171,7 @@ export function getProductFAQs(product: Product) {
     },
     {
       "question": "What is the MOQ for custom PU character figures?",
-      "answer": "MOQ is 500 pieces per shape and 500 pieces per color. Send your character artwork, quantity per color and packaging format for a quotation."
+      "answer": "MOQ is 1,000 pieces per shape and per color. Send your character artwork, quantity per color and packaging format for a quotation."
     },
     {
       "question": "How should I approve the painted character sample?",
@@ -3182,7 +3188,7 @@ export function getProductFAQs(product: Product) {
   ]
 };
   const manufacturingFAQs = product.customMaterial ? [
-{ question: "What is the MOQ per shape and color?", answer: "MOQ is 500 pieces per shape and 500 pieces per color." },
+{ question: "What is the MOQ per shape and color?", answer: "MOQ is 1,000 pieces per shape and per color." },
 { question: "What is the sampling and production process?", answer: "The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate." },
 { question: "Which customization options are available for this material?", answer: product.customMaterial === "PU" ? "PU supports original character, food, animal and other shapes, with custom hardness or softness, scent, colors, logos and packaging. Confirm your requirements against the approved sample." : "TPR customization uses existing molds only, including square and other available shapes. Logo printing, colors, hand feel and packaging can be customized; new TPR shapes are not currently offered." },
 ] : [];
@@ -3201,7 +3207,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         question: `What is the order quantity for ${product.name}?`,
-        answer: product.minimumOrderQuantity ? `MOQ starts at ${product.minimumOrderQuantity} pieces. Send your design, quantity and destination for a quotation.` : "Send the quantity you need and the destination market. We will confirm the practical order quantity together with the available packing configuration.",
+        answer: `Orders start at ${product.minimumOrderQuantity.toLocaleString("en-US")} pieces. Send your design, quantity and destination for a quotation.`,
       },
       {
         question: "Is the color-box packaging included?",
@@ -3226,7 +3232,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         question: "What wholesale quantity can I order?",
-        answer: "Order quantity is based on live stock and carton packing. Send the quantity you need and we will confirm the available allocation and price.",
+        answer: `Orders start at ${product.minimumOrderQuantity.toLocaleString("en-US")} pieces. Send your quantity and destination so we can confirm stock, carton packing and price.`,
       },
       {
         question: "Can you provide current packing and shipping details?",
@@ -3250,7 +3256,7 @@ export function getProductFAQs(product: Product) {
     },
     {
       question: `What is the MOQ for ${product.name}?`,
-      answer: "MOQ is confirmed for this product after the design, material, printing, assortment and packaging are reviewed. Send the quantity you need and the quantity per design for a practical quotation.",
+      answer: `Orders start at ${product.minimumOrderQuantity.toLocaleString("en-US")} pieces. Send your quantity by design and color, plus any printing and packaging requirements, for a quotation.`,
     },
     {
       question: "Can I approve a sample before mass production?",

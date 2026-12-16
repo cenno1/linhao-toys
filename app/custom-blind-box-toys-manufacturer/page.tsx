@@ -76,7 +76,7 @@ export default function Page() {
       path={pagePath}
       eyebrow="CUSTOM BLIND BOX TOY MANUFACTURER"
       title="Custom squishy blind box toys for retail collections"
-      introduction="LINHAO Toys develops squishy blind box collections from your character or food artwork. For custom PU foam, the minimum is 500 pieces per shape and color. Two shapes in one colorway each start at 1,000 toys."
+      introduction="LINHAO Toys develops squishy blind box collections from your character or food artwork. For custom PU foam, the minimum is 1,000 pieces per shape and color. Two shapes with one colorway each require 2,000 toys in total."
       buyerNote="For custom PU projects, allow 12–15 days for sampling and 25–30 days for bulk production. Build sample shipping, your approval and freight transit into your launch schedule. Packaging quantities and timing are confirmed in your quotation."
       quoteHref={quoteHref}
       quoteLabel="Request a blind box quotation"
@@ -92,7 +92,7 @@ export default function Page() {
       productEyebrow="COLLECTIBLE SQUISHY DESIGNS"
       productHeading="Choose a toy design for your collection"
       productDescription="Explore food shapes, capsule characters and animal keychains. Include the design link with your quantity and packaging brief."
-      lastReviewed="2026-11-23"
+      lastReviewed="2026-12-16"
       serviceType="Custom blind box and collectible toy OEM manufacturing"
       capabilities={[
         { title: "Character development", text: "Send original or licensed artwork, including front and side views. Mark the facial features and colors that must carry through to the sample." },
@@ -123,8 +123,8 @@ export default function Page() {
         { title: "Request Collection Review", text: "Send the quantity per variant, delivery country and launch date for a quote.", href: quoteHref },
       ]}
       faqs={[
-        { question: "Can I split 500 custom PU toys across two designs?", answer: "Each PU shape and colorway starts at 500 pieces. Two shapes in one colorway each start at 1,000 toys. One shape ordered in two colorways also starts at 1,000. Packaging minimums are quoted for the selected format." },
-        { question: "Can I order a rare character for a mystery collection?", answer: "Send the quantity of the rare variant and the planned total. For example, a 5% rare variant in a run of 2,000 toys amounts to 100 pieces. If it requires its own PU shape or colorway, that allocation falls below the 500-piece minimum. Revise the variant quantities or collection size before approving the mix." },
+        { question: "Can I split 1,000 custom PU toys across two designs?", answer: "Each PU shape and colorway starts at 1,000 pieces. Two shapes with one colorway each require 2,000 toys in total. One shape in two colorways also requires 2,000 toys. Packaging minimums are quoted for the selected format." },
+        { question: "Can I order a rare character for a mystery collection?", answer: "Send the quantity of the rare variant and the planned total. For example, a 5% rare variant in a run of 2,000 toys amounts to 100 pieces. If it requires its own PU shape or colorway, that allocation falls below the 1,000-piece minimum. Revise the variant quantities or collection size before approving the mix." },
         { question: "Can you use our own character artwork?", answer: "Yes. Send artwork you own or have permission to use, with the target dimensions and colors. We review the design and prepare a physical sample for approval." },
         { question: "Will a capsule fit our vending machine?", answer: "Share the machine’s capsule diameter specification before sampling. Confirm that the toy fits the closed capsule, then test the filled capsule in the intended machine." },
       ]}

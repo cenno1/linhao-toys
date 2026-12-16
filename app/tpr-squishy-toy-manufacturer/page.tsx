@@ -4,7 +4,7 @@ import SeoLandingPage from "@/components/SeoLandingPage";
 export const metadata: Metadata = {
   title: "TPR Squishy Toy Manufacturer | OEM & Wholesale",
   description:
-    "TPR squishy customization using existing molds: logo printing, colors, hand feel and packaging. MOQ 500 per shape and color. Samples 12–15 days.",
+    "TPR squishy customization using existing molds: logo printing, colors, hand feel and packaging. MOQ 1,000 per shape and color. Samples 12–15 days.",
   alternates: { canonical: "/tpr-squishy-toy-manufacturer" },
   keywords: [
     "TPR squishy toy manufacturer",
@@ -42,12 +42,12 @@ export default function Page() {
       eyebrow="TPR SQUISHY TOY MANUFACTURER"
       title="Custom TPR squishy toys for OEM and wholesale programs."
       introduction="TPR customization is available only in our existing molds, including square and other available shapes. We support logo printing, custom colors, hand-feel adjustment and custom packaging. Choose an available mold first; new custom TPR shapes are not currently offered."
-      buyerNote="MOQ is 500 pieces per shape and 500 pieces per color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate."
+      buyerNote="MOQ is 1,000 pieces per shape and color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate."
       productSlugs={["custom-tpr-popsicle-butter-cube-squishy","custom-tpr-squishy-brand-inserts","transparent-gel-cube-squishy","soft-sticky-squishy-assortment"]}
       preserveProductOrder
       productEyebrow="ACTUAL CUSTOMIZATION CASES"
       quoteLabel="Discuss Your TPR Design"
-      lastReviewed="2026-10-04"
+      lastReviewed="2026-12-16"
       serviceType="Custom TPR squishy toy OEM and wholesale manufacturing"
       productHeading="TPR and gel-feel squishy directions for buyer review."
       productDescription="These products show actual customization cases using existing TPR molds. Review the available mold and specify logo printing, colors, hand feel and packaging."
@@ -86,7 +86,7 @@ export default function Page() {
         { question: "Can you customize ice-cube and smiley-face squeeze toys?", answer: "We can customize available cube molds and print smiley-face or logo artwork where suitable. Colors, hand feel and packaging can be customized; new TPR shapes are not currently offered." },
         { question: "Can branded blocks or plastic pieces move inside the toy?", answer: "For suitable transparent TPR squeeze designs, custom branded blocks or other plastic inserts can be developed to move when squeezed. Share the insert artwork, dimensions and preferred movement; construction and performance must be checked on a physical sample." },
         { question: "Can LINHAO manufacture custom TPR squishy toys from our artwork?", answer: "Send your artwork for logo printing and decoration on an existing TPR mold. We support custom colors, hand feel and packaging, but do not currently develop new TPR shapes." },
-        { question: "What is the MOQ for a custom TPR squishy toy?", answer: "MOQ is 500 pieces per shape and 500 pieces per color. Choose an existing mold and send the quantity per color for a quotation." },
+        { question: "What is the MOQ for a custom TPR squishy toy?", answer: "MOQ is 1,000 pieces per shape and color. Choose an existing mold and send the quantity per color for a quotation." },
         { question: "Can the firmness and surface feel be customized?", answer: "They can be reviewed during material and sample development. Approve the physical sample because words such as soft or sticky are not precise production specifications." },
         { question: "Do TPR squishy toys need protective packaging?", answer: "Many soft or surface-sensitive formats benefit from individual protective packing. The practical format depends on the approved compound, finish, retail channel and storage conditions." },
         { question: "Can you make transparent or glitter TPR squishies?", answer: "Transparent, translucent, marbled, glitter and other visual directions can be assessed after the shape, compound and safety requirements are reviewed." },

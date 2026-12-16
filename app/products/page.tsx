@@ -34,7 +34,7 @@ export default function Products() {
         cardDescriptions={priorityDescriptions}
         eyebrow="Wholesale & custom orders"
         heading="More designs by category"
-        description="Open a design to see its materials, minimum order and customization options. Ask for a sample to confirm the finish and feel."
+        description="Orders start at 1,000 pieces. Open each design to check color options and how the minimum applies. Ask for a sample to confirm the finish and feel."
       />
       <PriorityBuyerGuides />
       <CTA />

@@ -94,7 +94,7 @@ export default function ProductShowcase({
                     <span className="text-xs font-bold text-blue-700">{item.tag}</span>
                     <h3 className="mb-4 mt-2 text-sm font-extrabold leading-snug text-slate-950 group-hover:text-blue-700 sm:text-lg">{item.name}</h3>
                     <span className="mt-auto text-xs font-bold text-slate-600 sm:text-sm">
-                      {item.minimumOrderQuantity ? `From ${item.minimumOrderQuantity} pieces` : "See order details"} →
+                      From {item.minimumOrderQuantity.toLocaleString("en-US")} pieces →
                     </span>
                   </div>
                 </Link>

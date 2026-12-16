@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { type ProductInquiryFormData } from "@/lib/product-utils";
 import { useInquirySubmission } from "@/lib/use-inquiry-submission";
+import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-minimum";
 import InquiryActions from "@/components/InquiryActions";
 
 type Props = { productName: string; stockItem?: boolean };
@@ -31,9 +32,9 @@ export default function ProductInquiryForm({ productName, stockItem = false }: P
     <form onSubmit={handleSubmit} onChange={inquiry.markStarted} onInvalidCapture={inquiry.markInvalid} className="grid gap-5 sm:grid-cols-2" aria-busy={inquiry.status === "sending"}>
       <fieldset disabled={inquiry.status === "sending"} className="contents">
       <label className="hidden" aria-hidden="true">Website<input type="text" name="website" value={website} onChange={event => setWebsite(event.target.value)} tabIndex={-1} autoComplete="off" /></label>
-      <p className="text-sm leading-6 text-slate-600 sm:col-span-2">Start with your email, quantity and destination. Other details are optional.</p>
+      <p className="text-sm leading-6 text-slate-600 sm:col-span-2">Orders start at {MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pieces. Send your email, estimated quantity and destination.</p>
       <label className="block"><span className={labelClass}>Email</span><input required name="email" autoComplete="email" type="email" maxLength={320} value={form.email} onChange={event => updateField("email", event.target.value)} className={inputClass} placeholder="you@company.com" /></label>
-      <label className="block"><span className={labelClass}>Estimated quantity</span><input required name="quantity" type="text" maxLength={100} value={form.quantity} onChange={event => updateField("quantity", event.target.value)} className={inputClass} placeholder="e.g. 500 pcs per style" /></label>
+      <label className="block"><span className={labelClass}>Estimated quantity</span><input required name="quantity" type="text" maxLength={100} value={form.quantity} onChange={event => updateField("quantity", event.target.value)} className={inputClass} placeholder={`e.g. ${MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pcs per style`} /></label>
       <label className="block sm:col-span-2"><span className={labelClass}>Delivery country / region</span><input required name="market" autoComplete="country-name" maxLength={200} value={form.market} onChange={event => updateField("market", event.target.value)} className={inputClass} placeholder="e.g. United States" /></label>
       <label className="block sm:col-span-2"><span className={labelClass}>Product idea or requirements (optional)</span><textarea name="requirements" rows={3} maxLength={3000} value={form.requirements} onChange={event => updateField("requirements", event.target.value)} className={inputClass} placeholder="Style, custom shape, logo or delivery date…" /></label>
       <details className="rounded-xl border border-slate-200 p-4 sm:col-span-2">

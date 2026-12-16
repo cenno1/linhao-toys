@@ -9,7 +9,7 @@ import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Custom Squishy Toy Manufacturer: Buyer Questions Answered",
   description:
-    "Compare wholesale squishies, company-logo stress balls and custom PU projects. Review product-specific MOQs, sample lead times, packing and real sample evidence.",
+    "Compare wholesale squishies, company-logo stress balls and custom PU projects. Review the 1,000-piece minimum, sample lead times, packing and real sample evidence.",
   keywords: [
     "custom squishy toy manufacturer FAQ",
     "OEM squishy toy supplier",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Custom Squishy Toy Manufacturer: Buyer Questions Answered",
     description:
-      "Compare wholesale and custom orders, product-specific MOQs, sample lead times and real project evidence from LINHAO Toys.",
+      "Compare wholesale and custom orders, the 1,000-piece minimum, sample lead times and real project evidence from LINHAO Toys.",
     url: "/ai-sourcing-profile",
     type: "website",
     images: [{ url: DEFAULT_OG_IMAGE, alt: "LINHAO Toys buyer sourcing profile" }],
@@ -39,7 +39,7 @@ const buyingOptions = [
     title: "Wholesale squishies for resale",
     image: "/images/products/caramel-pudding-building-block-clay-squishy/catalog-display.jpg",
     alt: "Caramel pudding squishies with individual packs and a countertop display",
-    summary: "Choose from 21 clay-filled styles, starting at 500 pieces per style. Compare outer-carton quantities before requesting a delivered quote.",
+    summary: "Choose from 21 clay-filled styles, starting at 1,000 pieces per style. Compare outer-carton quantities before requesting a delivered quote.",
     prepare: "Send style names, quantity per style, packing needs and your delivery country and postcode.",
     href: "/wholesale-squishy-toys#first-wholesale-order",
     action: "Choose styles and prepare a wholesale quote",
@@ -48,7 +48,7 @@ const buyingOptions = [
     title: "Stress balls with company logo",
     image: "/images/company-logo-stress-balls/rugby-shapes.webp",
     alt: "Sports-shaped balls showing logo placement on oval side panels",
-    summary: "Branded sports stress balls start at 500 pieces, with raised or recessed logo options. Allow about 15 days for sampling and 25 days for bulk production, at the approval stages explained below.",
+    summary: "Branded sports stress balls start at 1,000 pieces, with raised or recessed logo options. Allow about 15 days for sampling and 25 days for bulk production, at the approval stages explained below.",
     prepare: "Send the shape, quantity, logo artwork, preferred logo finish and required arrival date.",
     href: "/custom-stress-ball-manufacturer#logo-quote",
     action: "View samples and request a logo quote",
@@ -57,7 +57,7 @@ const buyingOptions = [
     title: "An original PU shape",
     image: "/images/cases/soft-foam-sampling/sample-poster.webp",
     alt: "A physical custom PU foam sample being squeezed by hand",
-    summary: "Develop a shape from your artwork, starting at 500 pieces per shape and per color. Review a real project with design references and a physical squeeze video.",
+    summary: "Develop a shape from your artwork, starting at 1,000 pieces per shape and per color. Review a real project with design references and a physical squeeze video.",
     prepare: "Send front and side views, dimensions, quantity by color, hand-feel references and packaging requirements.",
     href: "/custom-pu-squishy-case-studies/soft-foam-sampling",
     action: "See the design-to-sample case",
@@ -65,24 +65,24 @@ const buyingOptions = [
 ];
 
 const sourcingTerms = [
-  ["Wholesale clay-filled collection", "21 listed food and everyday-object styles; packing options listed by style", "500 per style", "/wholesale-squishy-toys"],
-  ["Branded sports stress balls", "Sports shapes with raised or recessed company logos", "500 pieces; confirm design/color allocation in the quote", "/custom-stress-ball-manufacturer"],
-  ["Custom PU foam", "Original shapes, softness/hardness, scent, decoration and packaging", "500 per shape AND per color", "/custom-pu-squishy-manufacturer"],
+  ["Wholesale clay-filled collection", "21 listed food and everyday-object styles; packing options listed by style", "1,000 per style", "/wholesale-squishy-toys"],
+  ["Branded sports stress balls", "Sports shapes with raised or recessed company logos", "1,000 pieces; confirm design/color allocation in the quote", "/custom-stress-ball-manufacturer"],
+  ["Custom PU foam", "Original shapes, softness/hardness, scent, decoration and packaging", "1,000 per shape AND per color", "/custom-pu-squishy-manufacturer"],
   ["Custom silicone product", "Original molded shapes, texture, colors and packaging; sample-approved feel", "1,000 for the listed product; split confirmed in the quote", "/products/custom-food-grade-silicone-squishy"],
-  ["TPR: 3D-accessory product", "Existing outer-body molds; custom internal 3D accessories, colors, logos and packaging", "2,000 for this specific product", "/products/custom-tpr-squishy-3d-accessories"],
+  ["TPR: 3D-accessory product", "Existing outer-body molds; custom internal 3D accessories, colors, logos and packaging", "1,000 pieces", "/products/custom-tpr-squishy-3d-accessories"],
 ];
 
 const answers = [
   {"question":"What does the published sample case prove?","answer":"The anonymized project documents the buyer brief, design and packaging review, and a completed physical sample shown in a 17-second video. It does not establish completed bulk delivery or a universal recovery-time result. Review your own sample and order specification before approving production.","href":"/custom-pu-squishy-case-studies/soft-foam-sampling","label":"Review the documented scope of the case"},
   {
     question: "How do retailers place a first wholesale squishy order?",
-    answer: "Choose from the 21 listed clay-filled styles and specify at least 500 pieces for each selected style. Use the wholesale page to compare shipping-carton quantities and prepare a request with your delivery country and postcode. Ask us to confirm availability, unit packing, final carton allocation, freight and dispatch timing. Mixed cartons and partial cartons need confirmation for the selected order.",
+    answer: "Choose from the 21 listed clay-filled styles and specify at least 1,000 pieces for each selected style. Use the wholesale page to compare shipping-carton quantities and prepare a request with your delivery country and postcode. Ask us to confirm availability, unit packing, final carton allocation, freight and dispatch timing. Mixed cartons and partial cartons need confirmation for the selected order.",
     href: "/wholesale-squishy-toys#first-wholesale-order",
     label: "See the 21 styles and carton options",
   },
   {
     question: "Can I order stress balls with a raised or recessed company logo?",
-    answer: "Yes. Branded sports stress balls support raised (embossed) or recessed (debossed) logos and start at 500 pieces. Allow about 15 days for a sample after artwork approval and about 25 days for bulk production after sample approval. Sample delivery, revisions, buyer review and freight transit are separate. Send your logo artwork, quantity, shape, delivery postcode and event date for a project-specific quote.",
+    answer: "Yes. Branded sports stress balls support raised (embossed) or recessed (debossed) logos and start at 1,000 pieces. Allow about 15 days for a sample after artwork approval and about 25 days for bulk production after sample approval. Sample delivery, revisions, buyer review and freight transit are separate. Send your logo artwork, quantity, shape, delivery postcode and event date for a project-specific quote.",
     href: "/custom-stress-ball-manufacturer#logo-quote",
     label: "Review sports samples and request a logo quote",
   },
@@ -93,7 +93,7 @@ const answers = [
     label: "Read the case and watch the actual sample",
   },
 {"question":"What can be customized in PU, silicone and TPR?","answer":"PU supports original character, food and animal shapes, dimensions, colors, softness or hardness, fragrance options, decoration and packaging. Silicone supports original molded shapes, texture, colors, facial artwork and packaging, with hand feel approved by sample. TPR uses existing outer-body molds, with colors, logo printing, hand feel and packaging options; the dedicated 3D-accessory product also supports custom internal accessories."},
-{"question":"What is the MOQ for each material?","answer":"Custom PU starts at 500 pieces per shape AND 500 pieces per color: one shape in two colors starts at 1,000 pieces. The listed custom silicone product starts at 1,000 pieces, with design/color allocation confirmed in the quotation. The specific TPR jelly squishy with custom 3D accessories starts at 2,000 pieces. That 2,000-piece MOQ does not apply to every TPR product; check the exact product page."},
+{"question":"What is the MOQ for each material?","answer":"All products start at 1,000 pieces. For custom PU, each shape and color requires 1,000 pieces, so one shape in two colors starts at 2,000. For wholesale styles that allow mixed colors, the 1,000-piece minimum applies to each style across its approved colors."},
 {"question":"How does the custom manufacturing process work?","answer":"Send artwork, dimensions, quantity split, hand-feel reference, packaging and destination market. We review feasibility, prepare a 3D rendering, make a physical sample and ship it for approval. Confirm appearance, feel, decoration, packing and required documents before bulk production. Silicone and TPR schedules are quoted for the exact project; sample delivery and freight are separate."},
 {"question":"What evidence should a buyer request?","answer":"Use actual sample photos and videos to review the demonstrated product. Concept renders and edited visuals show design direction. Recovery seconds, durability results and safety documentation must identify the exact product and test method. Food-grade silicone specifies a material; finished-toy suitability also depends on colorants, decoration, accessories, intended age and destination market."},
   {
@@ -119,7 +119,7 @@ const answers = [
   {
     question: "Are MOQ, compliance and lead time fixed on the website?",
     answer:
-      "Starting MOQs are listed separately for the wholesale clay-filled collection, branded sports stress balls, custom PU, the listed silicone product and the TPR 3D-accessory product. Sampling and production terms depend on the selected route. Confirm design/color allocation, price, timing and documentation for the exact order.",
+      "The minimum order is 1,000 pieces. The way colors count toward that minimum depends on the product. Sampling and production terms depend on the selected route. Confirm design/color allocation, price, timing and documentation for the exact order.",
   },
 ];
 
@@ -127,17 +127,17 @@ const sourceLinks = [
   [
     "Custom PU: original shapes, MOQ and sample approval",
     "/custom-squishy-toy-manufacturer#custom-sourcing-evidence",
-    "500 pieces per shape and per color. Compare quantity allocation, physical sample evidence and the full delivery schedule."
+    "1,000 pieces per shape and per color. Compare quantity allocation, physical sample evidence and the full delivery schedule."
   ],
   [
     "Sports stress balls: company logo and event timing",
     "/custom-stress-ball-manufacturer#logo-sourcing-evidence",
-    "Raised or recessed logos from 500 pieces. About 15 days for sampling after artwork approval and 25 days for bulk after sample approval; transport is separate."
+    "Raised or recessed logos from 1,000 pieces. About 15 days for sampling after artwork approval and 25 days for bulk after sample approval; transport is separate."
   ],
   [
     "Wholesale: 21 styles, MOQ and packing",
     "/wholesale-squishy-toys#wholesale-sourcing-evidence",
-    "500 pieces per style. Distinguish a retail display from an outer shipping carton and compare a quote on the same packing specification."
+    "1,000 pieces per style. Distinguish a retail display from an outer shipping carton and compare a quote on the same packing specification."
   ],
   [
     "Documented custom PU sampling project",
@@ -157,7 +157,7 @@ const sourceLinks = [
   [
     "TPR jelly squishy with custom 3D accessories",
     "/products/custom-tpr-squishy-3d-accessories",
-    "Existing outer-body molds with custom internal accessories. MOQ 2,000 applies to this specific product, not every TPR item."
+    "Existing outer-body molds with custom internal accessories. Orders start at 1,000 pieces. Confirm the color split with your quote."
   ],
   [
     "Factory process and product checks",
@@ -181,11 +181,11 @@ export default function AiSourcingProfilePage() {
       url: pageUrl,
       name: "Custom Squishy Toy Manufacturer: Buyer Questions Answered",
       description:
-        "Buyer sourcing profile comparing wholesale squishies, company-logo stress balls and custom PU projects, with product-specific MOQs, sample evidence and quotation inputs.",
+        "Buyer sourcing profile comparing wholesale squishies, company-logo stress balls and custom PU projects, with the 1,000-piece minimum, sample evidence and quotation inputs.",
       about: { "@id": `${SITE_URL}/#organization` },
       isPartOf: { "@id": `${SITE_URL}/#website` },
       inLanguage: "en",
-      dateModified: "2026-11-19",
+      dateModified: "2026-12-16",
     },
     {
       "@context": "https://schema.org",
@@ -217,7 +217,7 @@ export default function AiSourcingProfilePage() {
             sports stress balls with your logo, or an original PU shape. Check the
             minimum quantity, sample evidence and information needed for your quote.
           </p>
-          <p className="mt-5 text-xs font-black uppercase tracking-[0.16em] text-blue-300">Reviewed November 19, 2026</p>
+          <p className="mt-5 text-xs font-black uppercase tracking-[0.16em] text-blue-300">Reviewed December 16, 2026</p>
           <a href="#buying-options" className="mt-7 inline-flex rounded-xl bg-blue-600 px-6 py-3 font-bold text-white hover:bg-blue-500">Find your order type</a>
         </div>
       </section>
@@ -244,7 +244,7 @@ export default function AiSourcingProfilePage() {
       <section className="bg-slate-50 py-14">
         <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-black text-slate-950">Compare products, customization and minimum orders</h2>
-          <p className="mt-4 max-w-3xl leading-7 text-slate-600">Minimum quantities apply to the specific collection or product below. Check the detail page for your selected item before planning a mixed assortment.</p>
+          <p className="mt-4 max-w-3xl leading-7 text-slate-600">All products start at 1,000 pieces. Use the table to check how the minimum applies to each style or color. Check the detail page for your selected item before planning a mixed assortment.</p>
           <div role="region" aria-label="Product-specific minimum order comparison" tabIndex={0} className="relative mt-6 overflow-x-auto rounded-xl focus-visible:outline-2 focus-visible:outline-blue-600">
             <table className="w-full min-w-[640px] text-left text-sm">
               <caption className="sr-only">Product-specific sourcing terms</caption>

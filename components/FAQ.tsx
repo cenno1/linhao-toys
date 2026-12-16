@@ -12,9 +12,9 @@ const questions = [
       "Custom PU sampling takes 12–15 days. Sample shipment, buyer approval and revisions are separate. Bulk production takes 25–30 days after sample approval; confirm the order schedule and freight transit separately. Silicone, TPR and other product schedules are quoted for the exact project.",
   },
   {
-    question: "Can you support low MOQ projects?",
+    question: "What is the minimum order quantity?",
     answer:
-      "Custom PU MOQ is 500 pieces per shape AND per color: one shape in two colors starts at 1,000 pieces. The listed custom silicone squishy starts at 1,000 pieces, with design and color allocation confirmed in the quotation. The specific TPR squishy with custom 3D accessories starts at 2,000 pieces; this is not a universal TPR minimum. Check the material and MOQ comparison for the matching product.",
+      "Orders start at 1,000 pieces. Each custom PU shape and color requires 1,000 pieces, so one design in two colors starts at 2,000. For styles marked as mixed-color, you can combine approved colors within the same style to reach 1,000.",
   },
   {
     question: "How do we confirm softness, fragrance and slow recovery?",

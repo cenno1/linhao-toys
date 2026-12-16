@@ -94,7 +94,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
       introduction:
         "LINHAO Toys presenta opciones de desarrollo personalizado y referencias para compras al por mayor. Envíe el diseño, la cantidad, el mercado de destino y el embalaje requerido para revisar materiales, muestras, disponibilidad y logística.",
       quickAnswer:
-        "Para preparar una consulta útil, indique el producto o concepto, la cantidad estimada, el país de destino, la fecha necesaria y cualquier requisito de embalaje o documentación. Las existencias, plazos y condiciones se confirman para cada solicitud.",
+        "El pedido mínimo es de 1000 unidades. Para preparar una consulta útil, indique el producto o concepto, la cantidad estimada, el país de destino, la fecha necesaria y cualquier requisito de embalaje o documentación. Las existencias, plazos y condiciones se confirman para cada solicitud.",
       featureHeading: "¿Qué puede definir un comprador antes de solicitar una muestra?",
       features: [
         {
@@ -152,7 +152,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
       introduction:
         "Esta selección inicial cubre productos con stock sujeto a confirmación y una serie PU de Navidad. Cada consulta debe confirmar cantidad, colores, embalaje, cajas de transporte, fecha y requisitos del mercado.",
       quickAnswer:
-        "No existe una única cantidad o plazo válido para todos los productos. Envíe los enlaces seleccionados, la cantidad por modelo, el destino y la fecha de recepción para comprobar la disponibilidad y preparar una oferta comparable.",
+        "El pedido mínimo es de 1000 unidades. Envíe los enlaces de los productos, las cantidades por modelo y color, el destino y la fecha de recepción. Confirmaremos la disponibilidad, las combinaciones posibles y el plazo de entrega.",
       productHeading: "Primera selección para compradores de habla hispana",
       checklistHeading: "Información que debe incluir la consulta",
       checklist: [
@@ -198,6 +198,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
         introduction:
           "Modelo de vaca Highland para tiendas de regalos, novedades y surtidos de impulso. El producto mostrado utiliza material TPR y se presenta en dos colores con caja minorista.",
         facts: [
+          "Pedido mínimo de 1000 unidades",
           "Material indicado para este producto: TPR",
           "Colores mostrados: marrón y naranja",
           "Presentación mostrada: caja individual",
@@ -233,6 +234,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
         introduction:
           "Colección visual para regalos, tiendas de novedades y campañas de temporada. El propietario confirmó material PU; la mezcla final, el tamaño, el tacto, el embalaje y la fecha de suministro deben aprobarse con la cotización.",
         facts: [
+          "Pedido mínimo de 1000 unidades",
           "Material indicado por el propietario: PU",
           "Diseños mostrados: muñeco de nieve, árbol, corona, lazo, casa y estilos de postre",
           "Colores principales mostrados: rojo, verde y blanco",
@@ -268,6 +270,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
         introduction:
           "Juguete de fresa de gran tamaño para tiendas de novedades, regalos de fiesta y exhibiciones. La medida publicada es una referencia del producto mostrado.",
         facts: [
+          "Pedido mínimo de 1000 unidades",
           "Tamaño de referencia: 16 × 13 cm",
           "Forma: fresa de gran formato",
           "Uso comercial: venta minorista, regalos y surtidos de novedades",
@@ -312,7 +315,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
       introduction:
         "LINHAO Toys zeigt Möglichkeiten für kundenspezifische Entwicklung und Großhandelsbeschaffung. Senden Sie Design, geschätzte Menge, Zielmarkt und Verpackungsanforderungen, damit Material, Muster, Verfügbarkeit und Versand geprüft werden können.",
       quickAnswer:
-        "Für eine verwertbare Anfrage nennen Sie Produkt oder Konzept, geschätzte Menge, Zielland, benötigten Termin sowie Verpackungs- und Dokumentenanforderungen. Bestand, Lieferzeit und Bedingungen werden für jede Anfrage neu bestätigt.",
+        "Die Mindestbestellmenge beträgt 1.000 Stück. Für eine verwertbare Anfrage nennen Sie Produkt oder Konzept, geschätzte Menge, Zielland, benötigten Termin sowie Verpackungs- und Dokumentenanforderungen. Bestand, Lieferzeit und Bedingungen werden für jede Anfrage neu bestätigt.",
       featureHeading: "Was sollte ein Einkäufer vor der Musteranfrage festlegen?",
       features: [
         {
@@ -370,7 +373,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
       introduction:
         "Diese erste Auswahl umfasst bestätigungspflichtige Lagerartikel und eine weihnachtliche PU-Serie. Jede Anfrage sollte Menge, Farben, Verpackung, Kartondaten, Termin und Marktanforderungen klären.",
       quickAnswer:
-        "Es gibt keine einheitliche Mindestmenge oder Lieferzeit für alle Produkte. Senden Sie die ausgewählten Links, Menge je Modell, Zielort und Empfangstermin, damit Verfügbarkeit und vergleichbare Angebotsdaten geprüft werden können.",
+        "Die Mindestbestellmenge beträgt 1.000 Stück. Senden Sie die Produktlinks, die gewünschte Menge je Modell und Farbe, den Zielort und den Empfangstermin. Wir prüfen die Verfügbarkeit, mögliche Kombinationen und die Lieferzeit.",
       productHeading: "Erste Auswahl für deutschsprachige Einkäufer",
       checklistHeading: "Diese Angaben gehören in die Anfrage",
       checklist: [
@@ -416,6 +419,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
         introduction:
           "Highland-Rind-Modell für Geschenk-, Neuheiten- und Impulsprogramme. Das gezeigte Produkt besteht aus TPR und wird in zwei Farben mit Verkaufsbox dargestellt.",
         facts: [
+          "Mindestbestellmenge von 1.000 Stück",
           "Für dieses Produkt angegebenes Material: TPR",
           "Gezeigte Farben: Braun und Orange",
           "Gezeigte Präsentation: Einzelverkaufsbox",
@@ -451,6 +455,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
         introduction:
           "Visuelle Kollektion für Geschenke, Neuheitenhandel und Saisonaktionen. PU wurde vom Eigentümer als Material bestätigt; finaler Mix, Größe, Haptik, Verpackung und Liefertermin müssen im Angebot freigegeben werden.",
         facts: [
+          "Mindestbestellmenge von 1.000 Stück",
           "Vom Eigentümer angegebenes Material: PU",
           "Gezeigte Motive: Schneemann, Baum, Kranz, Schleife, Haus und Dessertformen",
           "Gezeigte Hauptfarben: Rot, Grün und Weiß",
@@ -486,6 +491,7 @@ export const localizedCatalog: Record<Locale, LocalizedMarketCopy> = {
         introduction:
           "Großformatiges Erdbeer-Spielzeug für Neuheitengeschäfte, Partygeschenke und aufmerksamkeitsstarke Displays. Das veröffentlichte Maß ist eine Referenz des gezeigten Produkts.",
         facts: [
+          "Mindestbestellmenge von 1.000 Stück",
           "Referenzgröße: 16 × 13 cm",
           "Form: großformatige Erdbeere",
           "Kommerzielle Verwendung: Einzelhandel, Geschenke und Neuheitensortimente",

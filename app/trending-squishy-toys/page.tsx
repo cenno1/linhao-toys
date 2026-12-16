@@ -38,11 +38,11 @@ export default function TrendingSquishyToysPage() {
       eyebrow="2026 SQUISHY TOY TRENDS"
       title="Trending squishy toys developed for wholesale and private label."
       introduction="Build a trend-led sensory collection around high-interest product directions including dumpling blind boxes, transparent gel cubes, capybara characters, ultra-soft sticky shapes, bakery slow-rise toys and quiet adult desk squishies."
-      buyerNote="These concepts are starting points for original OEM development. Final material, performance, age grading, labeling and compliance requirements are confirmed for each target market before production."
+      buyerNote="Orders for these OEM designs start at 1,000 pieces. Final material, performance, age grading, labeling and compliance requirements are confirmed for each target market before production."
       productHeading="Six high-interest squishy directions for your next collection."
       productDescription="Choose a product direction, then customize its shape, feel, color series, assortment strategy and retail packaging with the LINHAO development team."
       productSlugs={trendingProductSlugs}
-      lastReviewed="2026-08-02"
+      lastReviewed="2026-12-16"
       serviceType="Trend-led squishy toy assortment and OEM development"
       capabilities={[
         { title: "Original shape development", text: "Translate a trend direction into original characters, food forms or tactile shapes instead of copying protected products." },

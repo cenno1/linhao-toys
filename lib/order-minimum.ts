@@ -1,0 +1,1 @@
+export const MINIMUM_ORDER_QUANTITY = 1000;

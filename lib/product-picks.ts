@@ -12,9 +12,9 @@ export const priorityTags: Record<string, string> = {
 };
 
 export const priorityDescriptions: Record<string, string> = {
-  "custom-bull-mascot-stress-toy": "See a logo placement mockup on a PU bull. Send your mascot artwork for a custom shape and color quote. MOQ 500 pieces.",
+  "custom-bull-mascot-stress-toy": "See a logo placement mockup on a PU bull. Send your mascot artwork for a custom shape and color quote. MOQ 1,000 pieces.",
   "custom-jumbo-cookie-squishy-pillow": "Choose the diameter, thickness and candy colors for a slow-rising cookie cushion. Compare throw pillow and back cushion sizes.",
-  [characterSlug]: "Watch the PU figure squeeze test and inspect the painted details. Customize the face, clothing and colors. MOQ 500 per shape and color.",
+  [characterSlug]: "Watch the PU figure squeeze test and inspect the painted details. Customize the face, clothing and colors. MOQ 1,000 per shape and color.",
 };
 
 // Stable product slugs, independent of the display order of the catalog.

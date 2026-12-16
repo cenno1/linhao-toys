@@ -7,7 +7,7 @@ import SourcingEvidence from "@/components/SourcingEvidence";
 
 export const metadata: Metadata = {
   title: "Custom Squishy Toys Manufacturer | PU OEM & Private Label",
-  description: "Meet LINHAO Toys, a squishy company making custom PU toys from your artwork. See real mascot, fruit and packaging samples. MOQ 500 per shape and color.",
+  description: "Meet LINHAO Toys, a squishy company making custom PU toys from your artwork. See real mascot, fruit and packaging samples. MOQ 1,000 per shape and color.",
   alternates: { canonical: "/custom-squishy-toy-manufacturer" },
   keywords: ["squishy company", "custom squishy toys", "custom squishy toys manufacturer", "custom squishy toy manufacturer", "custom PU squishy toys", "OEM PU squishy manufacturer", "custom slow rising squishy toys", "custom TPR squeeze toys"],
   openGraph: {
@@ -58,13 +58,13 @@ export default function Page() {
     eyebrow="CUSTOM SQUISHY TOYS · FACTORY OEM & PRIVATE LABEL"
     title="Custom squishy toys manufacturer for original PU designs."
     introduction="LINHAO Toys is a squishy company that turns brand artwork into custom PU foam toys. We develop the shape, tune the squeeze and recovery, and prepare a decorated sample with your packaging for approval. For TPR toys, choose an existing mold and specify the colors, logo, feel and packaging."
-    buyerNote="Custom PU orders start at 500 pieces per shape and per color. Allow 12–15 days for sampling and typically 25–30 days for production after approval. Sample delivery, revisions and freight add time."
+    buyerNote="Custom PU orders start at 1,000 pieces per shape and per color. Allow 12–15 days for sampling and typically 25–30 days for production after approval. Sample delivery, revisions and freight add time."
     productSlugs={["premium-custom-pu-character-figure","ultra-slow-rising-realistic-pu-food-squishy","capybara-squishy-assortment","dumpling-squishy-blind-box","custom-smiling-burger-squishy","custom-croissant-squishy","custom-pu-toast-squishy-blind-box","custom-pu-ice-skate-squishy","custom-pu-high-rebound-ball","custom-tpr-squishy-brand-inserts"]}
     preserveProductOrder
     productEyebrow="PU CASES & DESIGN REFERENCES"
     quoteLabel="Request a Custom Quote"
     quoteHref="#custom-squishy-quote"
-    lastReviewed="2026-12-13"
+    lastReviewed="2026-12-16"
     browseLabel="Explore custom designs"
     beforeProducts={
       <>
@@ -177,13 +177,13 @@ export default function Page() {
       { title: "OEM / ODM Development Process", text: "See how a broader custom toy project moves from concept review to production coordination.", href: "/oem" },
     ]}
     faqs={[
-      { question: "Can you manufacture custom squishy toys for our brand?", answer: "Yes. LINHAO develops custom PU foam squishy toys from your artwork, including mascots, food and animal shapes. Specify dimensions, colors, softness or hardness, scent, logo decoration and branded packaging. The project moves through 3D rendering, physical sampling and shipped-sample approval before bulk production. MOQ is 500 pieces per shape and per color." },
+      { question: "Can you manufacture custom squishy toys for our brand?", answer: "Yes. LINHAO develops custom PU foam squishy toys from your artwork, including mascots, food and animal shapes. Specify dimensions, colors, softness or hardness, scent, logo decoration and branded packaging. The project moves through 3D rendering, physical sampling and shipped-sample approval before bulk production. MOQ is 1,000 pieces per shape and per color." },
 { question: "How long do sampling and bulk production take?", answer: "The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate." },
 { question: "Do these images show actual products or design references?", answer: "This collection includes actual PU product photos and videos as well as design references. Individual product pages identify what is shown; toast concepts are design references rather than finished production samples. Your own project is confirmed through an approved physical sample." },
       { question: "Which custom PU squishy toys can you develop?", answer: "We review custom character figures, realistic food squishies, toast blind-box collections, ice-skate shapes and other buyer-defined designs. Appearance, dimensions, color, recovery speed, painted details and packaging can be specified for sample review." },
       { question: "Do you also offer custom TPR squeeze toys?", answer: "TPR customization is limited to existing molds, including square and other available shapes. Logo printing, colors, hand feel and packaging can be customized. We do not currently offer new custom TPR shapes." },
       { question: "Can you manufacture a squishy from our own design?", answer: "For PU, we can review sketches, reference images or 3D files for an original shape and sampling plan. TPR projects are limited to existing molds, with custom colors, logos, hand feel and packaging." },
-      { question: "What is the MOQ for a custom squishy toy?", answer: "MOQ is 500 pieces per shape and 500 pieces per color. Specify the quantity per shape and per color in your quotation request." },
+      { question: "What is the MOQ for a custom squishy toy?", answer: "MOQ is 1,000 pieces per shape and color. Specify the quantity per shape and per color in your quotation request." },
       { question: "Can we add our logo and retail packaging?", answer: "Yes. Logo application, artwork, labels and private-label packaging can be included in the development brief." },
       { question: "Do you support samples before mass production?", answer: "Yes. Sampling and approval are part of the OEM process before the approved reference moves into production." },
       { question: "What affects the price of a custom squishy toy?", answer: "Shape and mold complexity, dimensions, material feel, design count, printing, visual effects, packaging and order quantity all affect the production plan and quotation." },

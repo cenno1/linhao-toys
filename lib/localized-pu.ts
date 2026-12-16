@@ -30,16 +30,16 @@ export const localizedPuPages: Record<Locale, LocalizedPuPageCopy> = {
     locale: "es",
     seoTitle: "Fabricante de squishies PU personalizados | OEM",
     description:
-      "Fabricación de squishies PU personalizados desde 500 unidades, con formas originales, recuperación lenta, muestras y embalaje de marca.",
+      "Fabricación de squishies PU personalizados desde 1000 unidades por forma y color, con formas originales, recuperación lenta, muestras y embalaje de marca.",
     eyebrow: "FABRICANTE DE SQUISHIES PU PERSONALIZADOS",
     title: "Squishies PU personalizados con forma propia, recuperación lenta y embalaje de marca.",
     introduction:
       "LINHAO Toys revisa proyectos PU a partir de bocetos, personajes, archivos 3D o referencias. El proceso cubre la forma, el tacto, la recuperación, el color, la decoración, la muestra y el embalaje privado antes de confirmar la producción.",
     directAnswer:
-      "La cantidad mínima habitual empieza en 500 unidades. El coste actual del molde es de 680 USD. La muestra cuesta 360 USD, requiere 20 días y su coste puede acreditarse al pedido de producción. La producción habitual tarda entre 25 y 30 días después de aprobar la muestra. El transporte y el calendario final se confirman por separado.",
+      "El pedido mínimo es de 1000 unidades por forma y color. El coste actual del molde es de 680 USD. La muestra cuesta 360 USD, requiere 20 días y su coste puede acreditarse al pedido de producción. La producción habitual tarda entre 25 y 30 días después de aprobar la muestra. El transporte y el calendario final se confirman por separado.",
     commercialHeading: "Datos comerciales confirmados para proyectos PU",
     commercialFacts: [
-      "MOQ habitual: desde 500 unidades",
+      "Pedido mínimo de 1000 unidades por forma y color",
       "Coste actual del molde: 680 USD",
       "Muestra: 360 USD y 20 días",
       "El coste de la muestra puede acreditarse al pedido de producción",
@@ -126,7 +126,7 @@ export const localizedPuPages: Record<Locale, LocalizedPuPageCopy> = {
       {
         question: "¿Cuál es el MOQ y el coste del molde?",
         answer:
-          "El MOQ habitual empieza en 500 unidades y el coste actual del molde es de 680 USD. La oferta final depende de la forma, el tamaño, la decoración y el embalaje.",
+          "El pedido mínimo es de 1000 unidades por forma y color y el coste actual del molde es de 680 USD. La oferta final depende de la forma, el tamaño, la decoración y el embalaje.",
       },
       {
         question: "¿Cuánto cuesta y tarda la muestra?",
@@ -163,16 +163,16 @@ export const localizedPuPages: Record<Locale, LocalizedPuPageCopy> = {
     locale: "de",
     seoTitle: "Hersteller für individuelle PU-Squishies | OEM",
     description:
-      "Individuelle PU-Squishies ab 500 Stück mit eigener Form, Slow-Rise-Haptik, Musterfreigabe und Private-Label-Verpackung.",
+      "Individuelle PU-Squishies ab 1.000 Stück je Form und Farbe mit eigener Form, Slow-Rise-Haptik, Musterfreigabe und Private-Label-Verpackung.",
     eyebrow: "HERSTELLER FÜR INDIVIDUELLE PU-SQUISHIES",
     title: "Individuelle PU-Squishies mit eigener Form, Slow-Rise-Rückstellung und Markenverpackung.",
     introduction:
       "LINHAO Toys prüft PU-Projekte anhand von Skizzen, Charaktervorlagen, 3D-Dateien oder Referenzen. Form, Haptik, Rückstellung, Farbe, Dekoration, Muster und Private-Label-Verpackung werden vor der Produktionsfreigabe abgestimmt.",
     directAnswer:
-      "Die übliche Mindestbestellmenge beginnt bei 500 Stück. Die aktuellen Formkosten betragen 680 USD. Ein Muster kostet 360 USD, benötigt 20 Tage und die Mustergebühr kann auf den Produktionsauftrag angerechnet werden. Die Serienproduktion dauert üblicherweise 25–30 Tage nach Musterfreigabe. Transport und endgültiger Zeitplan werden separat bestätigt.",
+      "Die Mindestbestellmenge beträgt 1.000 Stück je Form und Farbe. Die aktuellen Formkosten betragen 680 USD. Ein Muster kostet 360 USD, benötigt 20 Tage und die Mustergebühr kann auf den Produktionsauftrag angerechnet werden. Die Serienproduktion dauert üblicherweise 25–30 Tage nach Musterfreigabe. Transport und endgültiger Zeitplan werden separat bestätigt.",
     commercialHeading: "Bestätigte Eckdaten für individuelle PU-Projekte",
     commercialFacts: [
-      "Übliche Mindestbestellmenge: ab 500 Stück",
+      "Mindestens 1.000 Stück je Form und Farbe",
       "Aktuelle Formkosten: 680 USD",
       "Muster: 360 USD und 20 Tage",
       "Die Mustergebühr kann auf den Produktionsauftrag angerechnet werden",
@@ -259,7 +259,7 @@ export const localizedPuPages: Record<Locale, LocalizedPuPageCopy> = {
       {
         question: "Wie hoch sind Mindestmenge und Formkosten?",
         answer:
-          "Die übliche Mindestbestellmenge beginnt bei 500 Stück und die aktuellen Formkosten betragen 680 USD. Das finale Angebot hängt von Form, Größe, Dekoration und Verpackung ab.",
+          "Die Mindestbestellmenge beträgt 1.000 Stück je Form und Farbe. Die aktuellen Formkosten betragen 680 USD. Das finale Angebot hängt von Form, Größe, Dekoration und Verpackung ab.",
       },
       {
         question: "Was kostet ein Muster und wie lange dauert es?",

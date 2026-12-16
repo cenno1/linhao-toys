@@ -232,7 +232,7 @@ export const buyerGuides: BuyerGuide[] = [
   "seoTitle": "Squishy Toy Retail Display & Tester Guide | LINHAO",
   "description": "Plan a squishy toy retail display with separate testers, sealed sale units, clear prices and reorder information. A practical guide for wholesale buyers.",
   "eyebrow": "RETAIL DISPLAY GUIDE",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "readTime": "7 min read",
   "quickAnswer": "Build a squishy toy display around three decisions: how customers can assess the feel, which units remain sealed for sale, and how staff identify stock for reordering. Use a clearly identified demonstration sample only when its handling and care can be managed; otherwise use a product video. Confirm display dimensions, packing quantities and sample approval before placing the wholesale order.",
   "keywords": [
@@ -328,7 +328,7 @@ export const buyerGuides: BuyerGuide[] = [
     {
       "heading": "Turn display capacity into a realistic first wholesale order",
       "paragraphs": [
-        "Separate the number of units that fit on the shelf from the number you must buy. LINHAO's current 21-style wholesale selection has a minimum of 500 pieces per style. Four selected styles therefore start at 2,000 pieces; that does not mean 500 pieces split across four styles. Confirm mixed-carton arrangements separately.",
+        "Separate the number of units that fit on the shelf from the number you must buy. LINHAO's current 21-style wholesale selection has a minimum of 1,000 pieces per style. Four styles therefore require at least 4,000 pieces. Confirm mixed-carton arrangements separately.",
         "Ask for units per inner pack, units per master carton, carton dimensions and weight, display-pack quantities and any packaging minimums. These are order-specific details, not numbers to infer from a catalog picture. Compare the landed cost with your intended selling price, allowing for freight, applicable charges, demonstration units and unsellable stock."
       ]
     },
@@ -336,14 +336,14 @@ export const buyerGuides: BuyerGuide[] = [
       "heading": "Track sell-through and damage before expanding the assortment",
       "paragraphs": [
         "Keep a simple record by SKU: opening stock, deliveries, units sold, units removed from sale and closing sellable stock. Record the reason for removals, such as an opened package, a damaged toy or an incorrect pack. This tells you whether a popular-looking design is selling or mainly creating handling work.",
-        "Use actual sales and confirmed replenishment timing to plan the next order. For example, a SKU selling 10 units a week would take 50 weeks to sell a 500-piece order if that rate stayed constant. This is arithmetic for planning, not a sales forecast. A reorder point can be estimated from weekly sales multiplied by replenishment weeks, plus a buffer chosen for your business."
+        "Use actual sales and confirmed replenishment timing to plan the next order. For example, a SKU selling 10 units a week would take 100 weeks to sell a 1,000-piece order if that rate stayed constant. This is arithmetic for planning, not a sales forecast. A reorder point can be estimated from weekly sales multiplied by replenishment weeks, plus a buffer chosen for your business."
       ]
     },
     {
       "heading": "What to send for a retail-ready squishy quotation",
       "paragraphs": [
         "Send your selected styles, quantity per style, destination and required arrival date. Include a photo or measurements of the available shelf or counter, the preferred sale pack, and whether you need a demonstration sample or video. Ask for toy, packaging, display and freight information to be shown clearly in the quotation.",
-        "For original PU shapes, LINHAO's starting MOQ is 500 pieces per shape and color. For existing TPR styles, discuss the available mold, colors, logo, inserts and packaging. Display artwork and packing are approved alongside the product sample. Confirm production timing, stock availability and transport separately before announcing a retail launch."
+        "For original PU shapes, LINHAO's starting MOQ is 1,000 pieces per shape and color. For existing TPR styles, discuss the available mold, colors, logo, inserts and packaging. Display artwork and packing are approved alongside the product sample. Confirm production timing, stock availability and transport separately before announcing a retail launch."
       ],
       "checklist": [
         "Style or original artwork and quantity allocation",
@@ -365,8 +365,8 @@ export const buyerGuides: BuyerGuide[] = [
       "answer": "No. Confirm units per capsule pack, display, inner carton and master carton in the quotation and approve the assembled packaging sample."
     },
     {
-      "question": "Can I split the 500-piece wholesale minimum across several styles?",
-      "answer": "For LINHAO's current 21-style wholesale selection, the minimum is 500 pieces per style. Mixed-carton packing is a separate question and must be confirmed for the order."
+      "question": "Can I split the 1,000-piece wholesale minimum across several styles?",
+      "answer": "For LINHAO's current 21-style wholesale selection, the minimum is 1,000 pieces per style. Mixed-carton packing is a separate question and must be confirmed for the order."
     },
     {
       "question": "How can a retailer choose which squishy styles to reorder?",
@@ -406,7 +406,7 @@ export const buyerGuides: BuyerGuide[] = [
   "seoTitle": "How to Store Squishy Toys | Foam, TPR & Silicone Guide",
   "description": "Plan squishy toy storage around material, decoration and packaging. Learn what to check for color transfer, compression, individual bags and retail stock.",
   "eyebrow": "SQUISHY STORAGE GUIDE",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "readTime": "6 min read",
   "quickAnswer": "Store squishy toys according to the care instructions for their exact material and finish. Keep unfamiliar toys separated, give them space rather than forcing them into a tight container, and retain approved protective packaging where appropriate. For wholesale orders, approve the finished toy in its actual bag, insert and carton; a generic storage bag is not automatically compatible with every PU, TPR or silicone product.",
   "keywords": [
@@ -527,7 +527,7 @@ export const buyerGuides: BuyerGuide[] = [
       "heading": "Include storage requirements in your custom squishy brief",
       "paragraphs": [
         "Tell LINHAO how the toys will be sold and stored: individually displayed, kept as a collection, placed in a capsule, shipped in a multipack or held as retail backstock. Send dimensions, quantity, destination and the proposed packaging. This makes fit and storage requirements part of sampling rather than an afterthought.",
-        "For original PU designs, MOQ starts at 500 pieces per shape and color. Existing TPR molds offer options for colors, logo, inserts and packaging, subject to the selected item. Custom silicone projects start at 1,000 pieces, with allocation confirmed in the quotation. Storage compatibility and product-specific care should be approved for the final sample in each case."
+        "LINHAO requires 1,000 pieces per shape and color for original PU designs. For existing TPR molds, the minimum is 1,000 pieces. Confirm the color split, logo, inserts and packaging for the selected item. Custom silicone projects start at 1,000 pieces, with allocation confirmed in the quotation. Storage compatibility and product-specific care should be approved for the final sample in each case."
       ]
     }
   ],
@@ -730,9 +730,9 @@ export const buyerGuides: BuyerGuide[] = [
   "seoTitle": "Custom Food Squishy Blind Bags | PU Wholesale & OEM Guide",
   "description": "Plan custom PU food squishy blind bags with original shapes, expressions, softness, scent and packaging. See a boxed food case and calculate MOQ per shape and color.",
   "eyebrow": "CUSTOM FOOD COLLECTION BUYER GUIDE",
-  "updated": "2026-10-15",
+  "updated": "2026-12-16",
   "readTime": "7 min read",
-  "quickAnswer": "Custom PU food squishy blind bags start with a defined food collection, original shape and face artwork, sample-approved hand feel and a written packing mix. LINHAO supports PU shape, color, softness, scent, logo and packaging customization. MOQ is 500 pieces per shape and 500 pieces per color. The food case pictured here shows individual boxes and a countertop display; blind bags are a packaging option to develop and approve, rather than the packaging shown in that photo.",
+  "quickAnswer": "Custom PU food squishy blind bags start with a defined food collection, original shape and face artwork, sample-approved hand feel and a written packing mix. LINHAO supports PU shape, color, softness, scent, logo and packaging customization. MOQ is 1,000 pieces per shape and color. The food case pictured here shows individual boxes and a countertop display; blind bags are a packaging option to develop and approve, rather than the packaging shown in that photo.",
   "keywords": [
     "custom food squishy blind bags",
     "custom fidget toys",
@@ -778,7 +778,7 @@ export const buyerGuides: BuyerGuide[] = [
     {
       "heading": "Calculate MOQ before promising a mixed collection",
       "paragraphs": [
-        "For custom PU orders, the minimum is 500 pieces per shape and 500 pieces per color. As an arithmetic example, three different shapes in one color each start at 1,500 toys total: 500 of each shape. Adding a second color to one of those shapes adds another minimum of 500 pieces, making 2,000 toys. This is a quantity illustration, not a quotation; packaging quantities and design details are reviewed separately.",
+        "For custom PU orders, allow 1,000 pieces per shape and color. Three shapes in one color each require at least 3,000 toys. Adding a second color to one shape adds 1,000 pieces, bringing the minimum to 4,000 toys. Confirm the packaging quantities and design details separately.",
         "For squishy toys wholesale bulk programs, specify the quantity of each shape and color, the mix per display and whether a sealed collection is fixed or random. A random unit does not automatically mean a full display contains every variant. If you want a complete set or a guaranteed ratio, agree on the packing method before approving package claims."
       ]
     },
@@ -796,8 +796,8 @@ export const buyerGuides: BuyerGuide[] = [
       "answer": "Yes. PU development supports original food shapes, dimensions, expressions, colors, softness or hardness, optional scent, logo details and packaging. Final design and feel follow the approved physical sample."
     },
     {
-      "question": "Can I mix several custom designs into a 500-piece order?",
-      "answer": "The MOQ is 500 pieces per shape and 500 pieces per color, rather than 500 mixed custom designs in total. Three different shapes in one color each start at 1,500 toys, with packaging terms confirmed separately."
+      "question": "Can I mix several custom designs into a 1,000-piece order?",
+      "answer": "Each custom PU shape and color requires 1,000 pieces. Three different shapes in one color each require at least 3,000 toys. Confirm packaging terms separately."
     },
     {
       "question": "Does the food case photo show finished blind bags?",
@@ -853,9 +853,9 @@ export const buyerGuides: BuyerGuide[] = [
   "seoTitle": "Custom Squishy Advent Calendar | Wholesale Design Guide",
   "description": "Plan an original squishy advent calendar with seasonal PU designs, a clear door-by-door assortment, honest product imagery, quantity calculations and sample approval.",
   "eyebrow": "SEASONAL COLLECTION & WHOLESALE PLANNING",
-  "updated": "2026-10-15",
+  "updated": "2026-12-16",
   "readTime": "7 min read",
-  "quickAnswer": "A custom squishy advent calendar needs a door-by-door contents plan as well as festive packaging. Define which shapes, colors and expressions are exclusive to the collection, disclose the planned repeats and approve the assembled pack. LINHAO can develop original PU designs; MOQ is 500 pieces per shape and per color. The existing 24-gift calendar presentation is a reference, with its exact mix, materials and packing confirmed in the quotation.",
+  "quickAnswer": "A custom squishy advent calendar needs a door-by-door contents plan as well as festive packaging. Define which shapes, colors and expressions are exclusive to the collection, disclose the planned repeats and approve the assembled pack. LINHAO can develop original PU designs; MOQ is 1,000 pieces per shape and per color. The existing 24-gift calendar presentation is a reference, with its exact mix, materials and packing confirmed in the quotation.",
   "keywords": [
     "custom squishy advent calendar",
     "squishy advent calendar wholesale",
@@ -903,8 +903,8 @@ export const buyerGuides: BuyerGuide[] = [
     {
       "heading": "Work out toy MOQ and calendar quantity separately",
       "paragraphs": [
-        "Custom PU MOQ is 500 pieces per shape and 500 pieces per color. For illustration, 24 genuinely different shapes in one color each require at least 12,000 toys. If one of each goes into every calendar, those toys would supply 500 complete calendars. This arithmetic does not establish a quotation, a packaging MOQ or a guaranteed production capacity.",
-        "A collection using fewer body shapes and several expressions needs its own review of molded details, printing and color quantities. Send the actual variant matrix rather than assume that 500 mixed toys can cover every door. Ask for toy development, packaging and assembly to be itemized so the proposed collection can be assessed as a complete retail product."
+        "Custom PU orders require 1,000 pieces per shape and color. For example, 24 different shapes in one color each require at least 24,000 toys. Packing one of each shape into every calendar would fill 1,000 complete calendars. Confirm packaging minimums and assembly capacity separately.",
+        "A collection using fewer body shapes and several expressions needs its own review of molded details, printing and color quantities. Send the actual variant matrix rather than assume that 1,000 mixed toys can cover every door. Ask for toy development, packaging and assembly to be itemized so the proposed collection can be assessed as a complete retail product."
       ]
     },
     {
@@ -930,7 +930,7 @@ export const buyerGuides: BuyerGuide[] = [
     },
     {
       "question": "What is the MOQ for an original PU calendar collection?",
-      "answer": "Toy MOQ is 500 pieces per shape and 500 pieces per color. Calculate quantities for every variant, then confirm packaging and assembly terms separately; 500 mixed toys is not the minimum for an unlimited number of custom designs."
+      "answer": "Allow 1,000 toys per shape and color. Calculate the quantity for each variant, then confirm packaging and assembly terms separately."
     },
     {
       "question": "How should I plan the calendar delivery date?",
@@ -974,7 +974,7 @@ export const buyerGuides: BuyerGuide[] = [
   "seoTitle": "Squishy Paint Rubbing Off? Custom PU Finish & Sample Guide",
   "description": "Plan painted faces and food details for custom PU squishy toys. Learn what buyers should check for rubbing, cracking and color transfer before approving bulk production.",
   "eyebrow": "PAINTED FINISH & SAMPLE APPROVAL",
-  "updated": "2026-10-18",
+  "updated": "2026-12-16",
   "readTime": "7 min read",
   "quickAnswer": "If squishy face paint rubs off, the finish needs to be assessed together with the toy material, decoration method, squeezing pattern, handling and packaging. A nice-looking photo cannot demonstrate coating durability. For a custom PU order, agree on finished-sample checks, compare each expression or painted variant, record the result and approve a reference sample before bulk production.",
   "keywords": [
@@ -1049,7 +1049,7 @@ export const buyerGuides: BuyerGuide[] = [
       "heading": "Send a brief that connects decoration, MOQ and timing",
       "paragraphs": [
         "Send your original artwork, dimensions, colors, quantity per shape and color, preferred softness or hardness, optional scent, packing format and intended use. Identify the artwork elements that must remain recognizable and the checks you want recorded before approval.",
-        "LINHAO's confirmed custom PU MOQ is 500 pieces per shape and 500 pieces per color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days; sample delivery and freight transit are separate. Confirm your order schedule and any additional revisions with the quotation.",
+        "LINHAO's confirmed custom PU MOQ is 1,000 pieces per shape and color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days; sample delivery and freight transit are separate. Confirm your order schedule and any additional revisions with the quotation.",
         "For an original character or food collection, request a quote with the decoration and packaging brief together. This gives the sample review a clear purpose: approval of the finish, face, feel and pack that will define the bulk order."
       ]
     },
@@ -1087,7 +1087,7 @@ export const buyerGuides: BuyerGuide[] = [
     },
     {
       "question": "What is the MOQ and lead time for a custom PU project?",
-      "answer": "MOQ is 500 pieces per shape and 500 pieces per color. Sampling takes 12–15 days and bulk production takes 25–30 days. Sample delivery, freight transit and additional revisions are separate schedule considerations."
+      "answer": "MOQ is 1,000 pieces per shape and color. Sampling takes 12–15 days and bulk production takes 25–30 days. Sample delivery, freight transit and additional revisions are separate schedule considerations."
     },
     {
       "question": "Can I judge softness or durability from a matte or glossy finish?",
@@ -1152,7 +1152,7 @@ export const buyerGuides: BuyerGuide[] = [
   ]
 },
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-16",
   "readTime": "6 min read",
   "slug": "crunchy-butter-squishy-wholesale-sound-sample-guide",
   "title": "Crunchy Butter Squishy Wholesale: How to Check the Sound Before Ordering",
@@ -1228,7 +1228,7 @@ export const buyerGuides: BuyerGuide[] = [
     {
       "heading": "Custom order quantities and timing",
       "paragraphs": [
-        "LINHAO's minimum order is 500 pieces per shape and 500 pieces per color. For example, two colors of one shape require at least 500 of each color, making 1,000 pieces in total. Choose an existing TPR mold and send logo artwork, color references, intended hand feel and packaging requirements.",
+        "LINHAO's minimum for custom crunchy butter squishies is 1,000 pieces per shape and color. One shape in two colors requires 1,000 of each color, or 2,000 pieces in total. Choose an existing TPR mold and send logo artwork, color references, intended hand feel and packaging requirements.",
         "The process is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days. Confirm the order schedule; sample delivery and freight transit are separate. Include destination and required arrival date when requesting a quotation."
       ]
     }
@@ -1248,7 +1248,7 @@ export const buyerGuides: BuyerGuide[] = [
     },
     {
       "question": "What is the minimum order per color?",
-      "answer": "500 pieces per shape and 500 pieces per color. Two colors of the same shape therefore require at least 1,000 pieces in total."
+      "answer": "The minimum is 1,000 pieces per shape and color. Two colors of the same shape therefore require at least 2,000 pieces in total."
     },
     {
       "question": "Can a crunchy squishy also feel soft?",
@@ -1469,11 +1469,11 @@ export const buyerGuides: BuyerGuide[] = [
   "slug": "custom-pu-squishy-toys-feel-slow-rise-design",
   "title": "Custom PU Squishy Toys: A Buyer’s Guide to Feel, Slow Rise and Design",
   "seoTitle": "Custom PU Squishy Toys: Feel, Slow Rise & Design Guide",
-  "description": "Plan custom PU squishy toys with the right surface feel, recovery speed and character details. Explore real examples and prepare a quotation brief. MOQ from 500.",
+  "description": "Plan custom PU squishy toys with the right surface feel, recovery speed and character details. Explore real examples and prepare a quotation brief. MOQ from 1,000.",
   "eyebrow": "CUSTOM PU BUYER GUIDE",
-  "updated": "2026-09-23",
+  "updated": "2026-12-16",
   "readTime": "7 min read",
-  "quickAnswer": "Specify the PU material, shape, surface feel and recovery speed separately, then approve a physical sample against agreed criteria. LINHAO offers customizable PU appearance and recovery speed, with orders starting from 500 pieces.",
+  "quickAnswer": "Specify the PU material, shape, surface feel and recovery speed separately, then approve a physical sample against agreed criteria. LINHAO offers customizable PU appearance and recovery speed, with a minimum order of 1,000 pieces per shape and color.",
   "keywords": [
     "custom squishy toys",
     "custom PU squishy toys",
@@ -1486,7 +1486,7 @@ export const buyerGuides: BuyerGuide[] = [
       "heading": "Start with the feel as well as the shape",
       "paragraphs": [
         "Custom squishy toys should do more than match a drawing. They should also deliver the squeeze, surface feel and recovery speed your customers expect. For a PU squishy project, approving the appearance is only one part of approving the product.",
-        "LINHAO Toys offers custom PU designs with customizable appearance and recovery speed, with orders starting from 500 pieces. This guide explains what to include in a product brief and what to compare when reviewing samples."
+        "LINHAO Toys offers custom PU designs with customizable appearance and recovery speed, with a minimum order of 1,000 pieces per shape and color. This guide explains what to include in a product brief and what to compare when reviewing samples."
       ]
     },
     {
@@ -1539,7 +1539,7 @@ export const buyerGuides: BuyerGuide[] = [
       "heading": "What to send for a custom PU squishy quotation",
       "paragraphs": [
         "Prepare the following information:",
-        "LINHAO Toys accepts custom PU inquiries from 500 pieces. Final specifications, pricing and production arrangements should be confirmed for the individual project.",
+        "LINHAO Toys accepts custom PU inquiries from 1,000 pieces per shape and color. Final specifications, pricing and production arrangements should be confirmed for the individual project.",
         "Explore our custom PU squishy case studies for animal, robot and fruit-shaped examples. For a different product direction, see our custom PU high-rebound ball, with customizable sizes and colors. A high-rebound ball and an ultra-slow-rising squishy serve different feel requirements, so identify the intended experience before choosing the design."
       ],
       "checklist": [
@@ -1566,7 +1566,7 @@ export const buyerGuides: BuyerGuide[] = [
     },
     {
       "question": "What is the minimum order quantity?",
-      "answer": "Custom PU inquiries start from 500 pieces. Confirm the requirements for your selected design when requesting a quotation."
+      "answer": "Custom PU inquiries start from 1,000 pieces per shape and color. Confirm the requirements for your selected design when requesting a quotation."
     }
   ],
   "relatedLinks": [
@@ -1614,9 +1614,9 @@ export const buyerGuides: BuyerGuide[] = [
     description:
       "Understand how mold setup, design count, material effects, printing, packaging and order quantity influence a custom squishy toy quotation.",
     eyebrow: "QUOTATION PLANNING",
-    updated: "2026-10-11",
+    updated: "2026-12-16",
     readTime: "7 min read",
-    quickAnswer: "For LINHAO custom PU squishy projects, the typical MOQ starts at 500 pieces, the current mold fee is US$680 and the sample fee is US$360, with a stated sampling time of 12–15 days. The sample fee can be credited against the bulk order. These are custom-PU planning figures, not a universal MOQ or price for every squishy material or ready-stock item; the final quotation depends on the approved specification.",
+    quickAnswer: "LINHAO's minimum order is 1,000 pieces. For custom PU squishies, count 1,000 pieces for each shape and color. The current PU mold fee is US$680 and the sample fee is US$360. Sampling takes 12–15 days. The sample fee can be credited against the bulk order. Confirm the final quotation for your design and packaging.",
     keywords: ["custom squishy toy MOQ", "squishy toy cost", "OEM squishy quotation", "custom toy mold cost", "private label squishy pricing"],
     sections: [
       {
@@ -1626,7 +1626,7 @@ export const buyerGuides: BuyerGuide[] = [
           "The mold fee and sample fee are separate from the finished-toy unit price. Typical custom PU bulk production takes 25–30 days after sample approval, as confirmed on September 5, 2026. Shipping time, freight, product-specific testing and the final order schedule are confirmed separately. The 12–15-day sampling period should not be treated as an order-to-delivery promise.",
         ],
         checklist: [
-          "Typical custom PU MOQ: from 500 pieces",
+          "Custom PU orders start at 1,000 pieces per shape and color",
           "Current mold fee: US$680",
           "Current sample fee: US$360",
           "Stated custom PU sampling time: 12–15 days",
@@ -1638,7 +1638,7 @@ export const buyerGuides: BuyerGuide[] = [
       {
         heading: "Choose the quotation route before comparing MOQ",
         paragraphs: [
-          "For ready-stock products, request the current quantity per SKU, color mix, carton quantity and dispatch timing. The custom-PU MOQ and development fees above do not describe a ready-stock purchase.",
+          "For ready-stock products, request the current quantity per SKU, color mix, carton quantity and dispatch timing. The minimum is 1,000 pieces. Confirm the allocation for each style and any options for mixing colors. The custom PU development fees above apply to new designs.",
           "For an existing shape with your logo or packaging, identify what is changing: the toy, decoration, label, retail box or all of them. Ask which setup steps are required instead of assuming that every private-label order needs a new mold.",
           "For a new custom PU shape, send the artwork, dimensions, target squeeze feel and quantity per design. Use the custom-PU figures above as planning guidance and confirm how the requested design and packout affect the final quote.",
         ],
@@ -1646,7 +1646,7 @@ export const buyerGuides: BuyerGuide[] = [
       {
         heading: "MOQ is a production-planning result",
         paragraphs: [
-          "A useful MOQ is not determined by one number alone. The practical minimum depends on the mold or tooling plan, number of designs, compound and finish, printing steps, individual packaging and how efficiently the order can move through production.",
+          "At LINHAO, start with a minimum of 1,000 pieces. For custom PU, count each shape and color separately. For styles that allow mixed colors, state the quantities for each color in your request. Check printed packaging minimums separately.",
           "A standard product with a custom label can usually be planned differently from a completely new shape with several colors and a printed retail box. Buyers should therefore compare quotations with the same specification rather than comparing MOQ in isolation.",
         ],
       },
@@ -1667,7 +1667,7 @@ export const buyerGuides: BuyerGuide[] = [
       {
         heading: "Design count changes the production plan",
         paragraphs: [
-          "A 3,000-piece order split across one design is not the same production plan as 3,000 pieces split across six designs. Each color change, face artwork, package or assortment can add setup and inspection work.",
+          "For a single-color PU order of 6,000 toys, compare one design at 6,000 pieces with six designs at 1,000 pieces each. Each change in artwork, mold or packaging can add setup and inspection work.",
           "For a collection, state both total quantity and quantity per design. If you are flexible, ask the manufacturer to propose a practical assortment that reduces unnecessary setup.",
         ],
       },
@@ -1695,8 +1695,8 @@ export const buyerGuides: BuyerGuide[] = [
     faqs: [
       { question: "How much are the mold and sample fees for a custom PU squishy?", answer: "The current custom PU mold fee is US$680 and the sample fee is US$360. The sample fee can be credited against the bulk order. Confirm the final quotation for your specification; these fees are not the finished-toy unit price." },
       { question: "Does the 12–15-day sampling time include bulk production and delivery?", answer: "No. The stated 12–15 days is custom PU sampling time. Typical custom PU bulk production takes another 25–30 days after sample approval. Confirm inspection, packing, freight and the final schedule for the approved product and order." },
-      { question: "What is a typical MOQ for custom squishy toys?", answer: "LINHAO's typical custom PU squishy MOQ starts at 500 pieces, subject to the final design, size, decoration and packaging. This is not a universal minimum for other materials, ready-stock items or custom packaging." },
-      { question: "Does each color or character count toward MOQ separately?", answer: "Often the quantity per design matters because each color, face artwork or package variant can add setup and inspection work. State both the total quantity and the split per design." },
+      { question: "What is a typical MOQ for custom squishy toys?", answer: "LINHAO's minimum order is 1,000 pieces. For custom PU, the minimum applies to each shape and color. Confirm the split for other materials and check any separate packaging minimums." },
+      { question: "Does each color or character count toward MOQ separately?", answer: "For custom PU, yes. Two colors of one shape require at least 2,000 pieces, with 1,000 in each color. For other products, check whether the selected style allows mixed colors." },
       { question: "Can packaging have a different MOQ from the toy?", answer: "Yes. Printed bags, boxes and display trays may have supplier minimums of their own, so packaging should be planned together with the product." },
     ],
     relatedLinks: [
@@ -2416,7 +2416,7 @@ export const buyerGuides: BuyerGuide[] = [
   "seoTitle": "Unscented PU Squishy Toys | Custom Sample Guide",
   "description": "Source soft, slow-rising PU squishy toys with no added fragrance. Compare packed-sample odor, hand feel, recovery, surface finish and custom manufacturing terms.",
   "eyebrow": "SENSORY SPECIFICATION",
-  "updated": "2026-10-18",
+  "updated": "2026-12-16",
   "readTime": "10 min read",
   "quickAnswer": "For an unscented, soft, slow-rising PU squishy, specify no added fragrance and approve five separate properties: packed-product odor, squeeze resistance, recovery time, surface finish and durability. Unscented does not guarantee zero smell, and slow recovery does not prove softness. Use the finished physical sample and a documented method before publishing performance claims.",
   "keywords": [
@@ -2511,14 +2511,14 @@ export const buyerGuides: BuyerGuide[] = [
       "heading": "Request a custom PU sample from LINHAO",
       "paragraphs": [
         "Send your artwork, dimensions, quantity by shape and color, and a reference for the hand feel. State no added fragrance clearly, along with the preferred surface appearance and packaging. LINHAO supports custom PU food, animal and character shapes, softness, colors, artwork and packaging; the final combination is confirmed by sampling.",
-        "MOQ is 500 pieces per shape and 500 pieces per color. The process is artwork review, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days; revisions, sample delivery, approval and freight need separate scheduling."
+        "MOQ is 1,000 pieces per shape and color. The process is artwork review, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days; revisions, sample delivery, approval and freight need separate scheduling."
       ]
     }
   ],
   "faqs": [
     {
       "question": "What are LINHAO's MOQ and sampling terms for custom PU?",
-      "answer": "MOQ is 500 pieces per shape and 500 pieces per color. Customer artwork is developed into a 3D rendering, followed by sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days; delivery time is separate."
+      "answer": "MOQ is 1,000 pieces per shape and color. Customer artwork is developed into a 3D rendering, followed by sampling and sample shipment for approval. Sampling takes 12–15 days and bulk production takes 25–30 days; delivery time is separate."
     },
     {
       "question": "Does unscented mean a squishy toy has no smell at all?",

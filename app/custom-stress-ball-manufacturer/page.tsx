@@ -6,7 +6,7 @@ import SeoLandingPage from "@/components/SeoLandingPage";
 import SourcingEvidence from "@/components/SourcingEvidence";
 
 const title = "Stress Balls with Company Logo | Custom Manufacturer";
-const description = "Source stress balls with company logo, custom PU mascots and tooth-shaped promotional gifts. Compare branding options, sample references and 500-piece order routes.";
+const description = "Source stress balls with company logo, custom PU mascots and tooth-shaped promotional gifts. Compare finishes and samples. Orders start at 1,000 pieces.";
 const photoRoot = "/images/company-logo-stress-balls";
 const sportsPhotos = [
   { file: "rugby-shapes", width: 667, height: 567, alt: "Oval rugby-ball shapes with logos positioned on the side panels" },
@@ -52,7 +52,7 @@ export default function Page() {
       eyebrow="CUSTOM STRESS BALL MANUFACTURER"
       title="Stress balls with company logo"
       introduction="Put your company logo on a sports-ball shape, develop an original PU mascot, or choose a tooth-shaped stress ball for a dental giveaway. Compare the product shape, decoration method and sample requirements before requesting a quote."
-      buyerNote="The featured PU and sports-ball routes start at 500 pieces; confirm the quantity allocation for each design and color. Sports-ball samples take about 15 days after artwork approval and bulk production about 25 days after sample approval. Other designs are scheduled separately. Include your destination and event date for freight planning."
+      buyerNote="The featured PU and sports-ball routes start at 1,000 pieces; confirm the quantity allocation for each design and color. Sports-ball samples take about 15 days after artwork approval and bulk production about 25 days after sample approval. Other designs are scheduled separately. Include your destination and event date for freight planning."
       quoteHref="#logo-quote"
       quoteLabel="Get a company logo quote"
       beforeProducts={
@@ -109,12 +109,12 @@ export default function Page() {
       preserveProductOrder
       productEyebrow="LOGO & MASCOT PRODUCT REFERENCES"
       cardDescriptions={{
-        "custom-bull-mascot-stress-toy": "PU bull mascot for branded gifts. LINHAO logo mockup; MOQ 500 pieces. Review artwork, dimensions and decoration on a sample.",
+        "custom-bull-mascot-stress-toy": "PU bull mascot for branded gifts. LINHAO logo mockup; MOQ 1,000 pieces. Review artwork, dimensions and decoration on a sample.",
         "custom-tooth-shaped-pu-stress-balls": "PU tooth shape for dental-practice and event giveaways. Compare the logo-placement reference and character concept, then request your own artwork.",
         "custom-football-player-slow-rising-squishy": "Develop a PU sports character from your approved artwork. Review facial detail, uniform colors, painted finish and packaging during sampling.",
         "premium-custom-pu-character-figure": "See an actual PU character sample and squeeze video. Use the example to discuss original character shapes, painted detail and the hand feel you need.",
       }}
-      lastReviewed="2026-12-10"
+      lastReviewed="2026-12-16"
       serviceType="Custom stress ball and squeeze toy OEM manufacturing"
       productHeading="Custom logo, mascot and dental stress toy examples."
       productDescription="Compare relevant PU product directions for company gifts, brand merchandise and event giveaways. Each product page identifies the image reference, customization scope and order terms."
@@ -150,7 +150,7 @@ export default function Page() {
         { question: "What is the difference between an embossed and debossed logo on a stress ball?", answer: "An embossed logo is raised above the surface; a debossed logo is recessed below it. Both differ from a surface print. Send the artwork, intended logo size and position, then approve the lettering and relief on a physical sample. The sports photos show design and artwork placement references." },
         { question: "Can you make a stress ball from our logo or mascot?", answer: "A logo, mascot or reference image can be reviewed for a practical shape, artwork and sampling path. Final feasibility depends on detail level, dimensions, material and intended use." },
         { question: "Can the firmness of a custom squeeze toy be specified?", answer: "The intended resistance and recovery can be reviewed during sampling. Approve a physical sample because terms such as soft, firm or slow-rise are not complete production specifications." },
-        { question: "How many sports stress balls can I order with my company logo?", answer: "The minimum order for branded sports stress balls is 500 pieces. Send the quantity you need, the colours and your artwork for a quote." },
+        { question: "How many sports stress balls can I order with my company logo?", answer: "The minimum order for branded sports stress balls is 1,000 pieces. Send the quantity you need, the colours and your artwork for a quote." },
         { question: "How long do sampling and bulk production take?", answer: "For this sports-ball programme, allow about 15 days for a sample after artwork approval and about 25 days for production after sample approval. Delivery time depends on the destination and shipping method." },
         { question: "Can custom stress balls be supplied in retail packaging?", answer: "Yes. Individual bags, backing cards, boxes, display formats, labels and barcodes can be included in the project brief and sampled with the product." },
       ]}

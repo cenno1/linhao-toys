@@ -4,8 +4,11 @@ import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useInquirySubmission } from "@/lib/use-inquiry-submission";
+import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-minimum";
 import InquiryActions from "@/components/InquiryActions";
 import { wholesaleStyles } from "./wholesale-styles";
+
+const minimum = MINIMUM_ORDER_QUANTITY.toLocaleString("en-US");
 
 const examples = [
   { slug: "caramel-pudding-building-block-clay-squishy", name: "Caramel pudding", packing: "12 individual packs per counter display" },
@@ -24,8 +27,8 @@ export default function WholesaleOrder() {
       const qty = form.get(name);
       return qty ? [{ name, quantity: Number(qty), cartons }] : [];
     });
-    if (!items.length || items.some(item => !Number.isInteger(item.quantity) || item.quantity < 500 || item.quantity > 99999999)) {
-      setError("Enter at least 500 pieces for each selected style.");
+    if (!items.length || items.some(item => !Number.isInteger(item.quantity) || item.quantity < MINIMUM_ORDER_QUANTITY || item.quantity > 99999999)) {
+      setError(`Enter at least ${minimum} pieces for each selected style.`);
       inquiry.markInvalid();
       element.querySelector<HTMLInputElement>('input[type="number"]')?.focus();
       return;
@@ -52,7 +55,7 @@ export default function WholesaleOrder() {
     <section id="first-wholesale-order" className="scroll-mt-24 bg-white py-14" aria-labelledby="first-order-title">
       <div className="mx-auto max-w-5xl px-5 sm:px-6">
         <h2 id="first-order-title" className="text-3xl font-black tracking-tight">Build your first wholesale squishy order</h2>
-        <p className="mt-3 max-w-3xl leading-7">Choose from 21 building block clay squishy styles. The minimum is <strong>500 pieces per style</strong>. The table shows how many toys fit in each outer shipping carton. Ask us to confirm colour splits, mixed cartons and packing for any balance below a full carton.</p>
+        <p className="mt-3 max-w-3xl leading-7">Choose from 21 building block clay squishy styles. The minimum is <strong>{minimum} pieces per style</strong>. The table shows how many toys fit in each outer shipping carton. Ask us to confirm colour splits, mixed cartons and packing for any balance below a full carton.</p>
         <div className="my-6 grid gap-3 sm:grid-cols-3">
           {examples.map(({slug, name, packing}) => <Link key={slug} href={"/products/" + slug} className="rounded-xl border border-slate-200 p-3 hover:border-blue-500">
             <Image src={"/images/products/" + slug + "/catalog-display.jpg"} alt={name + " retail packaging"} width={280} height={180} className="h-32 w-full object-contain" />
@@ -70,7 +73,7 @@ export default function WholesaleOrder() {
             <tbody>{wholesaleStyles.map(({name, cartons}) => <tr key={name} className="border-b border-slate-200">
               <th scope="row" className="p-2 font-semibold">{name}</th>
               <td className="p-2">{cartons.join(" / ")}</td>
-              <td className="p-2"><input name={name} aria-label={"Pieces of " + name} type="number" min="500" max="99999999" step="1" placeholder="500+" className="w-20 rounded-md border border-slate-400 p-2" /></td>
+              <td className="p-2"><input name={name} aria-label={"Pieces of " + name} type="number" min={MINIMUM_ORDER_QUANTITY} max="99999999" step="1" placeholder={`${MINIMUM_ORDER_QUANTITY}+`} className="w-24 rounded-md border border-slate-400 p-2" /></td>
             </tr>)}</tbody>
           </table>
           <div className="my-5 grid gap-4 sm:grid-cols-2">

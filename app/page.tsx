@@ -59,15 +59,15 @@ const homepagePrioritySlugs = [
 
 const homepageDescriptions: Record<string, string> = {
   ...priorityDescriptions,
-  "custom-toast-waffle-pu-squishy-toys": "Turn your bakery artwork into slow-rising PU foam toys. See the toast and waffle sketches beside the finished shapes. MOQ 500 per shape and color.",
+  "custom-toast-waffle-pu-squishy-toys": "Turn your bakery artwork into slow-rising PU foam toys. See the toast and waffle sketches beside the finished shapes. MOQ 1,000 per shape and color.",
   "custom-crunchy-butter-squishy": "Existing TPR butter-bar mold with moving block filling and crackling sound. Customize colors, print and packaging.",
-  "ultra-slow-rising-realistic-pu-food-squishy": "Real PU food samples and squeeze video. Customize shape, softness, scent and packaging. MOQ 500 per shape and color.",
-  "custom-tpr-squishy-brand-inserts": "Existing TPR cube with custom logo-shaped inserts and retail packaging. Confirm insert design, minimum quantity and movement on a sample.",
-  "caramel-pudding-building-block-clay-squishy": "TPR shell with clay and petroleum jelly filling. Clear retail packs and a countertop display. Wholesale MOQ 500 per style.",
-  "kawaii-smiley-banana-squishy-toys": "Kawaii banana with a TPR shell and clay-based filling. Clear individual boxes and display tray. Wholesale MOQ 500 per style.",
-  "dumpling-squishy-blind-box": "Custom PU dumplings with branded blind-box packaging. MOQ 500 per shape and color. View design references and a sample squeeze video.",
+  "ultra-slow-rising-realistic-pu-food-squishy": "Real PU food samples and squeeze video. Customize shape, softness, scent and packaging. MOQ 1,000 per shape and color.",
+  "custom-tpr-squishy-brand-inserts": "Existing TPR cube with custom logo-shaped inserts and retail packaging. MOQ 1,000 pieces. Review the insert design and movement on a sample.",
+  "caramel-pudding-building-block-clay-squishy": "TPR shell with clay and petroleum jelly filling. Clear retail packs and a countertop display. Wholesale MOQ 1,000 per style.",
+  "kawaii-smiley-banana-squishy-toys": "Kawaii banana with a TPR shell and clay-based filling. Clear individual boxes and display tray. Wholesale MOQ 1,000 per style.",
+  "dumpling-squishy-blind-box": "Custom PU dumplings with branded blind-box packaging. MOQ 1,000 per shape and color. View design references and a sample squeeze video.",
   "pu-slow-rise-animal-keychain": "PU animal keychains for blind-box and collectible ranges. Customize characters, colors and packaging; confirm assortment and quantities in your quote.",
-  "custom-pu-foam-realistic-fruit-squishy": "Realistic PU strawberry reference with a hand-squeeze demonstration. Develop fruit shapes, colors and packaging. MOQ 500 per shape and color.",
+  "custom-pu-foam-realistic-fruit-squishy": "Realistic PU strawberry reference with a hand-squeeze demonstration. Develop fruit shapes, colors and packaging. MOQ 1,000 per shape and color.",
 };
 
 const homepageTags: Record<string, string> = {
@@ -77,7 +77,7 @@ const homepageTags: Record<string, string> = {
   "ultra-slow-rising-realistic-pu-food-squishy": "Slow-Rise PU Food",
   "custom-tpr-squishy-brand-inserts": "Custom Logo Inserts",
   "caramel-pudding-building-block-clay-squishy": "Retail Display",
-  "kawaii-smiley-banana-squishy-toys": "Kawaii · MOQ 500",
+  "kawaii-smiley-banana-squishy-toys": "Kawaii · MOQ 1,000",
   "dumpling-squishy-blind-box": "Custom PU Blind Box",
   "pu-slow-rise-animal-keychain": "PU Animal Keychains",
   "custom-pu-foam-realistic-fruit-squishy": "Realistic PU Fruit",
@@ -85,7 +85,7 @@ const homepageTags: Record<string, string> = {
 
 const sourcingRoutes = [
   { href: "/custom-squishy-toy-manufacturer", title: "Custom PU squishy toys", text: "Develop your own PU shape, recovery, painted details and packaging.", action: "Explore custom manufacturing" },
-  { href: "/wholesale-squishy-toys#first-wholesale-order", title: "Wholesale squishies for resale", text: "Choose from 21 clay-filled styles, starting at 500 pieces per style.", action: "Select styles and request pricing" },
+  { href: "/wholesale-squishy-toys#first-wholesale-order", title: "Wholesale squishies for resale", text: "Choose from 21 clay-filled styles, starting at 1,000 pieces per style.", action: "Select styles and request pricing" },
   { href: "/custom-pu-squishy-case-studies", title: "Real custom PU cases", text: "See character, robot and strawberry projects with customizable appearance and recovery.", action: "View custom PU cases" },
 ];
 

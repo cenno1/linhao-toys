@@ -27,9 +27,9 @@ export default function Page() {
     eyebrow="CUSTOM PLUSH BAG CHARMS"
     title="Custom plush bag charms and keychains for branded accessory collections."
     introduction="Turn character, flower, mascot and gift concepts into compact plush accessories with coordinated colors, attachment hardware, labels and retail packaging."
-    buyerNote="Ideal for accessory brands, gift shops, promotional programs, collectible ranges and online sellers. Feasibility and MOQ depend on construction and materials."
+    buyerNote="Ideal for accessory brands, gift shops, promotional programs, collectible ranges and online sellers. Orders start at 1,000 pieces. Confirm the design and color mix when requesting a quote."
     productSlugs={["long-leg-fuzzy-character-bag-charm", "mini-fuzzy-character-keychain", "cherry-plush-bag-charm", "bow-fuzzy-ball-bag-charm", "lucky-persimmon-plush-charm"]}
-    lastReviewed="2026-08-02"
+    lastReviewed="2026-12-16"
     serviceType="Custom plush bag charm and keychain OEM manufacturing"
     productHeading="Plush accessory directions for OEM programs."
     productDescription="Use an existing sample as inspiration or share your own character and packaging brief for review."
@@ -65,7 +65,7 @@ export default function Page() {
       { question: "Can we choose the clip or keyring?", answer: "Attachment hardware can be reviewed and selected according to the product design and intended market." },
       { question: "Can you add custom labels and packaging?", answer: "Yes. Woven or printed labels and private-label retail packaging can be included in the project." },
       { question: "Do you make a series with several designs?", answer: "Yes. Coordinated character or color series can be planned, subject to the final quantity and construction requirements." },
-      { question: "What affects the MOQ for a plush charm collection?", answer: "Construction, fabric and color changes, embroidery, hardware, number of designs, labels and packaging all affect the practical minimum and setup plan." },
+      { question: "What is the minimum order for a plush charm collection?", answer: "Orders start at 1,000 pieces. Send the quantity for each design, fabric, embroidery, hardware and packaging requirements so we can check the assortment." },
       { question: "Can you match an exact brand color?", answer: "Color references can be reviewed for fabric, embroidery and printed components. Final appearance should be approved on the physical sample because materials reproduce color differently." },
     ]}
   />;

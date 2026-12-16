@@ -9,8 +9,8 @@ const buyingAnswers: Record<Route, { title: string; introduction: string; answer
     introduction: "Check quantity allocation, physical sample evidence and the full delivery schedule before comparing quotations.",
     answers: [
       {
-        question: "Does 500 pieces cover two colors?",
-        answer: "For original PU designs, LINHAO's MOQ is 500 pieces per shape and per color. One shape in two colors starts at 1,000 pieces. Specify the quantity for each version so tooling, decoration and packaging can be quoted together.",
+        question: "Does 1,000 pieces cover two colors?",
+        answer: "For original PU designs, LINHAO's MOQ is 1,000 pieces per shape and per color. One shape in two colors starts at 2,000 pieces. Specify the quantity for each version so tooling, decoration and packaging can be quoted together.",
         href: "/resources/custom-squishy-toy-moq-cost-guide",
         label: "Review MOQ and cost factors",
       },
@@ -39,8 +39,8 @@ const buyingAnswers: Record<Route, { title: string; introduction: string; answer
         label: "Compare logo and packaging options",
       },
       {
-        question: "Can 500 branded balls arrive for our event?",
-        answer: "Sports stress balls start at 500 pieces. Plan about 15 days for sampling after artwork approval and about 25 days for bulk production after sample approval. These are separate stages. Provide the event date and delivery postcode so we can check the complete schedule, including transport.",
+        question: "Can 1,000 branded balls arrive for our event?",
+        answer: "Sports stress balls start at 1,000 pieces. Plan about 15 days for sampling after artwork approval and about 25 days for bulk production after sample approval. These are separate stages. Provide the event date and delivery postcode so we can check the complete schedule, including transport.",
         href: "#logo-quote",
         label: "Request an event-specific quote",
       },
@@ -54,11 +54,11 @@ const buyingAnswers: Record<Route, { title: string; introduction: string; answer
   },
   wholesale: {
     title: "Compare wholesale quantities, packing and delivered cost",
-    introduction: "Use the same style quantities and packing specification when comparing suppliers. The 21-style collection on this page starts at 500 pieces for each selected style.",
+    introduction: "Use the same style quantities and packing specification when comparing suppliers. The 21-style collection on this page starts at 1,000 pieces for each selected style.",
     answers: [
       {
-        question: "Can 500 pieces be split across styles?",
-        answer: "For this collection, the minimum is 500 pieces per style. For example, 500 caramel puddings plus 500 sweet corns is a 1,000-piece request. Shipping several styles together does not change each style's MOQ; mixed-carton packing needs separate confirmation.",
+        question: "Can 1,000 pieces be split across styles?",
+        answer: "For this collection, the minimum is 1,000 pieces per style. For example, ordering 1,000 caramel pudding squishies and 1,000 sweet corn squishies gives you 2,000 pieces in total. Shipping several styles together does not change each style's MOQ; mixed-carton packing needs separate confirmation.",
         href: "#first-wholesale-order",
         label: "Select styles and quantities",
       },

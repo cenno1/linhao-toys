@@ -5,7 +5,7 @@ import { localizedAlternates } from "@/lib/localized-catalog";
 export const metadata: Metadata = {
   title: "Custom PU Squishy Toys Manufacturer | Original Shape OEM",
   description:
-    "Custom PU foam squishy toys manufacturer for food, animal and mascot designs. Customize softness, scent, logos and packaging. MOQ 500 per shape and color.",
+    "Custom PU foam squishy toys manufacturer for food, animal and mascot designs. Customize softness, scent, logos and packaging. MOQ 1,000 per shape and color.",
   alternates: {
     canonical: "/custom-pu-squishy-manufacturer",
     languages: localizedAlternates("customPu"),
@@ -49,12 +49,12 @@ export default function Page() {
       eyebrow="CUSTOM PU SQUISHY MANUFACTURER"
       title="Custom PU squishy toys manufacturer for your original shapes."
       introduction="LINHAO manufactures custom PU squishy toys from your artwork, including character figures, realistic food, animal forms and other original shapes. Customize dimensions, colors, hardness or softness, scent, printed or painted details and packaging. TPR customization is limited to existing molds and supports logo printing, colors, hand feel and custom packaging."
-      buyerNote="MOQ is 500 pieces per shape and 500 pieces per color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate."
+      buyerNote="MOQ is 1,000 pieces per shape and color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate."
       productSlugs={["premium-custom-pu-character-figure","ultra-slow-rising-realistic-pu-food-squishy","capybara-squishy-assortment","dumpling-squishy-blind-box","custom-croissant-squishy","custom-pu-toast-squishy-blind-box","custom-pu-ice-skate-squishy","custom-pu-fruit-animal-figures"]}
       preserveProductOrder
       productEyebrow="PU CUSTOM CASES & DESIGN REFERENCES"
       quoteLabel="Send Your Design for a Quote"
-      lastReviewed="2026-10-25"
+      lastReviewed="2026-12-16"
       serviceType="Custom PU slow-rising squishy OEM and private-label manufacturing"
       productHeading="PU squishy directions for custom shapes and retail collections."
       productDescription="Explore PU character, food and capybara product photos alongside dumpling, croissant, toast and other design references. Each product page identifies the images and demonstrations shown; concepts and edited images illustrate a direction rather than verify final production performance. Confirm your original design through 3D rendering and physical sample approval."
@@ -103,7 +103,7 @@ export default function Page() {
       relatedPages={[
         {
           title: "Real Custom PU Cases",
-          text: "See actual character, robot and strawberry designs with customizable appearance and recovery speed. MOQ from 500 pieces.",
+          text: "See actual character, robot and strawberry designs with customizable appearance and recovery speed. MOQ from 1,000 pieces.",
           href: "/custom-pu-squishy-case-studies",
         },
         {
@@ -164,7 +164,7 @@ export default function Page() {
         },
         {
           question: "What is the MOQ and mold fee for a custom PU squishy?",
-          answer: "MOQ is 500 pieces per shape and 500 pieces per color. Mold and sample fees are confirmed in the quotation for your specification.",
+          answer: "MOQ is 1,000 pieces per shape and color. Mold and sample fees are confirmed in the quotation for your specification.",
         },
         {
           question: "What is the sample fee and sampling time?",

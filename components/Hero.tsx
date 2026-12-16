@@ -95,7 +95,7 @@ export default function Hero() {
           </div>
           <div className="v7-proof">
             <div>
-              <b>500 pieces</b>
+              <b>1,000 pieces</b>
               <span>per shape and per color</span>
             </div>
             <div>
