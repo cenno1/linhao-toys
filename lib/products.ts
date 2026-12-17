@@ -963,10 +963,10 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
   "category": "Custom PU Squishy / Sports Character",
   "tag": "Custom Athlete Design · PU Foam",
   "customMaterial": "PU",
-  "note": "Create custom mascot stress balls in slow-rising PU foam for sports promotions, brand merchandise and character gift collections. This football player design illustrates a character-shaped squeeze toy with customizable hair, facial details, uniform colors and jersey numbers. The supplied full-figure image shows a bearded face; the separate 11 cm design board shows an alternative clean-shaven concept. These are distinct appearance references, not identical finished specifications. Develop your own mascot or athlete character and confirm dimensions, softness, recovery speed, finish and packaging on an approved physical sample. Send your character artwork, intended quantity, destination and packaging requirements for a project quotation, including tooling, sample and production details. Buyer-supplied names, likenesses and team artwork require the necessary permission; this reference does not indicate an official licensing partnership.",
+  "note": "Create a slow-rising PU football mascot with your own jersey number, colors and expression. This AI-generated concept shows a smiling quarterback in a teal No. 17 jersey holding a football against his side. Send your authorized artwork, target size and quantity for a quote. Review the grip, painted details and foam recovery on a physical sample before production.",
   "seoTitle": "Custom Mascot Stress Balls | Football Player PU Squishy",
   "seoDescription": "Custom mascot stress balls in slow-rising PU foam. Personalize football player figures, jersey colors, numbers and packaging. Request a custom project quote.",
-  "alt": "Football player mascot squishy appearance reference with beard, blue number 3 jersey and white gloves",
+  "alt": "Smiling football player squishy concept with short brown hair, a teal number 17 jersey and a football under one arm",
   "keywords": [
     "custom mascot stress balls",
     "custom character stress balls",
@@ -976,22 +976,17 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     "sports promotional gifts"
   ],
   "images": {
-    "hero": "/images/products/custom-football-player-slow-rising-squishy/mascot-football-player.png"
+    "hero": "/images/products/custom-football-player-slow-rising-squishy/teal-quarterback-17.png"
   },
   "gallery": [
     {
       "id": "mascot",
-      "src": "/images/products/custom-football-player-slow-rising-squishy/mascot-football-player.png",
-      "label": "Football player appearance reference · bearded face"
-    },
-    {
-      "id": "concept",
-      "src": "/images/products/custom-football-player-slow-rising-squishy/mascot-face-concept.png",
-      "label": "Alternative clean-shaven design concept · 11 cm reference"
+      "src": "/images/products/custom-football-player-slow-rising-squishy/teal-quarterback-17.png",
+      "label": "AI-generated quarterback concept in teal and gold"
     }
   ],
-  "referenceSize": "11 cm concept reference; final size confirmed on sample",
-  "lastModified": "2026-11-09",
+  "referenceSize": "Custom size confirmed on the approved sample",
+  "lastModified": "2026-12-17",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
