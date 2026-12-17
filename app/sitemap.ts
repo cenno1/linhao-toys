@@ -24,22 +24,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Keep dates tied to material page changes, not the date of each build.
   const minimumOrderUpdate = "2026-12-16";
   const reviewedPaths: Record<string, string> = {
-    "": minimumOrderUpdate,
+    "": "2026-12-17",
     "/ai-sourcing-profile": minimumOrderUpdate,
     "/wholesale-squishy-toys": minimumOrderUpdate,
     "/custom-blind-box-toys-manufacturer": minimumOrderUpdate,
     "/custom-pu-squishy-manufacturer": minimumOrderUpdate,
     "/custom-pu-squishy-case-studies": minimumOrderUpdate,
     "/custom-squishy-toy-manufacturer": minimumOrderUpdate,
-    "/custom-stress-ball-manufacturer": minimumOrderUpdate,
+    "/custom-stress-ball-manufacturer": "2026-12-17",
     "/tpr-squishy-toy-manufacturer": minimumOrderUpdate,
     "/slow-rising-squishy-wholesale": minimumOrderUpdate,
     "/taba-squishy-manufacturer": minimumOrderUpdate,
     "/custom-plush-bag-charms": minimumOrderUpdate,
     "/trending-squishy-toys": minimumOrderUpdate,
-    "/products": minimumOrderUpdate,
+    "/products": "2026-12-17",
     "/contact": minimumOrderUpdate,
-    "/resources": minimumOrderUpdate,
+    "/resources": "2026-12-17",
     "/custom-pu-squishy-case-studies/soft-foam-sampling": "2026-11-08",
     "/oem": "2026-09-19",
   };

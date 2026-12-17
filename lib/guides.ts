@@ -1292,7 +1292,7 @@ export const buyerGuides: BuyerGuide[] = [
   "seoTitle": "Custom Squishy Toy Logo Printing & Branding Guide",
   "description": "Compare printed logos, raised or recessed details and branded packaging for PU and TPR squishy toys, with product references and a practical sample checklist.",
   "eyebrow": "CUSTOM SQUISHY BRANDING GUIDE",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "readTime": "7 min read",
   "quickAnswer": "Choose direct printing when the logo needs to stay on the toy after unboxing. Consider a raised or recessed mark when branding is part of an original PU shape. Use a printed box, sleeve or tag when the brand needs more space. These routes can be combined; approve the chosen decoration on the finished toy and its packaging before bulk production.",
   "keywords": [
@@ -1345,14 +1345,14 @@ export const buyerGuides: BuyerGuide[] = [
     {
       "heading": "Direct printing: place the logo on the real shape",
       "paragraphs": [
-        "Start with a side view of the selected toy and mark the proposed logo area. Look for enough space away from seams, narrow edges, facial details and sharply curved areas. Ask for the dimensions of the usable area instead of judging scale from a product photograph. A small logo on a dental-shaped toy and a wide wordmark on a mascot need different layouts.",
-        "The bull reference shows a possible LINHAO logo position on the flank. Its body still has texture and a curved outline, so the final logo size and decoration method need a physical sample review. Check the mark at rest, during a normal squeeze and after the toy returns to its resting shape.",
+        "Start with a view of the surface you plan to print on and mark the proposed logo area. Look for enough space away from seams, narrow edges, facial details and sharply curved areas. Ask for the dimensions of the usable area instead of judging scale from a product photograph. A small logo on a dental-shaped toy and a wide wordmark on a mascot need different layouts.",
+        "The bull reference shows a possible LINHAO logo position on the belly. Its body still has texture and a curved outline, so the final logo size and decoration method need a physical sample review. Check the mark at rest, during a normal squeeze and after the toy returns to its resting shape.",
         "For a requested QR code, provide the exact destination URL and proposed position. Review code size, contrast and clear space, then scan the decorated physical sample before approval. The bull mockup below contains no QR code and does not demonstrate scanning performance."
       ],
       "figure": {
-        "image": "/images/products/custom-bull-mascot-stress-toy/green-bull-linhao-logo-reference.png",
-        "alt": "Green bull mascot with a blue LH mark and white LINHAO TOYS lettering on its side",
-        "caption": "AI-edited LINHAO branding mockup for placement discussion. It illustrates the proposed look, not a completed printing test or customer delivery.",
+        "image": "/images/products/custom-bull-mascot-stress-toy/blue-bull-linhao.png",
+        "alt": "Seated blue bull mascot with white LINHAO lettering on the belly",
+        "caption": "AI-generated LINHAO mascot concept for placement discussion. It illustrates the proposed look, not a completed printing test or customer delivery.",
         "href": "/products/custom-bull-mascot-stress-toy",
         "linkLabel": "Review the bull mascot and prepare a logo brief →"
       }
@@ -1463,7 +1463,7 @@ export const buyerGuides: BuyerGuide[] = [
       "href": "/products/custom-tpr-squishy-brand-inserts"
     }
   ],
-  "editorialNote": "Prepared by LINHAO Toys for buyers planning branded squishy and promotional toy orders. The references below distinguish an AI-edited logo mockup from an actual PU character sample photograph."
+  "editorialNote": "Prepared by LINHAO Toys for buyers planning branded squishy and promotional toy orders. The references below distinguish an AI-generated mascot concept from an actual PU character sample photograph."
 },
 {
   "slug": "custom-pu-squishy-toys-feel-slow-rise-design",

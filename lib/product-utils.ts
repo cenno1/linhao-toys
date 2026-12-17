@@ -274,7 +274,7 @@ const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   "custom-bull-mascot-stress-toy": {
     specifications: [
       { label: "Material", value: "Polyurethane (PU) foam" },
-      { label: "Design reference", value: "Green bull mascot with LINHAO logo artwork in an AI-edited branding mockup; final artwork is approved on the physical sample" },
+      { label: "Design reference", value: "Seated blue bull with a white LINHAO logo on the belly (AI-generated concept); final artwork is approved on the physical sample" },
       { label: "Branding brief", value: "Supply your logo artwork, character reference and marked decoration positions for layout review" },
       { label: "Optional QR destination", value: "For requested QR code printing, supply the exact destination URL you want encoded and the preferred code position for artwork review." },
       { label: "QR print review", value: "Check code size, contrast, clear space and curvature at the proposed position. Verify scanning on the decorated physical sample before production approval." },
@@ -2843,7 +2843,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         question: "Does the product image show a finished customer order?",
-        answer: "No. It is an AI-edited LINHAO branding mockup made from the supplied bull appearance reference, with the original branding replaced. It illustrates company logo placement for review. Confirm the final appearance and decoration on the physical sample; any requested QR printing needs its own artwork and sample scan review."
+        answer: "No. The image is an AI-generated concept of a seated blue bull. It illustrates company logo placement for review. Confirm the final appearance and decoration on the physical sample; any requested QR printing needs its own artwork and sample scan review."
       },
       {
         question: "How long do sampling and production take?",

@@ -250,10 +250,10 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     "name": "Custom Bull Mascot Stress Toy — Logo & QR Code Gifts",
     "category": "PU Mascot Stress Toy / Brand Promotional Gifts",
     "tag": "PU Foam · Custom Logo & QR Code · MOQ 1,000",
-    "note": "Develop a bull mascot stress toy for brand merchandise, event giveaways and corporate gift programs. This PU foam design provides a starting point for reviewing character artwork, body colors and company logo placement. The green bull image is an AI-edited LINHAO branding mockup for logo-placement review, with the original branding replaced. It is a presentation reference, not a customer project record. If you need QR code printing, send your chosen destination URL, logo artwork, preferred code position, target dimensions and quantity for a separate artwork review. Review QR contrast, printed size, clear space and placement on the curved foam surface, then scan the decorated physical sample before approving any QR printing for production. MOQ is 1,000 pieces; confirm the design, color and packing allocation in the quotation. Approve the squeeze feel, finish and final artwork on the sample. Sampling, production and delivery timing are quoted for the agreed specification and destination.",
+    "note": "Develop a bull mascot stress toy for brand merchandise, event giveaways and corporate gift programs. This PU foam design provides a starting point for reviewing character artwork, body colors and company logo placement. The seated blue bull is an AI-generated concept showing a white LINHAO wordmark on the belly. If you need QR code printing, send your chosen destination URL, logo artwork, preferred code position, target dimensions and quantity for a separate artwork review. Review QR contrast, printed size, clear space and placement on the curved foam surface, then scan the decorated physical sample before approving any QR printing for production. MOQ is 1,000 pieces; confirm the design, color and packing allocation in the quotation. Approve the squeeze feel, finish and final artwork on the sample. Sampling, production and delivery timing are quoted for the agreed specification and destination.",
     "seoTitle": "Custom Bull Mascot Stress Toys | Logo & QR Code",
     "seoDescription": "Custom PU bull mascot stress toys with company logo and QR code artwork. MOQ 1,000 pieces. Review URL, print placement and sample scanning, then request a quote.",
-    "alt": "Green bull mascot PU stress toy shown in an AI-edited LINHAO logo branding mockup",
+    "alt": "Seated blue bull stress toy concept with cream horns and a white LINHAO logo on its belly",
     "keywords": [
       "custom bull mascot stress toy",
       "custom bull stress balls",
@@ -267,16 +267,16 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
       "mascot stress toys wholesale"
     ],
     "images": {
-      "hero": "/images/products/custom-bull-mascot-stress-toy/green-bull-linhao-logo-reference.png"
+      "hero": "/images/products/custom-bull-mascot-stress-toy/blue-bull-linhao.png"
     },
     "gallery": [
       {
         "id": "linhao-logo-branding-reference",
-        "src": "/images/products/custom-bull-mascot-stress-toy/green-bull-linhao-logo-reference.png",
-        "label": "AI-edited LINHAO logo branding mockup"
+        "src": "/images/products/custom-bull-mascot-stress-toy/blue-bull-linhao.png",
+        "label": "AI-generated LINHAO mascot concept"
       }
     ],
-    "lastModified": "2026-12-10",
+    "lastModified": "2026-12-17",
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
