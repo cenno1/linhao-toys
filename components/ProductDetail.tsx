@@ -9,7 +9,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import PriorityBuyerGuides from "@/components/PriorityBuyerGuides";
 import PuCustomBuyingGuide from "@/components/PuCustomBuyingGuide";
 import type { Product } from "@/lib/products";
-import { characterSlug, priorityDescriptions } from "@/lib/product-picks";
+import { characterSlug, priorityDescriptions, prioritySlugs } from "@/lib/product-picks";
 import { getRelatedProducts } from "@/lib/related-products";
 import {
   getCustomizationOptions,
@@ -45,6 +45,7 @@ type ProductDetailProps = {
 
 export default function ProductDetail({ product }: ProductDetailProps) {
   const minimum = product.minimumOrderQuantity.toLocaleString("en-US");
+  const featured = prioritySlugs.includes(product.slug);
   const isReadyStock = product.availability === "ready-stock";
   const detailsOnRequest = product.detailsOnRequest === true;
   const gallery = getProductGallery(product);
@@ -64,27 +65,29 @@ export default function ProductDetail({ product }: ProductDetailProps) {
   return (
     <main>
       <Header />
-      <section className="bg-[#f4f7fb] py-10 sm:py-14">
+      <section className={featured ? "bg-[#f4f7fb] py-4" : "bg-[#f4f7fb] py-10 sm:py-14"}>
         <div className="shell">
           <nav className="text-sm font-bold text-slate-500">
             <Link href="/products" className="text-blue-600 hover:underline">
               Products
             </Link>
             <span className="mx-2">/</span>
-            <span className="text-slate-700">{product.name}</span>
+            <span className={featured ? "inline-block max-w-[70%] truncate align-bottom text-slate-700" : "text-slate-700"}>{product.name}</span>
           </nav>
         </div>
       </section>
 
       <section className="bg-[#f4f7fb] pb-16 sm:pb-20">
-        <div className="shell grid gap-12 lg:grid-cols-[1.05fr_.95fr] lg:items-start">
-          <ProductGallery
-            productName={product.name}
-            items={gallery}
-            videoSrc={product.video}
-          />
+        <div className={featured
+          ? "shell grid gap-y-5 lg:grid-cols-[1.05fr_.95fr] lg:items-start lg:gap-x-12"
+          : "shell grid gap-12 lg:grid-cols-[1.05fr_.95fr] lg:items-start"}>
+          {featured && <FactoryOffer product={product} minimum={minimum} />}
+          <div className={featured ? "min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2" : "contents"}>
+            <ProductGallery productName={product.name} items={gallery} videoSrc={product.video} />
+          </div>
 
-          <div>
+          <div className={featured ? "min-w-0 lg:col-start-2" : undefined}>
+            {!featured && <>
             <span className="text-[10px] font-black uppercase tracking-[0.14em] text-blue-600">
               {product.category}
             </span>
@@ -96,7 +99,8 @@ export default function ProductDetail({ product }: ProductDetailProps) {
             <h1 className="mt-4 text-4xl font-black tracking-[-0.04em] text-slate-950 sm:text-5xl">
               {product.name}
             </h1>
-            <p className="mt-5 text-base leading-8 text-slate-600">{product.note}</p>
+            </>}
+            <p className={featured ? "text-base leading-7 text-slate-600" : "mt-5 text-base leading-8 text-slate-600"}>{product.note}</p>
             {product.customMaterial && (
               <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-blue-600">
                 <Link
@@ -121,7 +125,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                 <p className="mt-3 text-sm leading-7 text-slate-700">The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate.</p>
               </div>
             )}
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {!featured && <div className="mt-8 grid gap-4 sm:grid-cols-2">
               <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
                 <p className="text-xs font-black uppercase tracking-[0.14em] text-slate-500">
                   Minimum order (MOQ)
@@ -152,7 +156,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                     : "Sample timing is confirmed for the material, design and sample scope. Bulk production and shipping are planned separately."}
                 </p>
               </div>
-            </div>
+            </div>}
 
             <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <h2 className="text-lg font-black text-slate-950">
@@ -355,7 +359,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
             </p>
           </div>
           <div className="rounded-[2rem] border border-slate-200 bg-[#f8fafc] p-6 shadow-sm sm:p-8">
-            <ProductInquiryForm productName={product.name} stockItem={isReadyStock} />
+            <ProductInquiryForm productName={product.name} stockItem={isReadyStock} showArtwork={featured} />
           </div>
         </div>
       </section>
@@ -363,6 +367,37 @@ export default function ProductDetail({ product }: ProductDetailProps) {
       <Footer />
       <ContactFloat />
     </main>
+  );
+}
+
+function FactoryOffer({ product, minimum }: ProductDetailProps & { minimum: string }) {
+  const benefits = ["Custom Shape & Logo", "OEM / ODM Manufacturing", "Custom Retail Packaging", "Sample Development Available"];
+  return (
+    <div className="min-w-0 lg:col-start-2 lg:row-start-1">
+      <p className="text-xs font-black uppercase tracking-wider text-blue-700">Custom Squishy Toys — Factory Direct</p>
+      <h1 className="mt-2 text-2xl font-black leading-tight tracking-tight text-slate-950 sm:text-4xl">
+        {product.name}
+      </h1>
+      <div className="mt-4 rounded-2xl border border-blue-100 bg-white p-4 shadow-sm sm:p-5">
+        <p className="flex flex-wrap items-baseline gap-x-2">
+          <strong className="text-lg font-black text-blue-700">MOQ from {minimum} pieces</strong>
+          <span className="text-sm text-slate-600">per shape and color</span>
+        </p>
+        <ul className="mt-3 grid gap-x-3 gap-y-1.5 text-sm font-semibold text-slate-700 sm:grid-cols-2">
+          {benefits.map(benefit => (
+            <li key={benefit} className="flex gap-2">
+              <span aria-hidden="true" className="font-black text-blue-600">✓</span>{benefit}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-4 grid grid-cols-2 gap-2">
+          <TrackedLink href="#quote-form" method="quote" location="featured_quote" productName={product.name}
+            className="btn btn-primary min-h-12 text-center hover:brightness-95">Get a Free Quote</TrackedLink>
+          <TrackedLink href="#design-link" method="quote" location="featured_design" productName={product.name}
+            className="btn btn-outline min-h-12 text-center hover:bg-blue-50">Send Your Design</TrackedLink>
+        </div>
+      </div>
+    </div>
   );
 }
 

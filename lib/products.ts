@@ -276,7 +276,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
         "label": "AI-generated LINHAO mascot concept"
       }
     ],
-    "lastModified": "2026-12-19",
+    "lastModified": "2026-12-20",
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -516,7 +516,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
         "label": "Candy-dot cookie cushion"
       }
     ],
-    "lastModified": "2026-12-19",
+    "lastModified": "2026-12-20",
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -1573,7 +1573,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     },
     "video": "/videos/premium-custom-pu-character-figure.mp4",
     "videoUploadDate": "2026-09-19",
-    "lastModified": "2026-12-19",
+    "lastModified": "2026-12-20",
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
