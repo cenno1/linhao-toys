@@ -223,6 +223,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
         </div>
       </section>
 
+      <IndustryBrief slug={product.slug} />
       <PuCustomBuyingGuide slug={product.slug} />
 
       <section className="bg-white py-16 sm:py-20">
@@ -362,5 +363,58 @@ export default function ProductDetail({ product }: ProductDetailProps) {
       <Footer />
       <ContactFloat />
     </main>
+  );
+}
+
+const industryBriefs: Record<string, string[]> = {
+  "custom-bull-mascot-stress-toy": [
+    "Financial promotional gifts",
+    "Where should a logo go on a custom bull stress ball?",
+    "For corporate mascot stress toys, start with the view a visitor sees across a desk. Pick a broad surface facing the visitor. The blue bull is a placement concept. For custom logo animal stress balls, check the mark on a physical sample at actual size.",
+    "Keep a QR code away from seams and tight curves. Scan it after squeezing and releasing the sample. If space is tight, compare a logo on the bull with a code on the box.",
+    "Please quote 1,000 branded stress relievers for a finance conference. Compare logo-only and QR options for delivery to [city] by [date].",
+    "/custom-stress-ball-manufacturer",
+    "Compare logo and custom shape options"
+  ],
+  "custom-jumbo-cookie-squishy-pillow": [
+    "Bakery promotional gifts",
+    "How can a bakery turn its signature cookie into a pillow?",
+    "Send top and side photos of the biscuit. Mark the details customers recognize first, such as an uneven edge or candy dots. For a giant cookie squishy, compare raised toppings with a flatter surface where someone might lean against it.",
+    "Measure the display shelf before choosing a custom food-shaped pillow. For a jumbo food squishy, compare the packed dimensions and freight per piece for two diameters with the same artwork.",
+    "We need 1,000 pieces of custom snack brand merchandise. Please compare [size A] and [size B] and include carton dimensions and freight to [city].",
+    "/slow-rising-squishy-wholesale",
+    "Explore slow-rising retail designs"
+  ],
+  "premium-custom-pu-character-figure": [
+    "Creator merchandise and original IP",
+    "How do you turn artwork into squishy toys?",
+    "Send front and side views of a character you own or have permission to use. Mark features fans recognize in silhouette. For custom mascot figures, a cap brim may need a thicker edge in foam, while small lettering can be a painted detail.",
+    "For custom influencer merchandise, compare eye spacing and hair shape with the drawing at the same scale. Check paint boundaries after squeezing. For private label collectible toys, check that the face is visible through the box window.",
+    "Please quote 1,000 PU figures of one original character, [height] tall. Include tooling, sampling and packaging costs for a [date] launch in [country].",
+    "/custom-pu-squishy-case-studies",
+    "Review PU sample details"
+  ]
+};
+
+function IndustryBrief({ slug }: { slug: string }) {
+  const brief = industryBriefs[slug];
+  if (!brief) return null;
+  const [industry, question, design, sample, example, path, label] = brief;
+  return (
+    <section aria-labelledby="industry-question" className="mx-auto grid max-w-6xl gap-6 px-5 py-12 lg:grid-cols-[3fr_2fr]">
+      <div className="space-y-4 leading-7 text-slate-700">
+        <p className="text-sm font-bold uppercase tracking-wide text-blue-700">{industry}</p>
+        <h2 id="industry-question" className="text-2xl font-black text-slate-950">{question}</h2>
+        <p>{design}</p>
+        <h3 className="font-bold text-slate-950">What to check before approval</h3>
+        <p>{sample}</p>
+        <Link href={path} className="inline-block font-bold text-blue-700 underline">{label}</Link>
+      </div>
+      <aside className="rounded-3xl bg-blue-50 p-6 text-slate-900">
+        <h3 className="text-lg font-bold">Example request for a quote</h3>
+        <p className="my-4 leading-7">{example}</p>
+        <a href="#inquiry" className="inline-block rounded-xl bg-blue-700 px-5 py-3 font-bold text-white">Request a quote for this design</a>
+      </aside>
+    </section>
   );
 }

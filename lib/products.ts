@@ -251,7 +251,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     "category": "PU Mascot Stress Toy / Brand Promotional Gifts",
     "tag": "PU Foam · Custom Logo & QR Code · MOQ 1,000",
     "note": "Develop a bull mascot stress toy for brand merchandise, event giveaways and corporate gift programs. This PU foam design provides a starting point for reviewing character artwork, body colors and company logo placement. The seated blue bull is an AI-generated concept showing a white LINHAO wordmark on the belly. If you need QR code printing, send your chosen destination URL, logo artwork, preferred code position, target dimensions and quantity for a separate artwork review. Review QR contrast, printed size, clear space and placement on the curved foam surface, then scan the decorated physical sample before approving any QR printing for production. MOQ is 1,000 pieces; confirm the design, color and packing allocation in the quotation. Approve the squeeze feel, finish and final artwork on the sample. Sampling, production and delivery timing are quoted for the agreed specification and destination.",
-    "seoTitle": "Custom Bull Mascot Stress Toys | Logo & QR Code",
+    "seoTitle": "Custom Bull Stress Ball | Logo & QR Code Mascot Gifts",
     "seoDescription": "Custom PU bull mascot stress toys with company logo and QR code artwork. MOQ 1,000 pieces. Review URL, print placement and sample scanning, then request a quote.",
     "alt": "Seated blue bull stress toy concept with cream horns and a white LINHAO logo on its belly",
     "keywords": [
@@ -276,7 +276,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
         "label": "AI-generated LINHAO mascot concept"
       }
     ],
-    "lastModified": "2026-12-17",
+    "lastModified": "2026-12-19",
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -495,7 +495,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     "category": "Food Squishy / Novelty Cushions",
     "tag": "Jumbo Size · Slow Rise",
     "note": "Add a jumbo cookie squishy to a bakery-themed gift or novelty cushion range. This slow-rising design has a round, golden-orange biscuit face, raised candy-colored dots and a small smile. Choose a throw-pillow or back-cushion size for your project and send the required diameter and thickness; the photograph is a style reference, not a measured size specification. For wholesale comparison, ask for the same face artwork and packing at each proposed size. We can review colors, squeeze feel and retail packaging before sampling. Our usual factory minimum is 1,000 pieces; confirm the allocation by design and color for your chosen construction. The final material, dimensions, weight and packing are confirmed in the quotation and sample.",
-    "seoTitle": "Jumbo Cookie Squishy Toys | Custom Slow-Rising Pillows",
+    "seoTitle": "Giant Cookie Squishy | Custom Slow-Rising Food Pillow",
     "seoDescription": "Source jumbo cookie squishy toys in a custom pillow format. Compare diameter, thickness, squeeze feel and packed size, then request a wholesale quote.",
     "alt": "Round orange cookie squishy pillow with raised multicolored candy dots, black eyes with white highlights and pink cheeks",
     "keywords": [
@@ -516,7 +516,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
         "label": "Candy-dot cookie cushion"
       }
     ],
-    "lastModified": "2026-12-02",
+    "lastModified": "2026-12-19",
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -1564,7 +1564,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     "category": "Custom PU Character / OEM",
     "tag": "Fine Detail & Paint Finish",
     "note": "Custom PU character squishy figures combine sculpted facial features, crisp clothing lines and detailed painted finishes for buyer-defined character projects. The photographed design combines expressive eyes, cap artwork, a white top, black trousers and silver-tone decorative accents. Customize the character appearance, colors and recovery speed to match your project. View the actual product photo and demonstration video, then send your artwork and requirements for a quotation. MOQ from 1,000 pieces.",
-    "seoTitle": "Custom Character Squishy Manufacturer | PU Figure OEM",
+    "seoTitle": "Custom Character Squishy Toys | PU Mascot Figures",
     "seoDescription": "Custom character squishy manufacturer for original PU figures, sculpted details and painted finishes. Customize recovery speed and packaging. MOQ from 1,000.",
     "alt": "Custom PU character figure with a gray printed cap, expressive eyes, white shirt, black trousers and silver-tone details",
     "keywords": ["custom character squishy manufacturer","custom PU character squishy","custom mascot squishy toys","PU character figure OEM"],
@@ -1573,7 +1573,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     },
     "video": "/videos/premium-custom-pu-character-figure.mp4",
     "videoUploadDate": "2026-09-19",
-    "lastModified": "2026-10-04",
+    "lastModified": "2026-12-19",
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
