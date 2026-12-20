@@ -4,28 +4,28 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import BuyerEvidence from "@/components/BuyerEvidence";
-import { DEFAULT_OG_IMAGE, SITE_URL, absoluteUrl } from "@/lib/seo";
+import Image from "next/image";
+import TrackedLink from "@/components/TrackedLink";
+import { SITE_URL, absoluteUrl } from "@/lib/seo";
+import { factoryPhotos, factoryUpdated, moldingPoster } from "@/lib/factory-tour";
+
+const title = "Inside Our Squishy Toy Factory | Molding & Quality Checks";
+const description = "Watch a ball mold open at LINHAO Toys. See workshop photos and learn what to confirm about custom tooling, approved samples, color quantities and packing.";
+const video = "/videos/ball-molding.mp4";
+const filmTitle = "From mold storage to molded sports balls";
+const filmDescription = "An 18-second workshop film shows stored molds, a row of molding stations, an operator opening a ball mold and batches of sports balls on racks.";
 
 export const metadata: Metadata = {
-  title: "Squishy Toy Factory Process & Quality Controls",
-  description:
-    "Review LINHAO Toys' custom squishy production workflow, approved-sample controls, inspection planning, packing checks and buyer-verifiable documents.",
-  keywords: ["squishy toy factory", "squishy toy manufacturing process", "toy quality control", "custom squishy production", "OEM toy factory"],
+  title,
+  description,
   alternates: { canonical: "/factory" },
   openGraph: {
-    title: "Squishy Toy Factory Process & Quality Controls",
-    description: "Review the development, production-control, packing and evidence path used for custom squishy projects.",
-    url: "/factory",
-    type: "website",
-    images: [{ url: DEFAULT_OG_IMAGE, alt: "LINHAO Toys squishy manufacturing workflow" }],
+    title, description, url: "/factory", type: "website",
+    images: [{ url: moldingPoster, width: 1280, height: 720, alt: "An operator opening a metal ball mold at LINHAO Toys" }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Squishy Toy Factory Process & Quality Controls",
-    description: "Review the development, production-control, packing and evidence path used for custom squishy projects.",
-    images: [DEFAULT_OG_IMAGE],
-  },
+  twitter: { card: "summary_large_image", title, description, images: [moldingPoster] },
 };
+
 
 const stages = [
   ["Brief & Reference", "Identify the current artwork, product specification, quantity split, package and destination market."],
@@ -60,11 +60,24 @@ export default function Page() {
       "@type": "WebPage",
       "@id": `${pageUrl}#webpage`,
       url: pageUrl,
-      name: "Squishy Toy Factory Process & Quality Controls",
-      description: "Buyer-facing explanation of custom squishy production workflow, control points and available evidence.",
+      name: title,
+      description,
       about: { "@id": `${SITE_URL}/#organization` },
       isPartOf: { "@id": `${SITE_URL}/#website` },
-      dateModified: "2026-08-02",
+      dateModified: factoryUpdated,
+      image: [absoluteUrl(moldingPoster), ...factoryPhotos.map(photo => absoluteUrl(photo.src))],
+      video: { "@id": `${pageUrl}#film` },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "@id": `${pageUrl}#film`,
+      name: filmTitle,
+      description: filmDescription,
+      thumbnailUrl: absoluteUrl(moldingPoster),
+      contentUrl: absoluteUrl(video),
+      duration: "PT18S",
+      uploadDate: "2026-12-20",
     },
     {
       "@context": "https://schema.org",
@@ -94,25 +107,73 @@ export default function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <section className="relative overflow-hidden bg-slate-950 py-24 text-white sm:py-28">
-        <div className="absolute right-0 top-0 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
-        <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
-          <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">Factory process</p>
-          <h1 className="mt-5 max-w-5xl text-5xl font-black tracking-[-0.055em] sm:text-6xl">
-            A production-control path buyers can define and verify.
-          </h1>
-          <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-300">
-            Custom toy production is organized around the current brief, approved sample,
-            product-specific checkpoints, retail packing requirements and destination-market needs.
-          </p>
+      <section className="bg-slate-950 py-10 text-white lg:py-16">
+        <div className="shell grid items-center gap-8 lg:grid-cols-[.83fr_1.17fr] lg:gap-12">
+          <div>
+            <p className="text-xs font-black uppercase tracking-[0.2em] text-blue-300">LINHAO Toys · Factory tour</p>
+            <h1 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
+              Inside our squishy toy factory
+            </h1>
+            <p className="mt-5 max-w-xl leading-7 text-slate-200">
+              Watch the mold open around an orange ball. The two halves meet along a seam.
+              If your logo wraps around a curved surface, ask to see where that seam falls on the first sample.
+            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <TrackedLink href="/contact" method="quote" location="factory_tour" className="btn btn-primary">
+                Request a factory quote
+              </TrackedLink>
+              <Link className="text-sm font-bold hover:underline" href="/custom-stress-ball-manufacturer">
+                Custom stress balls →
+              </Link>
+            </div>
+          </div>
+          <figure className="min-w-0">
+            <video
+              controls playsInline preload="none" poster={moldingPoster}
+              width={1280} height={720} aria-label={filmTitle} aria-describedby="tour-caption"
+              className="aspect-video w-full rounded-2xl bg-black"
+            >
+              <source src={video} type="video/mp4" />
+              <track kind="captions" src="/videos/ball-molding.vtt" srcLang="en" label="English" default />
+              <a href={video}>Open the factory video</a>
+            </video>
+            <figcaption id="tour-caption" className="mt-3 flex flex-wrap justify-between gap-2 text-sm text-slate-300">
+              <span>{filmTitle}</span>
+              <span className="font-bold text-blue-200">00:18 · Silent film</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <section className="bg-[#f8fafc] py-24 sm:py-28">
+      <section className="shell py-12 sm:py-16">
+        <p className="text-xs font-black uppercase tracking-[0.18em] text-blue-700">Workshop photos</p>
+        <h2 className="mt-3 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
+          Four questions to ask before a production run
+        </h2>
+        <div className="mt-8 grid gap-x-8 gap-y-10 md:grid-cols-2">
+          {factoryPhotos.map((photo) => (
+            <article key={photo.src}>
+              <Image
+                src={photo.src} alt={photo.alt} width={1536} height={864}
+                sizes="(min-width: 1220px) 574px, (min-width: 768px) 48vw, 100vw"
+                className="aspect-video w-full rounded-2xl object-cover"
+              />
+              <h3 className="mt-5 text-xl font-black tracking-tight text-slate-950 sm:text-2xl">{photo.title}</h3>
+              <p className="mt-2 leading-7 text-slate-600">{photo.text}</p>
+              <Link href={photo.href} className="mt-3 inline-block text-sm font-bold text-blue-700! hover:underline">
+                {photo.label} →
+              </Link>
+            </article>
+          ))}
+        </div>
+      </section>
+
+
+      <section className="bg-[#f8fafc] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <p className="text-xs font-black uppercase tracking-[0.18em] text-blue-600">Production stages</p>
           <h2 className="mt-4 max-w-3xl text-4xl font-black tracking-tight text-slate-950">
-            From approved information to shipment preparation.
+            How are custom squishy toys made?
           </h2>
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {stages.map(([title, text], index) => (
@@ -128,15 +189,15 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-white py-20 sm:py-24">
+      <section className="bg-white py-12 sm:py-16">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-6 lg:grid-cols-[.75fr_1.25fr] lg:px-8">
           <div>
             <p className="text-xs font-black uppercase tracking-[0.18em] text-blue-600">Control points</p>
             <h2 className="mt-4 text-4xl font-black tracking-tight text-slate-950">
-              What professional buyers should align before production.
+              What to put in the order specification
             </h2>
             <p className="mt-5 leading-7 text-slate-600">
-              The exact controls depend on the product. These six areas create a clearer handoff
+              Use these six checks to keep the same requirements in place
               between development, production, inspection and packing.
             </p>
           </div>
@@ -156,10 +217,10 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-[#f8fafc] py-20 sm:py-24">
+      <section className="bg-[#f8fafc] py-12 sm:py-16">
         <div className="mx-auto max-w-4xl px-5 sm:px-6">
           <p className="text-xs font-black uppercase tracking-[0.18em] text-blue-600">Factory FAQ</p>
-          <h2 className="mt-4 text-4xl font-black tracking-tight text-slate-950">Answers about production control.</h2>
+          <h2 className="mt-4 text-4xl font-black tracking-tight text-slate-950">Sample approval and inspection</h2>
           <div className="mt-8 space-y-3">
             {faqs.map(({ question, answer }) => (
               <details key={question} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { factoryPhotos, factoryUpdated, moldingPoster } from "@/lib/factory-tour";
 import { products } from "@/lib/products";
 import { buyerGuides } from "@/lib/guides";
 import {
@@ -41,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact": minimumOrderUpdate,
     "/resources": "2026-12-17",
     "/custom-pu-squishy-case-studies/soft-foam-sampling": "2026-11-08",
+    "/factory": factoryUpdated,
     "/oem": "2026-09-19",
   };
   const staticPaths = [
@@ -116,6 +118,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticPaths.map((path) => ({
       url: absoluteUrl(path || "/"),
       lastModified: reviewedPaths[path] ?? SITE_LAST_MODIFIED,
+      images: path === "/factory"
+        ? [absoluteUrl(moldingPoster), ...factoryPhotos.map(photo => absoluteUrl(photo.src))]
+        : undefined,
       changeFrequency: path === "" ? ("weekly" as const) : ("monthly" as const),
       priority: path === "" ? 1 : 0.8,
       alternates:
