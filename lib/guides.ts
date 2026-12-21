@@ -18,7 +18,8 @@ export type BuyerGuide = {
     demo?: { src: string; poster: string; label: string; caption: string; href: string };
     checklist?: string[];
     sources?: Array<{ label: string; href: string }>;
-    table?: { columns: string[]; rows: string[][] };
+    table?: { columns: string[]; rows: string[][]; numeric?: boolean };
+    quoteFor?: string;
   }>;
   faqs: Array<{ question: string; answer: string }>;
   caseStudy?: { image: string; alt: string; caption: string; href: string; linkLabel?: string };
@@ -1610,102 +1611,91 @@ export const buyerGuides: BuyerGuide[] = [
 },
   {
     slug: "custom-squishy-toy-moq-cost-guide",
-    title: "Custom Squishy Toy MOQ and Cost Drivers: A Buyer’s Guide",
+    title: "How Much Do Custom Squishy Toys Cost at 1,000, 3,000 and 5,000 Pieces?",
+    seoTitle: "Custom Squishy Toy Cost & MOQ for 1,000–5,000 Pieces",
     description:
-      "Understand how mold setup, design count, material effects, printing, packaging and order quantity influence a custom squishy toy quotation.",
-    eyebrow: "QUOTATION PLANNING",
-    updated: "2026-12-16",
-    readTime: "7 min read",
-    quickAnswer: "LINHAO's minimum order is 1,000 pieces. For custom PU squishies, count 1,000 pieces for each shape and color. The current PU mold fee is US$680 and the sample fee is US$360. Sampling takes 12–15 days. The sample fee can be credited against the bulk order. Confirm the final quotation for your design and packaging.",
-    keywords: ["custom squishy toy MOQ", "squishy toy cost", "OEM squishy quotation", "custom toy mold cost", "private label squishy pricing"],
+      "Compare three factory estimates for a 10 cm slow-rising PU squishy in an individual OPP bag. See how a new mold and sample credit affect your first order.",
+    eyebrow: "CUSTOM PU PRICING",
+    updated: "2026-12-21",
+    readTime: "4 min read",
+    quickAnswer: "For one 10 cm slow-rising PU design in one color, LINHAO estimates US$1.60 each at 1,000 pieces, US$1.35 at 3,000 and US$1.25 at 5,000. Each toy comes in its own OPP bag. Mold, sample and freight charges are separate. Use these figures for budgeting only. Your final price depends on your project quotation.",
+    keywords: ["custom squishy toy cost", "custom squishy toy MOQ", "PU squishy price per piece", "custom squishy mold fee", "slow-rising squishy bulk pricing"],
     sections: [
       {
-        heading: "LINHAO custom PU MOQ, mold fee and sample policy",
+        heading: "Estimated product cost for a 10 cm PU squishy",
         paragraphs: [
-          "The sampling schedule was updated to 12–15 days based on the manufacturer’s latest confirmed terms. Development fees remain subject to the project quotation. Use it to prepare a sourcing budget, then confirm the exact shape, dimensions, design count, decoration and packaging in your quotation.",
-          "The mold fee and sample fee are separate from the finished-toy unit price. Typical custom PU bulk production takes 25–30 days after sample approval, as confirmed on September 5, 2026. Shipping time, freight, product-specific testing and the final order schedule are confirmed separately. The 12–15-day sampling period should not be treated as an order-to-delivery promise.",
+          "We kept the size, shape, color and individual OPP bag the same across all three quantities. The figures below cover the packed toys only. All amounts are in US dollars.",
+        ],
+        table: {
+          numeric: true,
+          columns: ["Pieces", "Per toy", "Goods total"],
+          rows: [
+            ["1,000", "$1.60", "$1,600"],
+            ["3,000", "$1.35", "$4,050"],
+            ["5,000", "$1.25", "$6,250"],
+          ],
+        },
+      },
+      {
+        heading: "What to budget for a first order with a new mold",
+        paragraphs: [
+          "For this example, allow $680 for one new mold and $360 for sampling. For 1,000 pieces, add $680 and $360 to the $1,600 product cost for a total of $2,640 before freight. If LINHAO credits the full $360 sample fee toward the bulk order, the net cost falls to $2,280, or $2.28 per toy.",
+          "Both columns include the mold and exclude freight. Each total includes any mold or sample fees you have already paid. Confirm the sample credit in your written quotation.",
+        ],
+        table: {
+          numeric: true,
+          columns: ["Pieces", "Before credit", "After full credit"],
+          rows: [
+            ["1,000", "$2,640", "$2,280"],
+            ["3,000", "$5,090", "$4,730"],
+            ["5,000", "$7,290", "$6,930"],
+          ],
+        },
+        quoteFor: "a custom slow-rising PU squishy",
+      },
+      {
+        heading: "When does a larger order make sense?",
+        paragraphs: [
+          "Going from 3,000 to 5,000 pieces lowers the price by $0.10 per toy, but it takes $2,200 more in product spending. If your launch needs 3,000 pieces, check whether you expect to sell or distribute the extra 2,000 before committing to the larger run.",
+          "The same $680 mold adds $0.68 per toy at 1,000 pieces and about $0.14 at 5,000. If a suitable mold already exists, ask which setup or printing fees apply to your logo. For a repeat order, confirm whether the factory can reuse the approved mold.",
+        ],
+      },
+      {
+        heading: "How many pieces do you need per color?",
+        paragraphs: [
+          "LINHAO’s custom PU minimum is 1,000 pieces per shape and color. A single shape in two colors starts at 2,000 pieces. For 3,000 pieces split evenly across three colors, each color meets the minimum. Ask for a separate estimate because the $1.35 example assumes a single color.",
+          "For ready-stock wholesale orders, the minimum is 1,000 pieces. Ask which styles and colors can share an order. Printed boxes and display trays can have their own minimums.",
+        ],
+      },
+      {
+        heading: "How to compare two factory quotes",
+        paragraphs: [
+          "A quote for a 10 cm toy in a printed box can look expensive next to the same toy in an OPP bag. Ask each supplier to price the bag first and list the box upgrade separately. Get carton dimensions, pieces per carton and gross weight for each option so you can compare freight to the same destination.",
+          "Send the same brief to each factory and ask for a breakdown of the following items.",
         ],
         checklist: [
-          "Custom PU orders start at 1,000 pieces per shape and color",
-          "Current mold fee: US$680",
-          "Current sample fee: US$360",
-          "Stated custom PU sampling time: 12–15 days",
-          "Typical custom PU bulk production: 25–30 days after sample approval",
-          "Sample fee can be credited against the bulk order",
-          "Final quotation: confirm design, size, decoration and packaging",
-        ],
-      },
-      {
-        heading: "Choose the quotation route before comparing MOQ",
-        paragraphs: [
-          "For ready-stock products, request the current quantity per SKU, color mix, carton quantity and dispatch timing. The minimum is 1,000 pieces. Confirm the allocation for each style and any options for mixing colors. The custom PU development fees above apply to new designs.",
-          "For an existing shape with your logo or packaging, identify what is changing: the toy, decoration, label, retail box or all of them. Ask which setup steps are required instead of assuming that every private-label order needs a new mold.",
-          "For a new custom PU shape, send the artwork, dimensions, target squeeze feel and quantity per design. Use the custom-PU figures above as planning guidance and confirm how the requested design and packout affect the final quote.",
-        ],
-      },
-      {
-        heading: "MOQ is a production-planning result",
-        paragraphs: [
-          "At LINHAO, start with a minimum of 1,000 pieces. For custom PU, count each shape and color separately. For styles that allow mixed colors, state the quantities for each color in your request. Check printed packaging minimums separately.",
-          "A standard product with a custom label can usually be planned differently from a completely new shape with several colors and a printed retail box. Buyers should therefore compare quotations with the same specification rather than comparing MOQ in isolation.",
-        ],
-      },
-      {
-        heading: "Separate one-time development from unit cost",
-        paragraphs: [
-          "Ask the quotation to distinguish development or mold costs from the bulk unit price when applicable. This makes it easier to understand which costs may not repeat on a reorder using the same approved design.",
-        ],
-        checklist: [
-          "New shape, mold or structural development",
-          "Artwork preparation and sample revisions",
-          "Color, glitter, transparency or special surface effects",
-          "Number of print positions and colors",
-          "Individual packaging and printed inserts",
-          "Testing requested for the product and destination market",
-        ],
-      },
-      {
-        heading: "Design count changes the production plan",
-        paragraphs: [
-          "For a single-color PU order of 6,000 toys, compare one design at 6,000 pieces with six designs at 1,000 pieces each. Each change in artwork, mold or packaging can add setup and inspection work.",
-          "For a collection, state both total quantity and quantity per design. If you are flexible, ask the manufacturer to propose a practical assortment that reduces unnecessary setup.",
-        ],
-      },
-      {
-        heading: "Packaging can have its own minimum",
-        paragraphs: [
-          "Custom printed bags, boxes and display trays may have supplier minimums that differ from the toy. A standard bag or box with a branded label or insert may be a more practical launch option for a smaller market test.",
-        ],
-      },
-      {
-        heading: "Request comparable quotation tiers",
-        paragraphs: [
-          "Provide one confirmed specification and ask for two or three realistic quantity tiers. Include the destination country and clarify whether freight, testing, retail preparation or marketplace labeling should be quoted separately.",
-        ],
-        checklist: [
-          "Product drawing or reference and target dimensions",
-          "Quantity per design and total quantity",
-          "Material feel, recovery and visual effects",
-          "Logo, printing and artwork requirements",
-          "Packaging format and barcode requirements",
-          "Destination market and requested delivery timing",
+          "Shape, dimensions and artwork reference",
+          "Quantity for each design and color",
+          "Softness, rebound speed and finish",
+          "Logo colors, print positions and packaging",
+          "Mold fee, sample fee and credit terms",
+          "Testing, delivery country, freight and target date",
         ],
       },
     ],
     faqs: [
-      { question: "How much are the mold and sample fees for a custom PU squishy?", answer: "The current custom PU mold fee is US$680 and the sample fee is US$360. The sample fee can be credited against the bulk order. Confirm the final quotation for your specification; these fees are not the finished-toy unit price." },
-      { question: "Does the 12–15-day sampling time include bulk production and delivery?", answer: "No. The stated 12–15 days is custom PU sampling time. Typical custom PU bulk production takes another 25–30 days after sample approval. Confirm inspection, packing, freight and the final schedule for the approved product and order." },
-      { question: "What is a typical MOQ for custom squishy toys?", answer: "LINHAO's minimum order is 1,000 pieces. For custom PU, the minimum applies to each shape and color. Confirm the split for other materials and check any separate packaging minimums." },
-      { question: "Does each color or character count toward MOQ separately?", answer: "For custom PU, yes. Two colors of one shape require at least 2,000 pieces, with 1,000 in each color. For other products, check whether the selected style allows mixed colors." },
-      { question: "Can packaging have a different MOQ from the toy?", answer: "Yes. Printed bags, boxes and display trays may have supplier minimums of their own, so packaging should be planned together with the product." },
+      { question: "How much do 1,000 custom squishy toys cost?", answer: "For the 10 cm slow-rising PU example with one OPP bag per toy, 1,000 pieces cost an estimated US$1,600 for goods alone. With one US$680 mold and US$360 sample, budget US$2,640 before freight, or US$2,280 with a full sample credit. Confirm the final price and credit in your quotation." },
+      { question: "Can the sample fee be deducted from my order?", answer: "LINHAO can credit the sample fee toward the bulk order. Confirm the amount and conditions in writing. If you pay $360 for the sample and receive a $360 credit, count that fee once and subtract the credit once." },
+      { question: "Does the $1.25 estimate apply to every squishy?", answer: "It applies only to the 5,000-piece example for one standard 10 cm PU design in one color, individually packed in OPP bags. Changes in size, sculpted details, printing, material or packaging require a fresh quote." },
+      { question: "How long do sampling and bulk production take?", answer: "Allow 12–15 days for a custom PU sample and typically 25–30 days for production after sample approval. Plan separately for sample delivery, revisions, approval and shipping. Confirm the schedule for your project." },
     ],
     relatedLinks: [
-      { label: "Review custom PU manufacturing, MOQ and sample fees", href: "/custom-pu-squishy-manufacturer" },
+      { label: "Review custom PU manufacturing and sampling", href: "/custom-pu-squishy-manufacturer" },
       { label: "Compare ready-stock wholesale squishy toys", href: "/wholesale-squishy-toys" },
       { label: "Plan sampling, production and shipment separately", href: "/resources/custom-toy-production-lead-time-guide" },
       { label: "Prepare a custom squishy manufacturing brief", href: "/resources/how-to-prepare-custom-squishy-toy-brief" },
-      { label: "Compare real product directions", href: "/products" },
-      { label: "Request quantity-based quotation options", href: "/contact" },
+      { label: "Compare product shapes and sizes", href: "/products" },
+      { label: "Request a quote for your quantities", href: "/contact#contact-inquiry" },
     ],
   },
   {

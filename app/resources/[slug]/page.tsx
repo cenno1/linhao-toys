@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
+import TrackedLink from "@/components/TrackedLink";
+import { buildWhatsAppUrl } from "@/lib/product-utils";
 import { buyerGuides, getBuyerGuide } from "@/lib/guides";
 import { DEFAULT_OG_IMAGE, SITE_NAME, absoluteUrl } from "@/lib/seo";
 
@@ -197,7 +199,9 @@ export default async function GuidePage({ params }: Props) {
                 )}
                 {section.table && (
                   <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200" role="region" aria-label={`${section.heading}: comparison table`} tabIndex={0}>
-                    <table className="w-full min-w-[620px] border-collapse text-left text-sm leading-6">
+                    <table className={section.table.numeric
+                      ? "w-full table-fixed border-collapse text-right text-sm tabular-nums leading-5 [&_th]:p-2 [&_td]:p-2 sm:[&_th]:p-4 sm:[&_td]:p-4 [&_tr>*:first-child]:text-left [&_td:last-child]:font-bold [&_td:last-child]:text-blue-800"
+                      : "w-full min-w-[620px] border-collapse text-left text-sm leading-6"}>
                       <caption className="sr-only">{section.heading}</caption>
                       <thead className="bg-slate-100 text-slate-950">
                         <tr>{section.table.columns.map((column) => <th key={column} scope="col" className="p-4 font-bold">{column}</th>)}</tr>
@@ -212,6 +216,23 @@ export default async function GuidePage({ params }: Props) {
                         ))}
                       </tbody>
                     </table>
+                  </div>
+                )}
+                {section.quoteFor && (
+                  <div className="mt-6 rounded-2xl bg-slate-950 p-5 text-white sm:p-7">
+                    <h3 className="text-xl font-bold">Get a quote for your design</h3>
+                    <p className="mt-2 text-sm leading-6 text-slate-200">
+                      Send your dimensions, quantity per color and delivery country. Ask for separate prices for packaging, tooling and freight.
+                    </p>
+                    <div className="mt-5 flex flex-wrap gap-3">
+                      <TrackedLink href="/contact#contact-inquiry" method="quote" location="guide_estimate" productName={section.quoteFor} className="btn btn-white">
+                        Request a quote
+                      </TrackedLink>
+                      <TrackedLink href={buildWhatsAppUrl(section.quoteFor)} method="whatsapp" location="guide_estimate" productName={section.quoteFor}
+                        target="_blank" rel="noopener noreferrer" className="btn border border-white/40 text-white">
+                        Ask on WhatsApp
+                      </TrackedLink>
+                    </div>
                   </div>
                 )}
                 {section.checklist && (
