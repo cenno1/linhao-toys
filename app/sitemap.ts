@@ -40,10 +40,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/trending-squishy-toys": minimumOrderUpdate,
     "/products": "2026-12-17",
     "/contact": minimumOrderUpdate,
-    "/resources": "2026-12-17",
+    "/resources": "2026-12-21",
     "/custom-pu-squishy-case-studies/soft-foam-sampling": "2026-11-08",
     "/factory": factoryUpdated,
-    "/oem": "2026-09-19",
+    "/oem": "2026-12-21",
   };
   const staticPaths = [
     "",
@@ -140,6 +140,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
                 }
               : undefined,
     })),
+    {
+      url: absoluteUrl("/case-studies/ultra-soft-slow-rebound-squishy"),
+      lastModified: "2026-12-21",
+      images: ["concept", "drawing", "in-hand", "sequence"].map(name =>
+        absoluteUrl(`/images/cases/slow-rebound/${name}.webp`),
+      ),
+    },
     ...localizedMarketPages,
     ...products.map((product) => {
       const hasLocalizedVersion = localizedProductSlugs.some(

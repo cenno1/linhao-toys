@@ -79,6 +79,12 @@ export default function ResourcesPage() {
       </section>
       <section className="bg-[#f8fafc] py-20 sm:py-24">
         <div className="mx-auto grid max-w-7xl gap-6 px-5 sm:px-6 md:grid-cols-2 lg:px-8">
+          <article className="rounded-[2rem] bg-blue-950 p-8 text-white">
+            <p className="text-xs font-black uppercase tracking-widest text-blue-200">Case study · 30-second video</p>
+            <h2 className="mt-4 text-3xl font-black tracking-tight">From a design concept to an ultra-soft squishy</h2>
+            <p className="mt-4 leading-7 text-blue-100">Compare the concept and 3D drawing with a slow-rebound sample. Watch the hand release and see how the lower curve recovers at normal speed.</p>
+            <Link href="/case-studies/ultra-soft-slow-rebound-squishy" className="btn btn-white mt-6">Watch the sample demonstration →</Link>
+          </article>
           {sortedGuides.map((guide) => (
             <article key={guide.slug} className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm">
               <p className="text-xs font-black uppercase tracking-[0.18em] text-blue-600">{guide.eyebrow}</p>

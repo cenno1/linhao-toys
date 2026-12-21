@@ -107,6 +107,7 @@ export default function Page() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/contact" className="btn btn-primary">Send a project brief</Link>
             <Link href="/custom-pu-squishy-case-studies" className="btn border border-white/30 text-white">See real custom PU cases</Link>
+            <Link href="/case-studies/ultra-soft-slow-rebound-squishy" className="btn border border-white/30 text-white">Watch an ultra-slow rebound sample</Link>
             <Link href="/resources/how-to-prepare-custom-squishy-toy-brief" className="btn border border-white/30 text-white">Use the brief checklist</Link>
           </div>
         </div>
