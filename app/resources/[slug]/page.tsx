@@ -169,9 +169,14 @@ export default async function GuidePage({ params }: Props) {
                         controls playsInline muted preload="none"
                         poster={section.demo.poster}
                         aria-label={section.demo.label}
-                        className="mx-auto mt-5 aspect-[9/16] w-full max-w-xs rounded-xl"
+                        className={section.demo.square
+                          ? "mx-auto mt-5 aspect-square w-full max-w-sm rounded-xl"
+                          : "mx-auto mt-5 aspect-[9/16] w-full max-w-xs rounded-xl"}
                       >
                         <source src={section.demo.src} type="video/mp4" />
+                        {section.demo.captions && (
+                          <track kind="captions" src={section.demo.captions} srcLang="en" label="English" default />
+                        )}
                       </video>
                     </details>
                     <Link href={section.demo.href} className="mt-3 inline-block text-sm font-bold text-blue-700 underline">Read the original sample brief →</Link>
@@ -198,10 +203,12 @@ export default async function GuidePage({ params }: Props) {
                   </div>
                 )}
                 {section.table && (
-                  <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200" role="region" aria-label={`${section.heading}: comparison table`} tabIndex={0}>
+                  <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200" role="region" aria-label={`${section.heading}: comparison table`} tabIndex={section.table.stackOnMobile ? undefined : 0}>
                     <table className={section.table.numeric
                       ? "w-full table-fixed border-collapse text-right text-sm tabular-nums leading-5 [&_th]:p-2 [&_td]:p-2 sm:[&_th]:p-4 sm:[&_td]:p-4 [&_tr>*:first-child]:text-left [&_td:last-child]:font-bold [&_td:last-child]:text-blue-800"
-                      : "w-full min-w-[620px] border-collapse text-left text-sm leading-6"}>
+                      : section.table.stackOnMobile
+                        ? "w-full border-collapse text-left text-sm leading-6 max-sm:block max-sm:[&_thead]:sr-only max-sm:[&_tbody]:block max-sm:[&_tr]:block max-sm:[&_tbody_th]:block max-sm:[&_tbody_th]:bg-slate-100 max-sm:[&_td]:block max-sm:[&_td+td]:pt-0"
+                        : "w-full min-w-[620px] border-collapse text-left text-sm leading-6"}>
                       <caption className="sr-only">{section.heading}</caption>
                       <thead className="bg-slate-100 text-slate-950">
                         <tr>{section.table.columns.map((column) => <th key={column} scope="col" className="p-4 font-bold">{column}</th>)}</tr>
@@ -211,7 +218,12 @@ export default async function GuidePage({ params }: Props) {
                           <tr key={row[0]} className="border-t border-slate-200">
                             {row.map((cell, index) => index === 0
                               ? <th key={index} scope="row" className="p-4 align-top font-bold">{cell}</th>
-                              : <td key={index} className="p-4 align-top">{cell}</td>)}
+                              : <td key={index} className="p-4 align-top">
+                                  {section.table?.stackOnMobile && (
+                                    <span aria-hidden="true" className="mb-1 block font-bold text-blue-800 sm:hidden">{section.table.columns[index]}</span>
+                                  )}
+                                  {cell}
+                                </td>)}
                           </tr>
                         ))}
                       </tbody>

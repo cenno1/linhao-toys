@@ -40,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/trending-squishy-toys": minimumOrderUpdate,
     "/products": "2026-12-17",
     "/contact": minimumOrderUpdate,
-    "/resources": "2026-12-21",
+    "/resources": "2026-12-24",
     "/custom-pu-squishy-case-studies/soft-foam-sampling": "2026-11-08",
     "/factory": factoryUpdated,
     "/oem": "2026-12-21",

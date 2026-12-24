@@ -15,10 +15,10 @@ export type BuyerGuide = {
     paragraphs: string[];
     figure?: { image: string; alt: string; caption: string; href: string; linkLabel: string };
     comparison?: { image: string; alt: string; label: string; caption: string; href?: string }[];
-    demo?: { src: string; poster: string; label: string; caption: string; href: string };
+    demo?: { src: string; poster: string; captions?: string; square?: boolean; label: string; caption: string; href: string };
     checklist?: string[];
     sources?: Array<{ label: string; href: string }>;
-    table?: { columns: string[]; rows: string[][]; numeric?: boolean };
+    table?: { columns: string[]; rows: string[][]; numeric?: boolean; stackOnMobile?: boolean };
     quoteFor?: string;
   }>;
   faqs: Array<{ question: string; answer: string }>;
@@ -2656,115 +2656,166 @@ export const buyerGuides: BuyerGuide[] = [
   },
   {
   "slug": "squishy-toy-durability-testing-quality-control-guide",
-  "title": "How Long Do Squishy Toys Last? Durability and Quality-Control Guide",
-  "seoTitle": "How Long Do Squishy Toys Last? Durability Guide",
-  "description": "Learn what controls squishy toy lifespan and how buyers evaluate PU foam, TPR, gel and filled squeeze toys for tears, leakage, recovery and surface wear.",
+  "title": "How Long Do Squishy Toys Last? Foam, Gel and Plush Compared",
+  "seoTitle": "How Long Do Squishies Last? Foam vs Gel vs Plush",
+  "description": "Compare PU foam, solid TPR, gel-filled and plush squishies. See where wear starts, watch a real sample recover and plan a repeatable squeeze test.",
   "eyebrow": "DURABILITY PLANNING",
-  "updated": "2026-10-18",
-  "readTime": "11 min read",
-  "quickAnswer": "There is no single lifespan for every squishy toy. How long it lasts depends on material, wall thickness, seams or plugs, shape geometry, squeeze frequency, storage, surface finish and production consistency. Buyers should define the likely failure modes and compare samples with one repeatable durability protocol.",
+  "updated": "2026-12-24",
+  "readTime": "6 min read",
+  "quickAnswer": "There is no fixed lifespan for a squishy toy. A foam toy can still rise after the paint starts to wear. A filled toy can feel fine until a seal leaks. A plush cover can open while the core still springs back. To compare durability, agree on how the toy will be used and which changes would make you reject it.",
   "keywords": [
     "how long do squishy toys last",
     "squishy toy durability guide",
     "rubber squeeze toy durability",
     "squishy toy durability test",
     "stress ball leak testing",
-    "squishy toy quality control"
+    "squishy toy quality control",
+    "how long do squishies last",
+    "foam vs gel vs plush squishies",
+    "plush squishy durability"
   ],
   "sections": [
     {
-      "heading": "How long do squishy toys last?",
+      "heading": "Which lasts longer, a foam, gel or plush squishy?",
       "paragraphs": [
-        "A useful answer starts with the construction. A painted slow-rising PU foam toy, a solid TPR squeeze toy, a gel-filled ball and a sealed liquid toy have different wear patterns, so one calendar-life or squeeze-cycle claim cannot describe all of them accurately.",
-        "Frequent hard stretching, fingernails, heat, direct sunlight, dust, oils and unsuitable packaging can shorten service life. A well-designed product used as intended may remain functional much longer than a fragile shape or poorly sealed product, but no responsible supplier should promise that a squeeze toy will last forever."
+        "For a desk toy that gets pressed in the same place every day, compare how the surface and shape hold up there. For a bag charm, the hanging loop may matter more than the squeeze count. Start with the part the user actually touches or pulls.",
+        "Gel describes the filling. TPR describes a material that can form a solid body or the outer skin around a filling. A plush toy can have slow-rising foam inside. Ask for the outer material, the core and the closure before comparing two quotes."
+      ],
+      "table": {
+        "stackOnMobile": true,
+        "columns": [
+          "Construction",
+          "Where to look for wear",
+          "What to compare after use"
+        ],
+        "rows": [
+          [
+            "Slow-rising PU foam",
+            "Deep folds, narrow details and painted edges.",
+            "Check for a new split, loss of print or a dent that remains after the agreed rest period."
+          ],
+          [
+            "Solid TPR",
+            "Thin joints, tails and changes in thickness.",
+            "Look for small tears and compare the relaxed shape with an unused sample."
+          ],
+          [
+            "Gel-filled squeeze toy",
+            "The skin, fill opening and any plug or bonded seam.",
+            "Inspect for seal movement, wetness or a split. Stop handling a leaking sample and isolate it."
+          ],
+          [
+            "Plush over foam",
+            "Stitching, trim, attachment points and the core under the fabric.",
+            "Check whether a seam opens, the cover shifts or the foam stays compressed. Record each separately."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Where would you check a skate or a plush character?",
+      "paragraphs": [
+        "On the skate, a thumb can press the side of the boot many times without touching the narrow supports above the blue base. A review of the side panel alone misses those supports. Ask for a second view of the base after the same handling sequence.",
+        "On the green character, follow the edge of the fabric around the face. If a gap appears there, record it even if the foam returns to its original height. Record a change in the core’s recovery separately so the factory knows which part needs attention."
+      ],
+      "comparison": [
+        {
+          "image": "/images/products/custom-pu-ice-skate-squishy/hero.webp",
+          "alt": "Mint ice skate with yellow laces, an orange sun and a pale blue base",
+          "href": "/products/custom-pu-ice-skate-squishy",
+          "label": "PU ice skate design",
+          "caption": "Mark the side print and the junctions above the base on the drawing. Ask for matching views of the physical sample."
+        },
+        {
+          "image": "/images/products/custom-plush-slow-rise-pu-foam-squishy/green-character.webp",
+          "alt": "Green character with a fuzzy hood around the face and a yellow crown",
+          "href": "/products/custom-plush-slow-rise-pu-foam-squishy",
+          "label": "Plush character with a PU core",
+          "caption": "Check the edge of the hood and the crown attachment. Then check whether the cover sits evenly after release."
+        }
+      ]
+    },
+    {
+      "heading": "Is a slow rebound a permanent dent?",
+      "paragraphs": [
+        "Watch the lower curve of the pale blue sample. The hand opens at about four seconds and the lower end stays folded for a moment. Later in the clip the curve fills out. A photo taken just after release would miss that change.",
+        "For a fair comparison, photograph each sample from the same side at the same interval after release. Compare this with its starting outline and with an unused sample. If one returns more slowly, repeat the observation after the agreed rest period before classifying the change."
+      ],
+      "demo": {
+        "src": "/videos/slow-rebound-hand-release.mp4",
+        "poster": "/images/cases/slow-rebound/in-hand.webp",
+        "captions": "/videos/slow-rebound-hand-release.vtt",
+        "square": true,
+        "label": "Watch the 30-second hand release",
+        "caption": "Original-speed footage from an anonymized LINHAO sample project. The hand pressure varies and the clip covers one squeeze. Use it to choose a camera angle and a feature to follow.",
+        "href": "/case-studies/ultra-soft-slow-rebound-squishy"
+      }
+    },
+    {
+      "heading": "How to run a repeatable squishy durability test",
+      "paragraphs": [
+        "Label the units by design, revision and lot. Keep one untouched reference and use separate samples for repeated squeezing and for the shipping pack. This helps you tell a dent from the box apart from one that develops during handling.",
+        "Agree on the contact point, compression depth, hold time, release interval, room conditions and inspection schedule before testing. Set the cycle count with the buyer for the intended use. Keep each unit’s results separate and stop the check if the skin tears, a seam opens or filling escapes.",
+        "For example, a buyer reviewing a printed skate could ask for the following record. Fill in the blanks with observations from the actual test. Keep the same fields for the next revision."
       ],
       "checklist": [
-        "Material and finished construction",
-        "Wall thickness, corners and thin projections",
-        "Seams, plugs, necks and attachments",
-        "Coating, print and sticky surface behavior",
-        "Squeeze frequency and stretching behavior",
-        "Storage temperature, sunlight and packaging"
+        "Sample ID ___  /  lot ___  /  units tested ___",
+        "Boot height before pressing ___ mm  /  room temperature ___ °C",
+        "Side panel pressed to ___ mm for ___ seconds per cycle",
+        "Time between presses ___ seconds  /  completed cycles ___",
+        "Height ___ mm after ___ seconds of rest  /  photo reference ___",
+        "First change, location and cycle ___  /  decision and reviewer ___"
       ]
     },
     {
-      "heading": "Start with the construction-specific failure modes",
+      "heading": "What counts as a failed sample?",
       "paragraphs": [
-        "A slow-rising foam shape, a filled stress ball and a sticky gel-style squishy do not fail in the same way. Foam may tear at thin projections or printed surfaces, while a filled construction may be more sensitive at a plug, seam or neck. A useful test plan follows the actual design rather than applying one generic squeeze claim.",
-        "List the failures that would make the product unacceptable: leakage, skin rupture, permanent deformation, poor recovery, delamination, print loss, surface transfer, attachment failure or package damage. This list becomes the basis for sample review and inspection."
-      ]
-    },
-    {
-      "heading": "Translate recurring user complaints into sourcing checks",
-      "paragraphs": [
-        "Recent Reddit discussions repeatedly mention filled squishies breaking early, foam shapes tearing, surfaces becoming sticky or dusty, and uncertainty about product quality when buying online. These comments are anecdotal rather than a measured defect rate, but they are useful for identifying the failure modes a buyer should ask a supplier to control.",
-        "Turn each concern into an observable sample check. Ask where a filled construction is sealed, which areas are thinnest, how the coating behaves after repeated handling, and what packaging prevents compression or surface transfer. A supplier answer should point to the exact construction and inspection method rather than rely on a general claim that the toy is durable."
-      ],
-      "checklist": [
-        "Leakage or plug movement after repeated compression",
-        "Tears at corners, thin features and printed areas",
-        "Surface residue, tack change and dust pickup",
-        "Permanent dents or incomplete recovery",
-        "Attachment, seam and package condition",
-        "Batch traceability for complaint investigation"
-      ]
-    },
-    {
-      "heading": "Design out fragile geometry before tooling",
-      "paragraphs": [
-        "Very thin ears, tails, straps, corners and abrupt thickness changes can concentrate stress. Review the concept at the intended size and material, then thicken, round or reposition vulnerable details where the visual design allows.",
-        "For keychains and attached accessories, test the connection separately from the squeeze body. The product may survive compression while a loop, chain, eyelet or glued component fails under pulling or repeated movement."
-      ]
-    },
-    {
-      "heading": "Create a repeatable sample durability protocol",
-      "paragraphs": [
-        "Record how the sample is compressed, stretched or squeezed, how often it is checked, the environmental condition and what counts as a failure. The number of cycles should come from the product risk, intended use and buyer requirement rather than an unsupported universal target.",
-        "Photograph the sample before and after the check. Record recovery time, visible damage, leakage, tack change, color transfer and print condition so revisions can be compared consistently."
-      ],
-      "checklist": [
-        "Initial dimensions, weight and appearance",
-        "Compression or squeeze method and frequency",
-        "Recovery after a defined rest period",
-        "Inspection of seals, plugs, corners and thin features",
-        "Print, coating and surface condition",
-        "Attachment and package condition"
-      ]
-    },
-    {
-      "heading": "Add care and storage instructions to reduce avoidable damage",
-      "paragraphs": [
-        "Care guidance should match the approved material and surface. Buyers may need instructions about excessive stretching, sharp objects, cleaning method, direct sunlight, high temperature, dust and contact with inks or packaging materials that can transfer to a tacky surface.",
-        "Test the packed unit after realistic storage and shipment conditions. A product can pass an unpackaged squeeze check but still develop print transfer, deformation, tack change or surface marks inside an unsuitable bag or insert."
-      ]
-    },
-    {
-      "heading": "Connect production inspection to the approved sample",
-      "paragraphs": [
-        "A durability result on one development sample does not control mass production by itself. Define incoming-material checks, first-piece confirmation, in-process observations and final sampling against a dated approved reference.",
-        "Critical construction points should be visible on the inspection checklist. When a process or material changes, decide whether the durability check must be repeated before the new revision is released."
-      ]
-    },
-    {
-      "heading": "Use complaints to improve the next production run",
-      "paragraphs": [
-        "Ask for photos, batch information, use conditions and the location of any tear or leak. Grouping failures by design area and lot can reveal whether the issue is random damage, a geometry weakness, a seal problem, material variation or unsuitable instructions.",
-        "Keep retained samples and revision records long enough to support a useful comparison. Do not promise that a squeeze toy will last forever; state the intended use accurately and improve the controllable failure risks."
-      ]
-    },
-    {
-      "heading": "A PU quality record should separate foam, decoration and recovery",
-      "paragraphs": [
+        "Write the acceptance criteria before ordering. A leak, a detached part or an open seam calls for a stop and review. For appearance and recovery, agree on a reference photo, the visible print area, the inspection distance and the recovery tolerance. A passing squeeze check alone cannot establish toy safety or a calendar lifespan.",
         "For a molded PU foam design, record body tears and thin-detail damage separately from face-print wear, coating cracks, transfer and incomplete recovery. A worn face and a torn body are different observations and may require different design or process changes.",
-        "Photograph the same locations before and after agreed repeated compression. Record the sample revision, number of samples, actual cycle count, compression method, inspection intervals and observed damage. Include the base, corners and fine details, then repeat the agreed recovery check. This is a proposed approval record, not a claim that LINHAO has already achieved a particular cycle count.",
-        "Do not translate a short squeeze demonstration into months of life or describe an ultra-soft version as tear-proof. The intended handling, final shape and measured results must support the wording. Keep a labeled approved reference for comparison with production."
+        "For keychains and attached accessories, test the connection separately from the squeeze body. The product may survive compression while a loop, chain, eyelet or glued component fails under pulling or repeated movement.",
+        "If a review mentions a tear or leak, ask where it happened, how the toy was handled and which lot it came from. A few online comments can suggest inspection points. You need the number of units examined and the number affected to calculate a defect rate."
       ]
+    },
+    {
+      "heading": "Did the damage start inside the package?",
+      "paragraphs": [
+        "Open a packed sample before anyone squeezes it. Photograph contact points against the tray, window or insert. Note how long it has been out of the pack when you measure it. If the mark lines up with a corner of the insert, compare a second unit packed with more clearance.",
+        "For the apple, first ask what is inside. This design uses petroleum jelly inside a TPR shell. The outer appearance alone would be a poor reason to use a gel supplier’s test report. For the jumbo cookie, ask for the proposed thickness and pack depth before approving the box."
+      ],
+      "comparison": [
+        {
+          "image": "/images/products/apple-squishy/green-apple-squishy.png",
+          "alt": "Green glittery apple with a short clear stem held in one hand",
+          "href": "/products/apple-squishy",
+          "label": "Filled TPR apple",
+          "caption": "Check clearance above the stem. Ask the factory to identify the actual seal on the sample before planning a leak check."
+        },
+        {
+          "image": "/images/products/custom-jumbo-cookie-squishy-pillow/candy-dot-cookie.jpg",
+          "alt": "Round orange cookie cushion with a smiling face and raised colored dots",
+          "href": "/products/custom-jumbo-cookie-squishy-pillow",
+          "label": "Jumbo cookie squishy",
+          "caption": "Photograph the raised dots and the face as you unpack it. Check for pressure marks after the agreed rest period."
+        }
+      ]
+    },
+    {
+      "heading": "What to request before a bulk order",
+      "paragraphs": [
+        "Ask the supplier to keep a dated approval sample and compare it with the first production pieces. Repeat the relevant checks when the factory changes the coating, foam, seam, fill or packing insert. Include the care label and the retail pack in the final review.",
+        "For a LINHAO quote, send a drawing with the spot you expect people to press, your target feel and a description of what would count as damage. Include quantity by style and color. Custom projects start at 1,000 pieces. Ask which checks the factory can document and whether separate testing is needed."
+      ],
+      "quoteFor": "custom squishy samples with a durability and packaging review"
     }
   ],
   "faqs": [
     {
       "question": "How long do squishy toys usually last?",
       "answer": "There is no reliable universal lifespan. Material, construction, shape, squeeze behavior, storage and production consistency all affect how long a squishy remains usable."
+    },
+    {
+      "question": "Are plush squishies more durable than gel-filled ones?",
+      "answer": "A plush-covered foam core has no gel to leak, but the fabric, seams or trim can wear. A filled toy depends on its skin and closure. Compare the finished designs under the same intended use and inspect the relevant failure points on each."
     },
     {
       "question": "How many squeeze cycles should a squishy toy pass?",
@@ -2797,6 +2848,14 @@ export const buyerGuides: BuyerGuide[] = [
   ],
   "relatedLinks": [
     {
+      "label": "Choose care instructions for foam, TPR and silicone",
+      "href": "/resources/private-label-squishy-toy-care-instructions-guide"
+    },
+    {
+      "label": "Plan a custom squishy order and compare quantity pricing",
+      "href": "/resources/custom-squishy-toy-moq-cost-guide"
+    },
+    {
       "label": "Compare PU, TPR and silicone squishy materials",
       "href": "/resources/pu-vs-tpr-vs-silicone-squishy-material-guide"
     },
@@ -2821,14 +2880,6 @@ export const buyerGuides: BuyerGuide[] = [
       "href": "https://www.reddit.com/r/Squishies/comments/1tphdau/any_recommendations_for_fastrising_satisfying/"
     },
     {
-      "label": "Send a design for durability review",
-      "href": "/contact"
-    },
-    {
-      "label": "No-added-fragrance PU sample brief",
-      "href": "/resources/scented-vs-unscented-squishy-toy-odor-control-guide"
-    },
-    {
       "label": "Measure PU recovery time",
       "href": "/resources/slow-rising-squishy-recovery-time-specification-guide"
     },
@@ -2844,9 +2895,11 @@ export const buyerGuides: BuyerGuide[] = [
   "caseStudy": {
     "image": "/images/products/ultra-slow-rising-realistic-pu-food-squishy/textured-bun.jpg",
     "alt": "Actual PU food squishy case with molded bread texture",
-    "caption": "Actual PU shape and decoration reference. The photograph does not verify fragrance, squeeze resistance, recovery seconds or durability results.",
-    "href": "/products/ultra-slow-rising-realistic-pu-food-squishy"
-  }
+    "caption": "On this molded PU bun, the small grooves are part of the original texture. Photograph them before the first squeeze so you can tell a new split from an existing groove.",
+    "href": "/products/ultra-slow-rising-realistic-pu-food-squishy",
+    "linkLabel": "View the PU food collection"
+  },
+  "editorialNote": "The catalog examples identify places to inspect. The video shows a single hand squeeze. The checks below are a suggested buying procedure, with no lifetime rating for the examples shown."
 },
   {
     slug: "taba-squishy-texture-firm-watery-buttery-guide",
@@ -3270,27 +3323,84 @@ export const buyerGuides: BuyerGuide[] = [
   },
   {
     slug: "private-label-squishy-toy-care-instructions-guide",
-    title: "Private-Label Squishy Toy Care Instructions: A Buyer Guide",
-    seoTitle: "Squishy Toy Care Instructions for Private Label",
+    title: "How to Clean Squishy Toys by Material",
+    seoTitle: "How to Clean Squishy Toys | PU Foam, TPR & Silicone",
     description:
-      "Create accurate private-label squishy toy cleaning, handling and storage instructions based on material, coating, decoration, stickiness and packaging.",
+      "Find out when to wipe or wash a squishy, how to handle sticky surfaces and what to check before printing care instructions for a private-label toy.",
     eyebrow: "CARE INSTRUCTIONS",
-    updated: "2026-08-04",
-    readTime: "8 min read",
-    quickAnswer: "There is no universal squishy cleaning method. Private-label care instructions should be validated on the exact material, coating, decoration and package, then explain handling, cleaning, drying, storage and when to stop using a damaged product.",
-    keywords: ["squishy toy care instructions", "how to clean squishy toy", "sticky squishy maintenance", "private label squishy packaging", "squishy toy storage instructions"],
+    updated: "2026-12-24",
+    readTime: "5 min read",
+    quickAnswer: "Check the care label before you get a squishy wet. For loose dust on intact, dry foam, start with a soft, dry cloth and a light touch. Only use a damp cloth, soap or a rinse when the maker allows that method for your exact toy. Stop using a toy with an open seam, a tear or a leak.",
+    editorialNote: "Our product photos show where to check the finish and packaging. Confirm the cleaning method on the final decorated sample before printing a care label.",
+    keywords: ["how to clean squishy toys", "squishy toy care instructions", "clean slow-rising PU foam", "sticky silicone squishy care", "TPR squeeze toy cleaning", "private label squishy packaging"],
     sections: [
       {
-        heading: "Do not copy one cleaning method across every squishy",
+        heading: "Can you wash a squishy toy with water?",
         paragraphs: [
-          "Reddit cleaning discussions include water, soap, powder and other home methods, but products sold as squishies can use different foams, elastomers, gels, coatings, inks and adhesives. A method that helps one construction may damage another.",
-          "Ask the manufacturer to validate the care direction on the finished decorated product. Consumer comments are useful for identifying pain points, not for replacing product-specific testing.",
+          "Some squishies can be hand washed. A toy labeled for surface cleaning only should stay out of the sink. If the packaging is missing, find the maker and style on the order confirmation and ask for the care instructions. A soft feel or a shiny surface alone cannot tell you whether the toy is washable.",
+        ],
+        table: {
+          stackOnMobile: true,
+          columns: ["Toy construction", "Where to start", "What to avoid"],
+          rows: [
+            ["Painted PU foam", "Lift loose dust gently. If damp wiping is allowed, use a barely damp soft cloth and let the surface dry.", "Soaking the foam, wringing it out or scrubbing printed details."],
+            ["TPR shell with filling", "Look around the seal and any thin areas first. Use the cleaning method on that style’s label.", "Squeezing a damaged shell to find a leak or pulling on the plug."],
+            ["Silicone squishy", "Check whether the maker specifies handling inside a pouch, surface wiping or hand washing.", "Applying powder, oil or solvent to change the feel without instructions."],
+            ["Plush over foam", "Read the fabric label and check how the inner foam should be cared for. Spot clean only as directed.", "Putting the whole toy in a washer or dryer based on the fabric alone."],
+          ],
+        },
+      },
+      {
+        heading: "How do you remove a mark without rubbing off the print?",
+        paragraphs: [
+          "Look at the butter lettering on these two toys. On the yellow foam stick the green ink runs almost to the edge. On the mint bar the blue print crosses the face that bends when squeezed. If a mark sits on a letter, rubbing harder can make it difficult to tell dirt from a worn print.",
+          "If the label permits wiping, try a light pass on a small, inconspicuous area with a clean white cloth. Stop if color comes off, the surface starts to lift or the texture changes. Let the toy dry as directed before you decide whether the mark is still there.",
+        ],
+        comparison: [
+          {
+            image: "/images/products/ultra-slow-rising-realistic-pu-food-squishy/butter-stick.jpg",
+            alt: "Yellow PU foam butter stick with green lettering close to the upper edge",
+            label: "Slow-rising PU butter stick",
+            caption: "Check the small green lettering and the coating at the rounded corners after wiping.",
+            href: "/products/ultra-slow-rising-realistic-pu-food-squishy",
+          },
+          {
+            image: "/images/products/custom-crunchy-butter-squishy/hero.png",
+            alt: "Mint and pink butter bars with dark blue lettering across their broad faces",
+            label: "Block-filled TPR butter bar",
+            caption: "Review the print on the flexible outer shell. The pieces inside give this version its crunch.",
+            href: "/products/custom-crunchy-butter-squishy",
+          },
         ],
       },
       {
-        heading: "Build instructions from the construction",
+        heading: "Why is my squishy sticky or picking up dust?",
         paragraphs: [
-          "First decide whether the product is intended for dry wiping, damp surface cleaning, bag-only handling or another tested method. Then define the permitted cleaning agent, water exposure, drying method and prohibited conditions.",
+          "A tacky finish may be intentional. If the toy has always felt that way, check the maker’s advice before trying to remove the tack. If it suddenly leaves residue, looks split or feels wet around a seal, stop using it and contact the seller with a photo and the batch code.",
+          "Let an approved cleaning cycle finish before putting the toy away. Keep a dry, intact toy away from lint, printed paper, heat and direct sunlight. For a collection, give each decorated piece its own space so that one face cannot rest against another print.",
+        ],
+        comparison: [
+          {
+            image: "/images/products/custom-food-grade-silicone-squishy-penguin.webp",
+            alt: "Black and white penguin with a textured belly inside a clear pouch with a blue border",
+            label: "Silicone penguin",
+            caption: "Ask whether this pouch is only for presentation or part of the intended handling instructions.",
+            href: "/products/custom-food-grade-silicone-squishy",
+          },
+          {
+            image: "/images/products/apple-squishy/red-apple-squishy.png",
+            alt: "Red glitter apple squeeze toy with a transparent stem and leaf",
+            label: "Filled TPR apple",
+            caption: "This apple has a TPR shell and petroleum jelly filling. Check the shell around the stem without pulling on the leaf.",
+            href: "/products/apple-squishy",
+          },
+        ],
+      },
+      {
+        heading: "How to approve a private-label care card",
+        paragraphs: [
+          "Keep one finished sample untouched. Photograph the second one in the same light, including any face print, edges and seal. Have someone follow the proposed instructions using only what is written on the card. Record the cloth, amount of moisture, cleaning agent if permitted and drying method.",
+          "When the second sample is dry, place the pair side by side. Compare the lettering, surface feel, shape and any color on the cloth. Put the cleaned sample back in its intended retail pack and check it again for sticking or transfer. If the print changed, hold the card for review and identify the exact step where the change appeared.",
         ],
         checklist: [
           "Material, coating and printed decoration",
@@ -3302,7 +3412,7 @@ export const buyerGuides: BuyerGuide[] = [
         ],
       },
       {
-        heading: "Validate any tack-restoring or powder instruction",
+        heading: "Should a care card recommend powder?",
         paragraphs: [
           "Some sticky squishy users want to retain tack while others want less dust pickup. Do not recommend powder, oil, solvent or a household chemical unless its compatibility, intended effect and instruction language have been checked on the exact formulation.",
           "Record appearance, hand feel, color transfer, print condition and dust behavior after the complete care cycle. Repeat the check if the material or coating changes.",
@@ -3311,29 +3421,36 @@ export const buyerGuides: BuyerGuide[] = [
       {
         heading: "Put care information where buyers will see it",
         paragraphs: [
+          "Example for a style approved for dry wiping only — “Wipe gently with a soft, dry cloth. Keep dry and out of direct sunlight. Stop using if torn.” Use this wording only if it matches the approved sample. A filled style also needs a clear instruction to stop use if it leaks.",
           "Use a short version on the package or label and a fuller version on the product page, insert or QR-linked support page. Keep instructions consistent across wholesale files, listings and customer service responses.",
           "Plain language and simple icons help, but icons should not replace necessary warnings or market-specific labeling. Translate instructions professionally for each destination market.",
         ],
       },
       {
-        heading: "Use care questions to reduce complaints",
+        heading: "What to send with a care or packaging question",
         paragraphs: [
           "Track complaints about dust, tack loss, paint transfer, tears, odor, deformation and leakage by batch and product construction. They can reveal whether the care instruction, package or product itself needs revision.",
-          "Tell users to stop using and dispose of a damaged or leaking item according to local guidance. Avoid promising unlimited life or complete cleanliness under every handling condition.",
+          "For a new design, send LINHAO a photo of the toy, the proposed label and the part you are concerned about. A close-up of a printed eye with a note about a mark after wiping gives the sample team a specific area to check. Custom orders start at 1,000 pieces. Include your quantity by design and color for a packaging quote.",
         ],
+        quoteFor: "a private-label squishy with printed care instructions",
       },
     ],
     faqs: [
+      { question: "How do I clean a slow-rising foam squishy with a painted face?", answer: "Check the instructions for the painted finish. Gently lift loose dust with a soft, dry cloth. If the maker permits a damp wipe, use very little moisture, avoid rubbing the eyes and mouth, and allow the toy to dry before storing." },
+      { question: "Can I use a hair dryer to dry my squishy faster?", answer: "Avoid direct heat. Follow the drying instructions for the finished toy and leave it out of storage until fully dry." },
       { question: "Can every squishy toy be washed with soap and water?", answer: "No. Water and detergent can affect foam, coatings, print, seams, adhesives or filled constructions. Follow a method validated for the exact finished product." },
       { question: "Should cornstarch be recommended for a sticky squishy?", answer: "Only when the supplier has confirmed the intended effect and compatibility for that formulation. A social-media method should not become a private-label instruction without testing." },
       { question: "Where should squishy care instructions appear?", answer: "Use concise instructions on the package or label and provide expanded guidance on an insert, product page or support page where appropriate." },
       { question: "What should a customer do if a squishy leaks or tears?", answer: "The instruction should tell the user to stop using the damaged item, keep its contents away from unintended contact and follow applicable disposal guidance." },
     ],
     relatedLinks: [
+      { label: "Store foam, sticky and filled toys between uses", href: "/resources/how-to-store-squishy-toys-guide" },
+      { label: "Compare foam, gel and plush durability", href: "/resources/squishy-toy-durability-testing-quality-control-guide" },
+      { label: "Check a custom PU print that rubs off", href: "/resources/custom-pu-squishy-paint-rubbing-off-guide" },
       { label: "Plan sticky-surface packaging", href: "/resources/taba-squishy-packaging-sticky-surface-guide" },
       { label: "Review scented and unscented specifications", href: "/resources/scented-vs-unscented-squishy-toy-odor-control-guide" },
       { label: "Reddit discussion that informed this buyer question", href: "https://www.reddit.com/r/fidgettoys/comments/1ko69un/how_do_you_keep_the_squishy_slightly_sticky/" },
-      { label: "Ask about private-label care testing", href: "/contact" },
+      { label: "Plan branded packaging for your design", href: "/custom-squishy-toy-manufacturer" },
     ],
   },
   {
