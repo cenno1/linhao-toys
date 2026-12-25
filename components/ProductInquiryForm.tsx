@@ -7,7 +7,7 @@ import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-minimum";
 import TrackedLink from "@/components/TrackedLink";
 import InquiryActions from "@/components/InquiryActions";
 
-type Props = { productName: string; stockItem?: boolean; showArtwork?: boolean };
+type Props = { productName: string; stockItem?: boolean; showArtwork?: boolean; quoteOptions?: string[] };
 const initialForm: ProductInquiryFormData = {
   company: "", email: "", projectType: "", quantity: "", market: "",
   timeline: "", packaging: "", referenceUrl: "", requirements: "",
@@ -15,7 +15,7 @@ const initialForm: ProductInquiryFormData = {
 const inputClass = "mt-2 block w-full rounded-xl border border-slate-300 px-4 py-3 text-base outline-none ring-blue-600 focus:ring-2";
 const labelClass = "text-sm font-bold text-slate-700";
 
-export default function ProductInquiryForm({ productName, stockItem = false, showArtwork = false }: Props) {
+export default function ProductInquiryForm({ productName, stockItem = false, showArtwork = false, quoteOptions }: Props) {
   const [form, setForm] = useState<ProductInquiryFormData>(initialForm);
   const [website, setWebsite] = useState("");
   const inquiry = useInquirySubmission(productName, "product_inquiry");
@@ -56,6 +56,28 @@ export default function ProductInquiryForm({ productName, stockItem = false, sho
         </div>
       )}
       <label className="block sm:col-span-2"><span className={labelClass}>Delivery country / region</span><input required name="market" autoComplete="country-name" maxLength={200} value={form.market} onChange={event => updateField("market", event.target.value)} className={inputClass} placeholder="e.g. United States" /></label>
+      {quoteOptions?.length ? (
+        <div className="sm:col-span-2">
+          <p className={labelClass}>What should we include in your quote? (optional)</p>
+          <p className="mt-1 text-sm text-slate-600">Select a request to add it below. You can edit or remove the text before sending.</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {quoteOptions.map((option) => {
+              const added = form.requirements.includes(option);
+              const next = [form.requirements, option].filter(Boolean).join("\n");
+              return (
+                <button key={option} type="button" disabled={added || next.length > 3000}
+                  onClick={() => {
+                    inquiry.markStarted();
+                    updateField("requirements", next);
+                  }}
+                  className="rounded-xl border border-blue-200 bg-white px-3 py-2.5 text-left text-sm font-semibold text-blue-800 enabled:hover:bg-blue-50 disabled:border-slate-200 disabled:bg-slate-100 disabled:text-slate-600">
+                  <span aria-hidden="true">{added ? "✓ " : "+ "}</span>{option}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      ) : null}
       <label className="block sm:col-span-2"><span className={labelClass}>Product idea or requirements (optional)</span><textarea name="requirements" rows={3} maxLength={3000} value={form.requirements} onChange={event => updateField("requirements", event.target.value)} className={inputClass} placeholder="Style, custom shape, logo or delivery date…" /></label>
       <details className="rounded-xl border border-slate-200 p-4 sm:col-span-2">
         <summary className="cursor-pointer font-bold text-blue-700">{showArtwork ? "Add company or packaging details (optional)" : "Add company, artwork or packaging details (optional)"}</summary>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -359,7 +360,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
             </p>
           </div>
           <div className="rounded-[2rem] border border-slate-200 bg-[#f8fafc] p-6 shadow-sm sm:p-8">
-            <ProductInquiryForm productName={product.name} stockItem={isReadyStock} showArtwork={featured} />
+            <ProductInquiryForm productName={product.name} stockItem={isReadyStock} showArtwork={featured} quoteOptions={industryBriefs[product.slug]?.options} />
           </div>
         </div>
       </section>
@@ -371,6 +372,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
 }
 
 function FactoryOffer({ product, minimum }: ProductDetailProps & { minimum: string }) {
+  const brief = industryBriefs[product.slug];
   const benefits = ["Custom Shape & Logo", "OEM / ODM Manufacturing", "Custom Retail Packaging", "Sample Development Available"];
   return (
     <div className="min-w-0 lg:col-start-2 lg:row-start-1">
@@ -396,60 +398,129 @@ function FactoryOffer({ product, minimum }: ProductDetailProps & { minimum: stri
           <TrackedLink href="#design-link" method="quote" location="featured_design" productName={product.name}
             className="btn btn-outline min-h-12 text-center hover:bg-blue-50">Send Your Design</TrackedLink>
         </div>
+        {brief && (
+          <a href="#industry-question" className="mt-4 block text-sm font-bold text-blue-700! underline! underline-offset-4">
+            {brief.question} ↓
+          </a>
+        )}
       </div>
     </div>
   );
 }
 
-const industryBriefs: Record<string, string[]> = {
-  "custom-bull-mascot-stress-toy": [
-    "Financial promotional gifts",
-    "Where should a logo go on a custom bull stress ball?",
-    "For corporate mascot stress toys, start with the view a visitor sees across a desk. Pick a broad surface facing the visitor. The blue bull is a placement concept. For custom logo animal stress balls, check the mark on a physical sample at actual size.",
-    "Keep a QR code away from seams and tight curves. Scan it after squeezing and releasing the sample. If space is tight, compare a logo on the bull with a code on the box.",
-    "Please quote 1,000 branded stress relievers for a finance conference. Compare logo-only and QR options for delivery to [city] by [date].",
-    "/custom-stress-ball-manufacturer",
-    "Compare logo and custom shape options"
-  ],
-  "custom-jumbo-cookie-squishy-pillow": [
-    "Bakery promotional gifts",
-    "How can a bakery turn its signature cookie into a pillow?",
-    "Send top and side photos of the biscuit. Mark the details customers recognize first, such as an uneven edge or candy dots. For a giant cookie squishy, compare raised toppings with a flatter surface where someone might lean against it.",
-    "Measure the display shelf before choosing a custom food-shaped pillow. For a jumbo food squishy, compare the packed dimensions and freight per piece for two diameters with the same artwork.",
-    "We need 1,000 pieces of custom snack brand merchandise. Please compare [size A] and [size B] and include carton dimensions and freight to [city].",
-    "/slow-rising-squishy-wholesale",
-    "Explore slow-rising retail designs"
-  ],
-  "premium-custom-pu-character-figure": [
-    "Creator merchandise and original IP",
-    "How do you turn artwork into squishy toys?",
-    "Send front and side views of a character you own or have permission to use. Mark features fans recognize in silhouette. For custom mascot figures, a cap brim may need a thicker edge in foam, while small lettering can be a painted detail.",
-    "For custom influencer merchandise, compare eye spacing and hair shape with the drawing at the same scale. Check paint boundaries after squeezing. For private label collectible toys, check that the face is visible through the box window.",
-    "Please quote 1,000 PU figures of one original character, [height] tall. Include tooling, sampling and packaging costs for a [date] launch in [country].",
-    "/custom-pu-squishy-case-studies",
-    "Review PU sample details"
-  ]
+type IndustryBriefData = {
+  industry: string;
+  question: string;
+  design: string;
+  sample: string;
+  example: string;
+  path: string;
+  label: string;
+  guide: string;
+  guideLabel: string;
+  photo: string;
+  anchor: string;
+  alt: string;
+  proof: string;
+  options: string[];
+};
+
+const industryBriefs: Partial<Record<string, IndustryBriefData>> = {
+  "custom-bull-mascot-stress-toy": {
+    industry: "Financial promotional gifts",
+    question: "Where should a logo go on a custom bull stress ball?",
+    design: "Set the mascot on a desk and look at it from the visitor’s side. On the seated blue bull, the belly gives a white wordmark room to stand out. This is an AI concept. Ask for a photo of your printed sample beside a ruler before approving the letter size.",
+    sample: "For a QR code, compare two layouts. Try the code on a broad area of the toy away from seams, then on the flat side of the box. Scan the actual print before and after squeezing the toy. If the curve makes the code hard to read, keep the logo on the bull and move the code to the box.",
+    example: "Please quote 1,000 branded stress relievers for a finance conference. Compare logo-only and QR options for delivery to [city] by [date].",
+    path: "/custom-stress-ball-manufacturer",
+    label: "Compare logo and custom shape options",
+    guide: "/resources/custom-mascot-stress-relievers-guide",
+    guideLabel: "Will my mascot need a new mold?",
+    photo: "robot-mascot",
+    anchor: "robot-mascot",
+    alt: "White and green PU robot with a black face panel and short antenna",
+    proof: "This physical robot sample shows how a projection joins a rounded body. Ask for the same side detail where your bull’s horns meet the head.",
+    options: [
+      "Compare a printed logo with a molded logo.",
+      "Quote a QR code on the box separately.",
+      "Show the proposed print area in millimeters."
+    ]
+  },
+  "custom-jumbo-cookie-squishy-pillow": {
+    industry: "Bakery promotional gifts",
+    question: "How can a bakery turn its signature cookie into a pillow?",
+    design: "Send top and side photos of the biscuit. Circle the edge, chips or icing your customers recognize first. For a giant cookie squishy, compare raised toppings with a flatter surface where someone might lean against it.",
+    sample: "Choose two diameters that fit the display shelf and hold thickness and artwork constant. Ask for packed carton dimensions, gross weight and pieces per carton for each option. Divide the freight quote by the number of pieces to compare delivery cost per pillow.",
+    example: "We need 1,000 pieces of custom snack brand merchandise. Please compare [size A] and [size B] and include carton dimensions and freight to [city].",
+    path: "/slow-rising-squishy-wholesale",
+    label: "Explore slow-rising retail designs",
+    guide: "/resources/wholesale-squishy-toy-packaging-guide",
+    guideLabel: "What packing details should I request?",
+    photo: "strawberry",
+    anchor: "strawberry",
+    alt: "Red PU strawberry sample with recessed seed details and a green top",
+    proof: "Look at the recessed seeds on this separate strawberry sample. For a cookie, mark which toppings need depth and which can use color alone. Confirm the pillow material and size separately.",
+    options: [
+      "Compare two cookie diameters at the same thickness.",
+      "Include carton size, gross weight and pieces per carton.",
+      "Quote freight separately for each size."
+    ]
+  },
+  "premium-custom-pu-character-figure": {
+    industry: "Creator merchandise and original IP",
+    question: "How do you turn artwork into squishy toys?",
+    design: "Send front and side views of an original character you own or have permission to use. Mark the details fans recognize in silhouette. A cap brim may need a thicker edge in foam, while small lettering can be painted.",
+    sample: "For custom influencer merchandise, compare eye spacing and hair shape with the drawing at the same scale. Check paint boundaries after squeezing. For private label collectible toys, check that the box window frames the face when the figure sits inside.",
+    example: "Please quote 1,000 PU figures of one original character, [height] tall. Include tooling, sampling and packaging costs for a [date] launch in [country].",
+    path: "/custom-pu-squishy-case-studies",
+    label: "Review PU sample details",
+    guide: "/resources/custom-mascot-stress-relievers-guide",
+    guideLabel: "Which character details should be molded?",
+    photo: "character-with-box",
+    anchor: "animal-character",
+    alt: "A physical bear character in an orange shirt beside a box showing the same character",
+    proof: "This separate bear sample shows the toy beside its printed box. Compare the face, clothing colors and proportions in both views when you approve your collectible.",
+    options: [
+      "Quote the mold and first sample separately.",
+      "Include a painted sample and squeeze video.",
+      "Compare an individual bag with a printed retail box."
+    ]
+  }
 };
 
 function IndustryBrief({ slug }: { slug: string }) {
   const brief = industryBriefs[slug];
   if (!brief) return null;
-  const [industry, question, design, sample, example, path, label] = brief;
   return (
-    <section aria-labelledby="industry-question" className="mx-auto grid max-w-6xl gap-6 px-5 py-12 lg:grid-cols-[3fr_2fr]">
+    <section aria-labelledby="industry-question" className="mx-auto grid max-w-6xl items-start gap-8 px-5 py-12 lg:grid-cols-[3fr_2fr]">
       <div className="space-y-4 leading-7 text-slate-700">
-        <p className="text-sm font-bold uppercase tracking-wide text-blue-700">{industry}</p>
-        <h2 id="industry-question" className="text-2xl font-black text-slate-950">{question}</h2>
-        <p>{design}</p>
+        <p className="text-sm font-bold uppercase tracking-wide text-blue-700">{brief.industry}</p>
+        <h2 id="industry-question" className="scroll-mt-28 text-2xl font-black text-slate-950">{brief.question}</h2>
+        <p>{brief.design}</p>
         <h3 className="font-bold text-slate-950">What to check before approval</h3>
-        <p>{sample}</p>
-        <Link href={path} className="inline-block font-bold text-blue-700 underline">{label}</Link>
+        <p>{brief.sample}</p>
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-blue-700">
+          <Link href={brief.guide} className="underline! underline-offset-4">{brief.guideLabel}</Link>
+          <Link href={brief.path} className="underline! underline-offset-4">{brief.label}</Link>
+        </div>
       </div>
-      <aside className="rounded-3xl bg-blue-50 p-6 text-slate-900">
-        <h3 className="text-lg font-bold">Example request for a quote</h3>
-        <p className="my-4 leading-7">{example}</p>
-        <a href="#inquiry" className="inline-block rounded-xl bg-blue-700 px-5 py-3 font-bold text-white">Request a quote for this design</a>
-      </aside>
+      <div className="space-y-5">
+        <figure className="flex items-start gap-4">
+          <Image src={"/images/cases/custom-pu/" + brief.photo + ".jpg"} alt={brief.alt} width={1200} height={1600}
+            sizes="(min-width: 640px) 136px, 96px" className="w-24 shrink-0 rounded-xl sm:w-[136px]" />
+          <figcaption className="min-w-0 text-sm leading-6 text-slate-700">
+            <strong className="mb-1 block text-slate-950">Related physical sample</strong>
+            {brief.proof}
+            <Link href={"/custom-pu-squishy-case-studies#" + brief.anchor} className="mt-2 block font-bold text-blue-700! underline! underline-offset-4">See the case photo →</Link>
+          </figcaption>
+        </figure>
+        <aside className="rounded-3xl bg-blue-50 p-6 text-slate-900">
+          <h3 className="text-lg font-bold">Example request for a quote</h3>
+          <p className="my-4 leading-7">{brief.example}</p>
+          <TrackedLink href="#quote-form" method="quote" location="industry_brief" productName={slug}
+            className="inline-block rounded-xl bg-blue-700 px-5 py-3 font-bold text-white!">Request a quote for this design</TrackedLink>
+        </aside>
+      </div>
     </section>
   );
 }
