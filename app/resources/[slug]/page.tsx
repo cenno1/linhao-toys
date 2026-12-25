@@ -237,7 +237,7 @@ export default async function GuidePage({ params }: Props) {
                       Send your dimensions, quantity per color and delivery country. Ask for separate prices for packaging, tooling and freight.
                     </p>
                     <div className="mt-5 flex flex-wrap gap-3">
-                      <TrackedLink href="/contact#contact-inquiry" method="quote" location="guide_estimate" productName={section.quoteFor} className="btn btn-white">
+                      <TrackedLink href={section.quoteHref ?? "/contact#contact-inquiry"} method="quote" location="guide_estimate" productName={section.quoteFor} className="btn btn-white">
                         Request a quote
                       </TrackedLink>
                       <TrackedLink href={buildWhatsAppUrl(section.quoteFor)} method="whatsapp" location="guide_estimate" productName={section.quoteFor}

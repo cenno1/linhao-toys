@@ -20,13 +20,126 @@ export type BuyerGuide = {
     sources?: Array<{ label: string; href: string }>;
     table?: { columns: string[]; rows: string[][]; numeric?: boolean; stackOnMobile?: boolean };
     quoteFor?: string;
+    quoteHref?: string;
   }>;
   faqs: Array<{ question: string; answer: string }>;
   caseStudy?: { image: string; alt: string; caption: string; href: string; linkLabel?: string };
   relatedLinks: Array<{ label: string; href: string }>;
 };
 
+// One 10 cm standard slow-rise PU design and color, individually packed in OPP.
+export const standardPuBudget = [
+  ["1,000", "$1.60", "$1,600"],
+  ["3,000", "$1.35", "$4,050"],
+  ["5,000", "$1.25", "$6,250"],
+];
+
 export const buyerGuides: BuyerGuide[] = [
+{
+    slug: "custom-mascot-stress-relievers-guide",
+    title: "How do you turn a mascot drawing into a custom stress reliever?",
+    seoTitle: "Custom Mascot Stress Relievers From Artwork to Sample",
+    description: "See how a robot’s silhouette, a bull’s horns and a bear’s printed box affect a custom stress ball brief. Decide what to mold, what to print and what to test in hand.",
+    eyebrow: "Mascot design",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    readTime: "4 min read",
+    keywords: ["custom mascot stress relievers", "custom shaped stress balls", "mascot artwork", "promotional squeeze toys"],
+    quickAnswer: "Cover the name on your drawing. If buyers still need to recognize the character by its outline, send front and side views for a custom shape review. If the name or team crest carries the idea, ask for a print area on an existing shape first. Compare both options at the same size and quantity.",
+    sections: [
+      {
+        heading: "Which parts of the drawing have to stand out?",
+        paragraphs: [
+          "Look at the white robot below. The broad head, short arms and boots give it a recognizable outline. The smile does a different job. It sits inside the black face panel and uses very little space. A buyer can mark the head shape as essential and still give the factory room to simplify the smile at a smaller size.",
+          "Print your front view at the intended height. Draw a line around the outside, then mark the parts a thumb will press. On this robot, the antenna changes the outline and the face sits under a natural grip. Ask for a side view of the antenna base and a close photo of the face after squeezing.",
+        ],
+        figure: {
+          image: "/images/cases/custom-pu/robot-mascot.jpg",
+          alt: "White PU robot sample with a green antenna, a smiling face panel and black boots",
+          caption: "Physical mascot sample. Compare the projecting antenna with the expression inside the face panel.",
+          href: "/custom-pu-squishy-case-studies#robot-mascot",
+          linkLabel: "See the robot case",
+        },
+      },
+      {
+        heading: "When does a mascot need a new mold?",
+        paragraphs: [
+          "Ask the supplier to mark up the same artwork twice. One version can use a shape they already have. The other can show the changes needed for the original outline. Ask for a photo and dimensions of the available shape before comparing the two quotes.",
+        ],
+        table: {
+          columns: ["What buyers need to recognize", "What to request", "What to compare"],
+          stackOnMobile: true,
+          rows: [
+            ["A club crest on a sports ball", "An existing oval or round shape with a marked print area", "The smallest letters beside seams and the crest at actual size"],
+            ["A mascot with its own horns or ears", "Front, side and back views with the projections marked", "A full outline and a version with shorter projections, with tooling priced separately"],
+            ["A character with a long campaign message", "A simple mark on the toy and full copy on a box or card", "The character after unboxing and the complete message on the packed sample"],
+          ],
+        },
+      },
+      {
+        heading: "Where will the logo go when someone picks it up?",
+        paragraphs: [
+          "On the seated bull concept, the lettering follows the belly. A hand around that area could hide the wordmark in an event photograph. Ask for a mockup showing the intended grip, then check it again on the actual sample. The bear offers another option. Its box has space for a title without crowding the face.",
+        ],
+        comparison: [
+          {
+            image: "/images/products/custom-bull-mascot-stress-toy/blue-bull-linhao.png",
+            alt: "AI concept of a seated blue bull with white lettering across its belly",
+            label: "Bull logo placement",
+            caption: "AI-generated concept. Check the curve of the belly and the space between the hooves before confirming the print area.",
+            href: "/products/custom-bull-mascot-stress-toy",
+          },
+          {
+            image: "/images/cases/custom-pu/character-with-box.jpg",
+            alt: "Physical bear character sample in an orange shirt beside its printed box",
+            label: "Character with printed box",
+            caption: "Physical sample. The box carries the name while the expression remains easy to see on the toy.",
+            href: "/custom-pu-squishy-case-studies#animal-character",
+          },
+        ],
+      },
+      {
+        heading: "What should the first squeeze test show?",
+        paragraphs: [
+          "Film the sample upright, press where a hand would naturally close, then let go completely. Keep the camera still until the shape settles. Look for a bent tip, a crease through a letter or a face that stays uneven. A short clip can show which area needs another look. Check actual firmness with the sample in hand.",
+          "For a useful approval record, take a front and side photo before and after the squeeze under the same light. Mark any change on the photos and give the revision a date. If the antenna changes, check that the revised sample still fits the box.",
+        ],
+        demo: {
+          src: "/videos/soft-foam-sampling-anonymized.mp4",
+          poster: "/images/cases/soft-foam-sampling/sample-poster.webp",
+          label: "Watch a 17-second PU sample check",
+          caption: "A separate, anonymized PU project shows the hand pressing and releasing a physical sample. Use it as a filming reference for your own character.",
+          href: "/custom-pu-squishy-case-studies/soft-foam-sampling",
+        },
+      },
+      {
+        heading: "What should I send for a first quote?",
+        paragraphs: [
+          "Here is an example brief for a hypothetical event order. “We need 1,000 pieces of one 10 cm mascot in one color scheme, individually bagged. Keep the ears recognizable. We can shorten the tail. Please price a printed chest logo and an optional printed box separately. Show the mold, sample and delivery costs on their own lines.”",
+          "Add your delivery postcode and the date the cartons must arrive. Work back from that date through freight, packing, production, sample review and any second sample. Confirm the schedule for the specific shape before announcing a giveaway.",
+        ],
+        checklist: [
+          "Attach artwork you have permission to use, including any fixed proportions or colors.",
+          "Mark the preferred grip, logo width and any detail that can be simplified.",
+          "State quantities per design and color, packaging, destination and required arrival date.",
+        ],
+        quoteFor: "Custom mascot stress relievers from approved artwork",
+        quoteHref: "/custom-stress-ball-manufacturer#logo-quote",
+      },
+    ],
+    faqs: [
+      { question: "Can I start with just a front view?", answer: "Yes. Mark the intended height and which features matter most. Ask for a side view showing body depth, projecting parts and the base before agreeing to a mold." },
+      { question: "Can the same mascot have two campaign logos?", answer: "Ask whether one body can take two print versions. Give separate quantities and artwork for each. Changing a raised or recessed logo may affect the tooling, so confirm that separately." },
+      { question: "How many mascot stress balls should I budget for?", answer: "LINHAO starts at 1,000 pieces. Quote one shape and color first. If you want several designs or colors, list the quantity of each for confirmation before combining them into an order." },
+      { question: "Can I approve the mascot from a rendering alone?", answer: "Use the rendering to review proportions and logo position. Check the physical sample for grip, finish, recovery and fit inside the chosen packaging before production." },
+    ],
+    relatedLinks: [
+      { label: "Compare custom stress balls and request a mascot quote", href: "/custom-stress-ball-manufacturer" },
+      { label: "See a physical character and squeeze video", href: "/products/premium-custom-pu-character-figure" },
+      { label: "Compare printing, molded marks and packaging", href: "/resources/custom-squishy-toy-logo-printing-packaging-guide" },
+      { label: "Budget for a first order of 1,000 pieces", href: "/resources/custom-squishy-toy-moq-cost-guide" },
+    ],
+  },
 {
   "slug": "butter-squishy-crunchy-tpr-or-slow-rising-pu",
   "title": "Buying a Butter Squishy? Choose Between Crunchy TPR and Slow-Rising PU",
@@ -1629,11 +1742,7 @@ export const buyerGuides: BuyerGuide[] = [
         table: {
           numeric: true,
           columns: ["Pieces", "Per toy", "Goods total"],
-          rows: [
-            ["1,000", "$1.60", "$1,600"],
-            ["3,000", "$1.35", "$4,050"],
-            ["5,000", "$1.25", "$6,250"],
-          ],
+          rows: standardPuBudget,
         },
       },
       {

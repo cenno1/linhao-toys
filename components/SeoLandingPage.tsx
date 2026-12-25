@@ -25,6 +25,9 @@ type Props = {
   productSlugs?: string[];
   cardDescriptions?: Record<string, string>;
   beforeProducts?: ReactNode;
+  heroMedia?: ReactNode;
+  cardTags?: Record<string, string>;
+  imageFit?: "cover" | "contain";
   browseLabel?: string;
   preserveProductOrder?: boolean;
   productEyebrow?: string;
@@ -32,12 +35,12 @@ type Props = {
   quoteLabel?: string;
   lastReviewed?: string;
   serviceType: string;
-  capabilities: InfoItem[];
-  process: InfoItem[];
-  buyerChecklist: string[];
   relatedPages: RelatedPage[];
   faqs: FAQItem[];
-};
+} & (
+  | { projectDetails?: never; capabilities: InfoItem[]; process: InfoItem[]; buyerChecklist: string[] }
+  | { projectDetails: ReactNode; serviceOutputs: string[] }
+);
 
 export default function SeoLandingPage(props: Props) {
   const isPuHub = ["/custom-pu-squishy-manufacturer", "/custom-squishy-toy-manufacturer"].includes(props.path);
@@ -89,7 +92,7 @@ export default function SeoLandingPage(props: Props) {
         "@type": "BusinessAudience",
         audienceType: "Brands, retailers, importers, distributors and online sellers",
       },
-      serviceOutput: props.capabilities.map(({ title }) => title),
+      serviceOutput: "serviceOutputs" in props ? props.serviceOutputs : props.capabilities.map(({ title }) => title),
       mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
     },
     {
@@ -118,27 +121,30 @@ export default function SeoLandingPage(props: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <section className="relative overflow-hidden bg-slate-950 py-24 text-white sm:py-28">
+      <section className={props.heroMedia ? "relative overflow-hidden bg-slate-950 py-10 text-white sm:py-14" : "relative overflow-hidden bg-slate-950 py-24 text-white sm:py-28"}>
         <div className="absolute right-0 top-0 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
-        <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
-          <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">{props.eyebrow}</p>
-          <h1 className="mt-5 max-w-5xl text-5xl font-black tracking-[-0.055em] sm:text-6xl">{props.title}</h1>
-          <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-300">{props.introduction}</p>
-          <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400">{props.buyerNote}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <TrackedLink href={props.quoteHref ?? "/contact"} method="quote" location={props.path + "_hero"} className="btn btn-primary">{props.quoteLabel ?? "Request a quotation"}</TrackedLink>
-            <Link href={props.browseLabel ? "#products" : "#buyer-brief"} className="btn border border-white/30 text-white">{props.browseLabel ?? "Prepare your brief"}</Link>
+        <div className={props.heroMedia ? "relative mx-auto grid max-w-7xl items-center gap-8 px-5 sm:px-6 lg:grid-cols-[1.4fr_1fr] lg:gap-16 lg:px-8" : "relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8"}>
+          <div>
+            <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">{props.eyebrow}</p>
+            <h1 className={props.heroMedia ? "mt-4 text-4xl font-black tracking-tight sm:text-5xl lg:text-6xl" : "mt-5 max-w-5xl text-5xl font-black tracking-[-0.055em] sm:text-6xl"}>{props.title}</h1>
+            <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-300">{props.introduction}</p>
+            <p className={props.heroMedia ? "mt-4 text-base font-bold text-blue-200" : "mt-5 max-w-3xl text-sm leading-7 text-slate-400"}>{props.buyerNote}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <TrackedLink href={props.quoteHref ?? "/contact"} method="quote" location={props.path + "_hero"} className="btn btn-primary">{props.quoteLabel ?? "Request a quotation"}</TrackedLink>
+              <a href={props.browseLabel ? "#products" : "#buyer-brief"} className="btn border border-white/30 text-white">{props.browseLabel ?? "Prepare your brief"}</a>
+            </div>
+            {reviewed && (
+              <p className="mt-4 text-xs font-bold uppercase tracking-[0.16em] text-blue-300">
+                Content reviewed {new Date(`${reviewed}T00:00:00Z`).toLocaleDateString("en-US", {
+                  year: "numeric",
+                  month: "long",
+                  day: "numeric",
+                  timeZone: "UTC",
+                })}
+              </p>
+            )}
           </div>
-          {reviewed && (
-            <p className="mt-4 text-xs font-bold uppercase tracking-[0.16em] text-blue-300">
-              Content reviewed {new Date(`${reviewed}T00:00:00Z`).toLocaleDateString("en-US", {
-                year: "numeric",
-                month: "long",
-                day: "numeric",
-                timeZone: "UTC",
-              })}
-            </p>
-          )}
+          {props.heroMedia}
         </div>
       </section>
 
@@ -150,6 +156,8 @@ export default function SeoLandingPage(props: Props) {
         initialFilter={props.initialFilter}
         productSlugs={props.productSlugs}
         cardDescriptions={props.cardDescriptions}
+        cardTags={props.cardTags}
+        imageFit={props.imageFit}
         prioritySlugs={props.preserveProductOrder ? props.productSlugs : undefined}
         showFilters={false}
         eyebrow={props.productEyebrow ?? "RELATED PRODUCT SAMPLES"}
@@ -157,60 +165,64 @@ export default function SeoLandingPage(props: Props) {
         description={props.productDescription}
       />
 
-      <section className="bg-[#f8fafc] py-24 sm:py-28">
-        <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
-          <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-600">OEM / ODM CAPABILITIES</p>
-          <h2 className="mt-4 max-w-3xl text-4xl font-black tracking-tight text-slate-950">
-            What buyers can specify for their program.
-          </h2>
-          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {props.capabilities.map(({ title, text }) => (
-              <article key={title} className="rounded-[2rem] border border-slate-200 bg-white p-7 shadow-sm">
-                <h3 className="text-xl font-black text-slate-950">{title}</h3>
-                <p className="mt-4 leading-7 text-slate-600">{text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+      {"serviceOutputs" in props ? props.projectDetails : (
+        <>
+          <section className="bg-[#f8fafc] py-24 sm:py-28">
+            <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+              <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-600">OEM / ODM CAPABILITIES</p>
+              <h2 className="mt-4 max-w-3xl text-4xl font-black tracking-tight text-slate-950">
+                What buyers can specify for their program.
+              </h2>
+              <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                {props.capabilities.map(({ title, text }) => (
+                  <article key={title} className="rounded-[2rem] border border-slate-200 bg-white p-7 shadow-sm">
+                    <h3 className="text-xl font-black text-slate-950">{title}</h3>
+                    <p className="mt-4 leading-7 text-slate-600">{text}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
 
-      <section className="bg-white py-20 sm:py-24">
-        <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
-          <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-600">SOURCING PROCESS</p>
-          <h2 className="mt-4 max-w-3xl text-4xl font-black tracking-tight text-slate-950">
-            From buyer brief to approved production.
-          </h2>
-          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-            {props.process.map(({ title, text }, index) => (
-              <article key={title} className="rounded-[2rem] border border-slate-200 bg-[#f8fafc] p-7">
-                <span className="text-sm font-black text-blue-600">{String(index + 1).padStart(2, "0")}</span>
-                <h3 className="mt-5 text-xl font-black text-slate-950">{title}</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-600">{text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+          <section className="bg-white py-20 sm:py-24">
+            <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+              <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-600">SOURCING PROCESS</p>
+              <h2 className="mt-4 max-w-3xl text-4xl font-black tracking-tight text-slate-950">
+                From buyer brief to approved production.
+              </h2>
+              <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+                {props.process.map(({ title, text }, index) => (
+                  <article key={title} className="rounded-[2rem] border border-slate-200 bg-[#f8fafc] p-7">
+                    <span className="text-sm font-black text-blue-600">{String(index + 1).padStart(2, "0")}</span>
+                    <h3 className="mt-5 text-xl font-black text-slate-950">{title}</h3>
+                    <p className="mt-3 text-sm leading-7 text-slate-600">{text}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
 
-      <section id="buyer-brief" className="bg-slate-950 py-20 text-white sm:py-24">
-        <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-6 lg:grid-cols-[.85fr_1.15fr] lg:px-8">
-          <div>
-            <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">QUOTATION CHECKLIST</p>
-            <h2 className="mt-4 text-4xl font-black tracking-tight">Prepare a useful buyer brief.</h2>
-            <p className="mt-5 leading-8 text-slate-300">
-              These details let the factory compare the same specification, identify missing decisions and return a more practical quotation path.
-            </p>
-          </div>
-          <ul className="grid gap-3 sm:grid-cols-2">
-            {props.buyerChecklist.map((item) => (
-              <li key={item} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-6 text-slate-200">
-                <span className="font-black text-blue-400">✓</span>
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+          <section id="buyer-brief" className="bg-slate-950 py-20 text-white sm:py-24">
+            <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-6 lg:grid-cols-[.85fr_1.15fr] lg:px-8">
+              <div>
+                <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">QUOTATION CHECKLIST</p>
+                <h2 className="mt-4 text-4xl font-black tracking-tight">Prepare a useful buyer brief.</h2>
+                <p className="mt-5 leading-8 text-slate-300">
+                  These details let the factory compare the same specification, identify missing decisions and return a more practical quotation path.
+                </p>
+              </div>
+              <ul className="grid gap-3 sm:grid-cols-2">
+                {props.buyerChecklist.map((item) => (
+                  <li key={item} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-6 text-slate-200">
+                    <span className="font-black text-blue-400">✓</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        </>
+      )}
 
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
