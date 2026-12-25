@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import { buyerGuides } from "@/lib/guides";
+import { industryGuides } from "@/lib/industry-guides";
 import { DEFAULT_OG_IMAGE, SITE_NAME, absoluteUrl } from "@/lib/seo";
 
 const title = "Squishy Toy Sourcing Guides for Wholesale & OEM Buyers";
@@ -46,6 +47,12 @@ const topics = [
       "quiet-fidget-toys-office-classroom-buyer-guide",
       "custom-plush-bag-charm-development-checklist",
     ],
+  },
+  {
+    id: "industry",
+    label: "Industry projects",
+    heading: "Plan a giveaway or a merchandise launch",
+    slugs: Object.values(industryGuides).map((guide) => guide.slug),
   },
   {
     id: "quotes",
@@ -183,6 +190,9 @@ export default function ResourcesPage() {
             <p className="mt-4 max-w-xl leading-7 text-blue-100">
               Planning a custom design or a wholesale order? Compare supplier quotes, decide what to check on a sample and choose packaging for your store.
             </p>
+            <Link href="/industries" className="mt-3 inline-block py-2 text-sm font-bold text-blue-200! hover:underline!">
+              Plan quantities by industry <span aria-hidden="true">→</span>
+            </Link>
           </div>
           <Link href="/case-studies/ultra-soft-slow-rebound-squishy" className="group flex items-center gap-4 rounded-2xl border border-white/15 bg-white/5 p-3 transition-colors hover:bg-white/10 sm:gap-5 sm:p-4">
             <Image

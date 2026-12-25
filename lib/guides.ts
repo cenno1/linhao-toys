@@ -1,3 +1,5 @@
+import { industryGuides } from "./industry-guides";
+
 export type BuyerGuide = {
   slug: string;
   title: string;
@@ -35,6 +37,7 @@ export const standardPuBudget = [
 ];
 
 export const buyerGuides: BuyerGuide[] = [
+  ...Object.values(industryGuides),
 {
     slug: "custom-mascot-stress-relievers-guide",
     title: "How do you turn a mascot drawing into a custom stress reliever?",
