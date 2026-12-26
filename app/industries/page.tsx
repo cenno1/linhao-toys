@@ -11,7 +11,7 @@ import { absoluteUrl } from "@/lib/seo";
 import OrderPlanner from "./OrderPlanner";
 
 const title = "Custom Squishy Toys by Industry | Gifts & Merchandise";
-const description = "Plan financial event giveaways, bakery promotions and creator merchandise. Estimate quantities and carton space, see samples and request a custom toy quote.";
+const description = "Plan custom stress balls and squishies for real estate, dental clinics, sports clubs, finance, food brands and creators. Estimate quantities and request a quote.";
 const path = "/industries";
 const cover = "/images/cases/custom-pu/robot-mascot.jpg";
 
@@ -54,12 +54,43 @@ const projects = [
     guide: "Compare a solo launch with a two-character set",
     quote: "Get a character figure quote",
   },
+  {
+    id: "property",
+    audience: "Real estate",
+    heading: "House stress balls for open houses and closing gifts",
+    brief: "Allow one house per visiting household at each viewing. Add a separate piece for every closing kit. Choose a roof that keeps the brokerage name visible beside listing sheets and inside the gift box.",
+    caption: "LINHAO roof logo mockup. Confirm the print area and roof angle on a decorated sample.",
+    product: "Compare the three house shapes",
+    guide: "Test the roof logo and plan your handouts",
+    quote: "Get a house stress ball quote"
+  },
+  {
+    id: "dental",
+    audience: "Dental clinics",
+    heading: "Tooth stress balls for dental clinic giveaways",
+    brief: "A common practice logo lets branches share stock. Compare the longest name on the side with a short mark on the crown. Enter the number of pieces available and the monthly handouts across all locations to see when stock runs short.",
+    caption: "Molar shape and logo placement reference. Your order uses your own approved artwork.",
+    product: "View the tooth stress ball",
+    guide: "Check logo readability and restocking needs",
+    quote: "Get a dental giveaway quote"
+  },
+  {
+    id: "sports",
+    audience: "Sports clubs",
+    heading: "Custom football player squishies for game days",
+    brief: "Should fans see different jerseys after unboxing? Try one color for each game and compare it with a single uniform in two printed sleeves. The estimate assumes one player pose and one jersey number.",
+    caption: "AI-generated quarterback concept in a teal No. 17 jersey. Supply original or authorized team artwork.",
+    product: "See the quarterback design",
+    guide: "Compare jersey editions and check the player sample",
+    quote: "Get a team mascot quote"
+  },
 ] as const;
 
 function getFigure(guide: BuyerGuide) {
-  const figure = guide.sections.find((section) => section.figure)?.figure;
-  if (!figure) throw new Error(`Missing project photo for ${guide.slug}`);
-  return figure;
+  const figure = guide.sections.find((section) => section.figure)?.figure ??
+    guide.sections.find((section) => section.comparison)?.comparison?.[0];
+  if (!figure?.href) throw new Error(`Missing project photo for ${guide.slug}`);
+  return { image: figure.image, alt: figure.alt, href: figure.href };
 }
 
 export default function IndustriesPage() {
@@ -107,9 +138,9 @@ export default function IndustriesPage() {
             <p className="mt-4 max-w-3xl text-base leading-7 text-blue-100 sm:text-lg">
               Choose a project and try your quantities. LINHAO’s minimum is <strong className="text-white">{MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pieces per shape and color</strong>. Confirm print runs, packing and delivery costs with your quote.
             </p>
-            <nav aria-label="Choose your project" className="mt-6 grid gap-2 md:grid-cols-3 md:gap-4">
+            <nav id="industries" aria-label="Choose your project" className="mt-6 grid scroll-mt-24 grid-cols-2 gap-2 md:grid-cols-3 md:gap-3">
               {projects.map(({ id, audience }) => (
-                <a key={id} href={`#${id}`} className="flex min-h-12 items-center justify-between gap-2 rounded-xl bg-white/10 px-4 py-3 text-sm font-bold hover:bg-white/20 sm:text-base">
+                <a key={id} href={`#${id}`} className="flex min-h-12 items-center justify-between gap-1 rounded-xl bg-white/10 px-3 py-3 sm:px-4 text-sm font-bold hover:bg-white/20 sm:text-base">
                   {audience}<span aria-hidden="true" className="text-xl text-blue-200">↓</span>
                 </a>
               ))}
@@ -135,7 +166,10 @@ export default function IndustriesPage() {
                   <figcaption className="mt-1 text-sm leading-5 text-slate-600">{project.caption}</figcaption>
                 </figure>
                 <div className="min-w-0">
-                  <p className="text-xs font-black uppercase tracking-[0.14em] text-blue-700">{audience}</p>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="text-xs font-black uppercase tracking-[0.14em] text-blue-700">{audience}</p>
+                    <a href="#industries" className="py-1 text-sm font-bold text-blue-700! hover:underline!">All industries ↑</a>
+                  </div>
                   <h2 id={`${id}-heading`} className="mt-2 text-3xl font-black leading-[1.12] tracking-tight lg:text-4xl">{heading}</h2>
                   <p className="mt-3 leading-7 text-slate-700">{project.brief}</p>
                   <OrderPlanner industry={id} />

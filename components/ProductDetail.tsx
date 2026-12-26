@@ -47,6 +47,7 @@ type ProductDetailProps = {
 export default function ProductDetail({ product }: ProductDetailProps) {
   const minimum = product.minimumOrderQuantity.toLocaleString("en-US");
   const featured = prioritySlugs.includes(product.slug);
+  const brief = industryBriefs[product.slug];
   const isReadyStock = product.availability === "ready-stock";
   const detailsOnRequest = product.detailsOnRequest === true;
   const gallery = getProductGallery(product);
@@ -224,6 +225,11 @@ export default function ProductDetail({ product }: ProductDetailProps) {
               Request price & samples →
             </TrackedLink>
             <WhatsAppButton context="product" productName={product.name} />
+            {brief && !featured && (
+              <a href="#industry-question" className="mt-4 block text-sm font-bold text-blue-700! underline! underline-offset-4">
+                {brief.question}
+              </a>
+            )}
           </div>
         </div>
       </section>
@@ -360,7 +366,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
             </p>
           </div>
           <div className="rounded-[2rem] border border-slate-200 bg-[#f8fafc] p-6 shadow-sm sm:p-8">
-            <ProductInquiryForm productName={product.name} stockItem={isReadyStock} showArtwork={featured} quoteOptions={industryBriefs[product.slug]?.options} />
+            <ProductInquiryForm productName={product.name} stockItem={isReadyStock} showArtwork={featured || !!brief} quoteOptions={brief?.options} />
           </div>
         </div>
       </section>
@@ -418,14 +424,63 @@ type IndustryBriefData = {
   label: string;
   guide: string;
   guideLabel: string;
+  options: string[];
+} & ({ photo?: never } | {
   photo: string;
   anchor: string;
   alt: string;
   proof: string;
-  options: string[];
-};
+});
 
 const industryBriefs: Partial<Record<string, IndustryBriefData>> = {
+  "house-squishy": {
+    industry: "Real estate promotional gifts",
+    question: "Which roof fits your real estate logo?",
+    design: "Try the full agency name on the wide charcoal roof. On the compact teal house, the chimney leaves a smaller area for a short mark. If the cottage artwork is the main attraction, try the agent’s contact details on a separate card.",
+    sample: "Ask for an actual-size print layout with the usable width marked. Stand a decorated sample behind a stack of listing sheets, then place it in the key handover box. Check that both ends of the name are visible and the lid clears the chimney.",
+    example: "We need 1,000 identical houses with one brokerage logo. Please compare the wide and compact roofs as alternatives. We will pack 120 in closing kits and use the balance at open houses.",
+    label: "Calculate gifts for viewings and closings",
+    guideLabel: "Check both roof layouts and the gift box",
+    options: [
+      "Compare the wide roof and compact roof at the same quantity.",
+      "Mark the printable roof area in millimeters.",
+      "Show the logo on a printed sample from above and from the front."
+    ],
+    path: "/industries#property",
+    guide: "/resources/custom-house-stress-balls-real-estate"
+  },
+  "custom-tooth-shaped-pu-stress-balls": {
+    industry: "Dental practice promotions",
+    question: "Can the same tooth stress ball work at every branch?",
+    design: "A shared practice logo on a white molar lets offices transfer unused stock. Try the clinic address on a separate card. If each branch needs its own printed name, send the longest version first and ask for the minimum per print.",
+    sample: "Place a wrapped sample in a reception tray. Check whether the wrapper seam covers the mark. Lift it by the base and see which letters disappear under your thumb. Request another position if the name is hard to read.",
+    example: "Please quote 1,000 white molars with one practice logo. Show the mark on the broad side and the crown, and list any extra charges for packing by branch.",
+    label: "Estimate how long your stock will last",
+    guideLabel: "Review the clinic print and restocking checklist",
+    options: [
+      "Show my clinic name at actual print size.",
+      "Compare a side print with a short mark on the crown.",
+      "Price separate carton labels for each branch."
+    ],
+    path: "/industries#dental",
+    guide: "/resources/custom-tooth-stress-balls-dental-clinics"
+  },
+  "custom-football-player-slow-rising-squishy": {
+    industry: "Sports club merchandise",
+    question: "How much space does the jersey number need?",
+    design: "The football sits beside the first digit on this No. 17 concept. A wider number may need more space. Mark the jersey number and team crest on front and side views of your authorized design.",
+    sample: "Hold the packed figure at the distance a shopper would see it. Check both digits against the jersey color, then squeeze the unboxed sample across the ball and forearm. Watch the join as the foam recovers.",
+    example: "Our club needs 1,250 home giveaways and 750 away giveaways. Please compare two jersey colors at their respective minimums with one uniform and two printed sleeves.",
+    label: "Estimate home and away quantities",
+    guideLabel: "Check uniform colors, numbers and the grip",
+    options: [
+      "Quote home and away jersey colors separately.",
+      "Compare one uniform with two printed sleeve designs.",
+      "Show the jersey number and ball from the front and side."
+    ],
+    path: "/industries#sports",
+    guide: "/resources/custom-football-player-squishies-sports-clubs"
+  },
   "custom-bull-mascot-stress-toy": {
     industry: "Financial promotional gifts",
     question: "Where should a logo go on a custom bull stress ball?",
@@ -505,15 +560,17 @@ function IndustryBrief({ slug }: { slug: string }) {
         </div>
       </div>
       <div className="space-y-5">
-        <figure className="flex items-start gap-4">
-          <Image src={"/images/cases/custom-pu/" + brief.photo + ".jpg"} alt={brief.alt} width={1200} height={1600}
-            sizes="(min-width: 640px) 136px, 96px" className="w-24 shrink-0 rounded-xl sm:w-[136px]" />
-          <figcaption className="min-w-0 text-sm leading-6 text-slate-700">
-            <strong className="mb-1 block text-slate-950">Related physical sample</strong>
-            {brief.proof}
-            <Link href={"/custom-pu-squishy-case-studies#" + brief.anchor} className="mt-2 block font-bold text-blue-700! underline! underline-offset-4">See the case photo →</Link>
-          </figcaption>
-        </figure>
+        {brief.photo && (
+          <figure className="flex items-start gap-4">
+            <Image src={"/images/cases/custom-pu/" + brief.photo + ".jpg"} alt={brief.alt} width={1200} height={1600}
+              sizes="(min-width: 640px) 136px, 96px" className="w-24 shrink-0 rounded-xl sm:w-[136px]" />
+            <figcaption className="min-w-0 text-sm leading-6 text-slate-700">
+              <strong className="mb-1 block text-slate-950">Related physical sample</strong>
+              {brief.proof}
+              <Link href={"/custom-pu-squishy-case-studies#" + brief.anchor} className="mt-2 block font-bold text-blue-700! underline! underline-offset-4">See the case photo →</Link>
+            </figcaption>
+          </figure>
+        )}
         <aside className="rounded-3xl bg-blue-50 p-6 text-slate-900">
           <h3 className="text-lg font-bold">Example request for a quote</h3>
           <p className="my-4 leading-7">{brief.example}</p>

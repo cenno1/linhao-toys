@@ -405,4 +405,414 @@ export const industryGuides = {
       }
     ]
   },
+  property: {
+    slug: "custom-house-stress-balls-real-estate",
+    title: "Can the same house stress ball work for open houses and closing gifts?",
+    seoTitle: "Custom House Stress Balls for Real Estate Giveaways",
+    description: "Plan 1,000 house stress balls for 24 open houses and 120 closing gifts. Compare two roof logo layouts and test what buyers see when they open the box.",
+    eyebrow: "Real estate giveaways",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    readTime: "4 min read",
+    keywords: [
+      "custom house stress balls",
+      "real estate promotional gifts",
+      "open house giveaways",
+      "house shaped stress balls with logo",
+      "real estate closing gifts"
+    ],
+    quickAnswer: "Use one slow-rising PU house with a brokerage logo that reads clearly on the welcome table and inside the closing gift box. Count one giveaway per visiting household at each open house and one per closing kit. In this example, 864 open house giveaways plus 120 closing gifts use 984 of the 1,000 pieces, leaving 16 spares.",
+    sections: [
+      {
+        heading: "How many houses should go to each agent?",
+        paragraphs: [
+          "Suppose your brokerage plans 24 open houses with 36 visiting households at each. Give the host 36 pieces for each event. A couple touring together takes one. If two agents share the listing, name one person to hand out the gifts so both agents can use the same tally.",
+          "Set aside the closing gifts first. Each key handover kit gets its own house, even if the buyer previously took one home from a viewing. These are two separate gifts in this plan."
+        ],
+        table: {
+          columns: [
+            "Use",
+            "How to count",
+            "Pieces"
+          ],
+          stackOnMobile: true,
+          rows: [
+            [
+              "Open house welcome tables",
+              "24 events × 36 visiting households × 1 gift",
+              "864"
+            ],
+            [
+              "Closing gift boxes",
+              "120 kits × 1 house",
+              "120"
+            ],
+            [
+              "Total allocated",
+              "864 + 120",
+              "984"
+            ],
+            [
+              "Office reserve",
+              "1,000 ordered less 984 allocated",
+              "16"
+            ]
+          ]
+        }
+      },
+      {
+        heading: "Will the full brokerage name fit on the roof?",
+        paragraphs: [
+          "Make a small display board with two roof outlines. Ask the supplier for each roof’s usable print width and height in millimeters. Mark the chimney, rounded edges and any area the printer needs to leave clear. The catalog images below show the shapes. Use the supplier’s measurements to draw the outlines at actual size.",
+          "Print the full brokerage name and the approved short logo on separate slips of paper. Try each on both outlines. Fold the board along the ridges to match the roof slopes and set it beside a stack of listing sheets. Ask a colleague standing on the visitor’s side of the table to read the name aloud. Note which letters they miss or which part of the logo the sheets hide.",
+          "If the full name needs two lines, check that the lower line stays above the curved roof edge. A short mark on the house can leave room on the accompanying card for the full office name, agent and phone number."
+        ],
+        comparison: [
+          {
+            image: "/images/products/house-squishy/linhao-house-squishy-logo-mockup.png",
+            alt: "White house with a red door and a white LINHAO logo mockup on the teal roof below a red chimney",
+            label: "Compact roof for a short logo",
+            caption: "LINHAO logo placement mockup. Use the space below the chimney to try a short wordmark, then check the print on a physical sample.",
+            href: "/products/house-squishy"
+          },
+          {
+            image: "/images/products/house-squishy/dark-roof-house-stress-ball.png",
+            alt: "White house with a wide blank charcoal roof, red front door and red chimney behind the roof ridge",
+            label: "Wide roof for a longer name",
+            caption: "Try a single line across the blank roof. Check the first and last letters against the printable margins.",
+            href: "/products/house-squishy"
+          }
+        ]
+      },
+      {
+        heading: "What will the buyer see when the closing box opens?",
+        paragraphs: [
+          "Pack a decorated sample with the key envelope, welcome note and filler you intend to use. Close the box, carry it by the handle or place it in the handover bag, then have someone else open it. Photograph that first view before anyone straightens the contents.",
+          "A house that looks upright on a table can tip onto its roof in a deep box. If the envelope slides over the logo, give the envelope its own pocket or move it under the insert. Repeat the carry test with the revised arrangement."
+        ],
+        checklist: [
+          "Read the brokerage mark from the open box without lifting the house.",
+          "Check that the lid closes without pressing down on the chimney.",
+          "Remove the key envelope and check the printed roof for scuffs or creases.",
+          "Save the approved overhead photo with the packing instructions for the closing team."
+        ]
+      },
+      {
+        heading: "What should the brokerage request in its quote?",
+        paragraphs: [
+          "Ask for two alternative quotes at 1,000 pieces each so you can choose one design. Send the full name for the wide roof and the short logo for the compact roof. LINHAO’s minimum is 1,000 pieces per shape and color. The allocation above assumes a single house design, color and print for the whole order.",
+          "Include the inside dimensions of the closing box, a photo of its contents, the delivery postcode and the first date an agent needs stock. Ask for the printed sample, tooling, individual packaging and freight to be priced separately. If the office will assemble its own closing kits, say so in the brief."
+        ],
+        quoteFor: "Custom house stress balls for open houses and closing gifts",
+        quoteHref: "/products/house-squishy#quote-form"
+      }
+    ],
+    faqs: [
+      {
+        question: "What if attendance rises to 37 households per event?",
+        answer: "An extra household at each of 24 events adds 24 pieces. With 120 closing gifts, the new total is 1,008. The 16 spares cover the first 16 extra visits. Ask for an updated quantity or adjust the number of events receiving giveaways."
+      },
+      {
+        question: "Can several agents use the same house with different contact details?",
+        answer: "Keep the brokerage mark on the roof and let each agent add a business card. If names must appear on the houses, send the quantities and artwork for each agent and confirm print minimums and setup charges before combining them."
+      },
+      {
+        question: "How do we handle households touring several listings on one weekend?",
+        answer: "The example allows one gift per household at each event. For a shared weekend tour, you can offer one gift at the first stop and mark the tour card when collected. Use the expected number of distinct households across the tour when revising the order."
+      }
+    ],
+    relatedLinks: [
+      {
+        label: "Adjust the real estate giveaway quantities",
+        href: "/industries#property"
+      },
+      {
+        label: "Compare house shapes and roof designs",
+        href: "/products/house-squishy"
+      },
+      {
+        label: "Review logo printing and packaging options",
+        href: "/resources/custom-squishy-toy-logo-printing-packaging-guide"
+      },
+      {
+        label: "Plan the sample and delivery schedule",
+        href: "/resources/custom-toy-production-lead-time-guide"
+      }
+    ]
+  },
+  dental: {
+    slug: "custom-tooth-stress-balls-dental-clinics",
+    title: "How should dental clinics choose and restock custom tooth stress balls?",
+    seoTitle: "Custom Tooth Stress Balls for Dental Clinics | Buyer Guide",
+    description: "Check a clinic name on the side and crown of a tooth-shaped stress ball. See how long 1,000 giveaways last across three branches and when to reorder.",
+    eyebrow: "Dental clinic giveaways",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    readTime: "4 min read",
+    keywords: [
+      "custom tooth stress balls",
+      "tooth shaped stress balls",
+      "dental clinic giveaways",
+      "dental promotional products"
+    ],
+    quickAnswer: "Start with the longest clinic name. Try it on the broad side of a sample and check the curved crown separately with a short mark. If branches can share one print, they can move stock between locations. At 180 giveaways a month, 1,000 pieces cover five full months with 100 left.",
+    sections: [
+      {
+        heading: "Which part of the tooth will people see first?",
+        paragraphs: [
+          "Set a tooth-shaped PU stress ball where staff will hand it out. Stand across the counter, then look down into the giveaway tray. From across the counter the broad side faces you. From above, the grooves across the crown can split a line of lettering.",
+          "In the reference below, the blue mark sits low on the side. Try the same spot on your sample. Pick it up by the base and check whether your thumb covers the clinic name. If it does, ask to see the print moved up and check where the first and last letters meet the curve."
+        ],
+        figure: {
+          image: "/images/products/custom-tooth-shaped-pu-stress-balls/white-molar-logo-reference.png",
+          alt: "Two white molar shapes with rounded crowns and a small blue mark low on the side of one tooth",
+          caption: "Logo placement reference only. The blue print shows the space near the base of the molar. No customer endorsement is implied.",
+          href: "/products/custom-tooth-shaped-pu-stress-balls",
+          linkLabel: "See the tooth shape and print options"
+        }
+      },
+      {
+        heading: "Can someone read the whole clinic name in one glance?",
+        paragraphs: [
+          "Give the supplier the shortest and longest names in your group. Request actual-size layouts showing print width and letter height in millimeters. Keep the letter height the same for the first comparison so you can see where the longer name runs out of space.",
+          "Ask a colleague who has not seen the artwork to read each candidate aloud from the handout position. Record any missing letters. Repeat the check on the physical printed sample before approval."
+        ],
+        table: {
+          columns: [
+            "Sample check",
+            "How to test it",
+            "What to record"
+          ],
+          stackOnMobile: true,
+          rows: [
+            [
+              "Short name on the broad side",
+              "Place the tooth upright and face the print toward the visitor.",
+              "Can the reader see the first and last letters without turning the tooth?"
+            ],
+            [
+              "Longest branch name on the same side",
+              "Try the full name on one line, then put the branch on a second line.",
+              "Which version keeps the location legible when a hand holds the base?"
+            ],
+            [
+              "Short mark on the crown",
+              "Look down at the sample in the tray. Turn it a quarter turn and check again.",
+              "Does a groove cut through a letter or divide the symbol?"
+            ],
+            [
+              "Final print in its wrapper",
+              "Seal a sample in the proposed packaging and place it under the reception lights.",
+              "Does a fold, label or reflection hide the name?"
+            ]
+          ]
+        }
+      },
+      {
+        heading: "Can three branches draw from one batch?",
+        paragraphs: [
+          "If a location might move or change its phone number, consider printing the group name on every tooth. Each branch can add its own contact card. A slow month at one office then leaves usable stock for a busier location.",
+          "Suppose three branches hand out 90, 60 and 30 pieces a month. Start each with one month of stock and keep 820 of the 1,000 pieces centrally. Count those first 180 as a transfer until the branches give them away. Counting both the transfer and the handout as usage would double the apparent demand."
+        ]
+      },
+      {
+        heading: "How long will 1,000 giveaways last at 180 per month?",
+        paragraphs: [
+          "This example assumes 1,000 usable pieces on hand, no incoming deliveries and steady monthly handouts across all three locations. Five months use 900 pieces. The remaining 100 leave a shortfall of 80 in month six."
+        ],
+        table: {
+          columns: [
+            "Planning period",
+            "Pieces needed",
+            "Stock after handouts"
+          ],
+          stackOnMobile: true,
+          rows: [
+            [
+              "Months 1 through 4",
+              "4 × 180 = 720",
+              "1,000 − 720 = 280 left"
+            ],
+            [
+              "Month 5",
+              "180",
+              "280 − 180 = 100 left"
+            ],
+            [
+              "Month 6",
+              "180",
+              "100 available · 80 short"
+            ]
+          ]
+        }
+      },
+      {
+        heading: "When should the group start a repeat order?",
+        paragraphs: [
+          "Ask the supplier how long a repeat order will take from artwork confirmation through delivery. Include the time to distribute cartons from the central store to the branches. Estimate handouts over that whole period and add any reserve the group wants to keep.",
+          "Compare that figure with usable stock on hand across all locations after subtracting pieces set aside for events. Start the reorder when available stock reaches that level. The 80-piece gap in the example tells you how many giveaways month six would miss. LINHAO’s minimum order is 1,000 pieces per shape and color."
+        ],
+        checklist: [
+          "Record opening stock, transfers in and out, actual giveaways and the closing count for each branch.",
+          "Check which stock can move between branches and list upcoming events separately.",
+          "Send the approved print file, a photo of the signed-off sample, the quantity per version and the date each location needs its cartons."
+        ],
+        quoteFor: "Custom tooth-shaped PU stress balls for dental clinic giveaways",
+        quoteHref: "/products/custom-tooth-shaped-pu-stress-balls#quote-form"
+      }
+    ],
+    faqs: [
+      {
+        question: "Can the full clinic name go on the crown?",
+        answer: "Ask for a top view with the grooves marked on the artwork. If any letter crosses a groove, test the name on the broad side and reserve the crown for a smaller symbol. Confirm the final position on a printed sample."
+      },
+      {
+        question: "Can one order include different logos for each branch?",
+        answer: "Send the artwork and quantity for each logo. Ask for the print minimum and setup cost for each version before combining quantities. LINHAO’s minimum is 1,000 pieces per shape and color."
+      },
+      {
+        question: "What changes if we already have stock at the branches?",
+        answer: "Count usable pieces at each branch and add the central balance. For example, 120 usable pieces carried over plus 1,000 new arrivals give you 1,120. At 180 handouts per month, that covers six full months with 40 left, provided every branch can use the same print."
+      }
+    ],
+    relatedLinks: [
+      {
+        label: "Plan a dental clinic giveaway",
+        href: "/industries#dental"
+      },
+      {
+        label: "Review custom tooth-shaped PU stress balls",
+        href: "/products/custom-tooth-shaped-pu-stress-balls"
+      },
+      {
+        label: "Compare logo printing and packaging options",
+        href: "/resources/custom-squishy-toy-logo-printing-packaging-guide"
+      },
+      {
+        label: "Check a sample before production",
+        href: "/resources/custom-squishy-toy-sample-approval-checklist"
+      }
+    ]
+  },
+  sports: {
+    slug: "custom-football-player-squishies-sports-clubs",
+    title: "How should an American football club order home and away mascot squishies?",
+    seoTitle: "Custom Football Player Squishies in Home and Away Jerseys",
+    description: "Plan a club order for 1,250 home and 750 away giveaways. Check jersey colors, number visibility and the fit of the football under the mascot’s arm.",
+    eyebrow: "American football clubs",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    readTime: "4 min read",
+    keywords: [
+      "custom football player squishies",
+      "football mascot stress balls",
+      "custom jersey number stress toys",
+      "football club giveaways"
+    ],
+    quickAnswer: "For 1,250 home and 750 away giveaways, two jersey colors require an order of 2,250 figures. LINHAO’s custom PU minimum is 1,000 pieces per shape and color. That leaves 250 extra away figures. If the club can use one uniform for both games, ask for 2,000 identical figures with separate home and away packaging. Confirm each packaging minimum and print charge.",
+    sections: [
+      {
+        heading: "Can fans read the number with the ball tucked under the arm?",
+        paragraphs: [
+          "Start with the pose. In this quarterback concept, the football sits close to the first digit of 17. Trace the inside edge of the ball and the opposite glove on a front view at the proposed toy size. The space between those lines tells the artist how much room the jersey number has.",
+          "Try your actual digits in that space. If the club uses 88, the first 8 may run behind the ball. Ask the designer to show the number from the front and from the ball side. Have someone read it from a packed sample on the club shop counter before showing them the artwork."
+        ],
+        figure: {
+          image: "/images/products/custom-football-player-slow-rising-squishy/teal-quarterback-17.png",
+          alt: "AI-generated quarterback concept in a teal jersey with white 17, gold sleeve stripes and a brown football tucked under one arm",
+          caption: "AI-generated design concept. Use the gap between the football and the white 1 to discuss number placement. Check the actual clearance on a physical sample.",
+          href: "/products/custom-football-player-slow-rising-squishy",
+          linkLabel: "Review the No. 17 football player concept"
+        }
+      },
+      {
+        heading: "Does the away game need its own jersey color?",
+        paragraphs: [
+          "Suppose a club wants 1,250 figures for its home opener and 750 for supporters traveling to an away game. The merchandise team wants teal at home and white away. The same pose can serve both games, but each jersey color has its own minimum.",
+          "Ask the team where the away colors need to appear in a fan photo. If fans will hold up the unboxed player, a white sleeve around the package disappears from the shot. If the gift stays in its pack until after the trip, that sleeve may do the job."
+        ],
+        table: {
+          columns: [
+            "Order option",
+            "Figures to order",
+            "What the club needs to confirm"
+          ],
+          stackOnMobile: true,
+          rows: [
+            [
+              "Home and away uniforms",
+              "1,250 teal and 1,000 white, totaling 2,250",
+              "Where the 250 extra white figures will go and who approves each uniform sample"
+            ],
+            [
+              "One club uniform with two sleeves",
+              "2,000 identical figures with the same jersey number",
+              "Separate print minimums and assembly costs for 1,250 home sleeves and 750 away sleeves"
+            ]
+          ]
+        }
+      },
+      {
+        heading: "How do we approve the colors on both jerseys?",
+        paragraphs: [
+          "Send an approved fabric swatch or club color reference for each uniform. Mark the jersey, sleeve stripes, digits and trim separately. For example, a white 17 on teal could become a teal 17 on white. Check whether the gold stripe stays visible against the lighter sleeve.",
+          "Place the two decorated foam samples beside the club references under the same light. Then check them in the shop lighting. Record any change by part, such as a darker number or a wider gap between sleeve stripes. Keep the approved sample for each uniform with its dated artwork."
+        ]
+      },
+      {
+        heading: "What happens where the football meets the glove and arm?",
+        paragraphs: [
+          "Request a close side view of the ball, glove and torso. Ask the factory to show how those areas connect and mark the narrowest section on the design. On the physical sample, watch that section while someone closes a hand around the player and lets go."
+        ],
+        checklist: [
+          "Photograph the ball side and the jersey front before squeezing. Include the edge of the glove and both digits.",
+          "Squeeze across the torso, release fully and let the foam recover. Repeat with a grip over the ball and forearm.",
+          "Look for an opening at the join, a lasting crease or brown color transfer onto the glove. Check whether the arm returns to its original position.",
+          "Read the number again and compare the paint edges with the first photo. Mark any issue on the image and check the revised sample with the same grip."
+        ]
+      },
+      {
+        heading: "What should the club send with its quote request?",
+        paragraphs: [
+          "Use a club character and uniform graphics cleared for this merchandise. Identify who can approve the team marks, sponsor logos and any player name or likeness. If a player design is awaiting permission, ask the artist to prepare an original club mascot for review.",
+          "“Please quote 1,250 home and 1,000 away PU figures in the same pose. Also quote 2,000 identical figures with 1,250 home sleeves and 750 away sleeves. Show the cost of each print setup and decorated sample. Please confirm the jersey number width and send a side view of the football against the arm.”",
+          "Attach the target height, jersey artwork and delivery details for each game. State where to send the extra 250 away figures if the club selects both uniforms."
+        ],
+        quoteFor: "Custom football player squishies for home and away games",
+        quoteHref: "/products/custom-football-player-slow-rising-squishy#quote-form"
+      }
+    ],
+    faqs: [
+      {
+        question: "Can the club keep one jersey color and use several numbers?",
+        answer: "Send a count for each number and ask which digits can be printed on the same figure. Confirm the minimum, setup cost and proof for each print. Raised digits may require a tooling change."
+      },
+      {
+        question: "How can we keep the two-color order at 2,000 pieces?",
+        answer: "Order 1,000 of each color if the home crowd can receive a mix. Allocate 1,000 teal and 250 white figures to the home opener and reserve 750 white figures for the away game. Label the two white allocations separately."
+      },
+      {
+        question: "What if the club wants the ball on the other side?",
+        answer: "Ask for a new front and side view. Moving the ball can obscure the second digit and change where the forearm joins the body. Confirm the effect on tooling and check the revised pose on a physical sample."
+      }
+    ],
+    relatedLinks: [
+      {
+        label: "Explore sports club merchandise",
+        href: "/industries#sports"
+      },
+      {
+        label: "Review the custom football player squishy",
+        href: "/products/custom-football-player-slow-rising-squishy"
+      },
+      {
+        label: "Check painted details after handling",
+        href: "/resources/custom-pu-squishy-paint-rubbing-off-guide"
+      },
+      {
+        label: "Use the physical sample approval checklist",
+        href: "/resources/custom-squishy-toy-sample-approval-checklist"
+      }
+    ]
+  },
 } satisfies Record<string, BuyerGuide>;

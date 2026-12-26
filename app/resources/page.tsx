@@ -191,7 +191,7 @@ export default function ResourcesPage() {
               Planning a custom design or a wholesale order? Compare supplier quotes, decide what to check on a sample and choose packaging for your store.
             </p>
             <Link href="/industries" className="mt-3 inline-block py-2 text-sm font-bold text-blue-200! hover:underline!">
-              Plan quantities by industry <span aria-hidden="true">→</span>
+              Try the six industry order planners <span aria-hidden="true">→</span>
             </Link>
           </div>
           <Link href="/case-studies/ultra-soft-slow-rebound-squishy" className="group flex items-center gap-4 rounded-2xl border border-white/15 bg-white/5 p-3 transition-colors hover:bg-white/10 sm:gap-5 sm:p-4">

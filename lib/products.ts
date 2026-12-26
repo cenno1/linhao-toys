@@ -56,8 +56,8 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     "category": "House-Shaped Stress Balls / Custom Logo Gifts",
     "tag": "Roof logo option",
     "note": "Put your logo on the roof of a slow-rising PU foam house. Choose a wide roof for a long company name, a compact house for a short logo, or a round cottage with painted garden details. Orders start at 1,000 pieces.",
-    "seoTitle": "Custom House Squishy | PU Foam House Stress Balls",
-    "seoDescription": "Order slow-rising PU foam house stress balls with your logo. Compare three house designs for real estate, construction and insurance giveaways. MOQ 1,000 pieces.",
+    "seoTitle": "House Squishy | Custom Real Estate Stress Balls",
+    "seoDescription": "Compare three slow-rising PU house stress balls with a custom roof logo for open houses and closing gifts. Request a printed sample and a quote from 1,000 pieces.",
     "alt": "Custom house squishy with white walls, a red door and a LINHAO logo mockup on the teal roof",
     "keywords": [
       "house squishy",
@@ -94,7 +94,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
         "label": "Round cottage, front and back"
       }
     ],
-    "lastModified": "2026-12-13",
+    "lastModified": "2026-12-26",
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -365,8 +365,8 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     "tag": "Custom Dental Logo · MOQ 1,000",
     "customMaterial": "PU",
     "note": "Source a custom tooth shaped PU stress ball for dental-practice giveaways, dental trade shows and branded gift programs. The white molar reference has a rounded crown, molded grooves and broad sides for logo decoration. Choose a plain molar or develop an original smiling tooth character, with custom foam softness, colors and packaging. Reference printing illustrates logo placement; your order uses your approved artwork. The smiling illustration is an AI-generated design concept, not a product photograph. MOQ is 1,000 pieces per shape and per color. Sampling takes 12–15 days and bulk production takes 25–30 days, subject to the confirmed schedule; approval, sample shipment and freight transit are separate. Send the target dimensions, quantity split, logo file, packaging choice, delivery postcode and arrival date for a wholesale quotation. Approve the shape, squeeze feel, recovery and print legibility on a physical sample before production.",
-    "seoTitle": "Tooth-Shaped PU Stress Balls | Custom Dental Logo Gifts",
-    "seoDescription": "Custom tooth shaped PU stress balls for dental logo gifts and wholesale promotions. Choose molar shape, foam feel, colors and packaging. MOQ 1,000 per shape and color.",
+    "seoTitle": "Custom Tooth Stress Balls | Dental Clinic Giveaways",
+    "seoDescription": "Order tooth-shaped PU stress balls with a dental practice logo. Choose a white molar or smiling design and check the print on a sample. MOQ 1,000 per shape and color.",
     "alt": "Two white molar-shaped stress ball references showing molded crown grooves and a blue dental logo placement example",
     "keywords": [
       "tooth shaped PU stress ball",
@@ -395,7 +395,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
         "label": "AI-generated design concept — not a product photograph"
       }
     ],
-    "lastModified": "2026-12-06",
+    "lastModified": "2026-12-26",
     "featured": true,
     "detailsOnRequest": true,
     "filterGroup": "squishy"
@@ -964,8 +964,8 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
   "tag": "Custom Athlete Design · PU Foam",
   "customMaterial": "PU",
   "note": "Create a slow-rising PU football mascot with your own jersey number, colors and expression. This AI-generated concept shows a smiling quarterback in a teal No. 17 jersey holding a football against his side. Send your authorized artwork, target size and quantity for a quote. Review the grip, painted details and foam recovery on a physical sample before production.",
-  "seoTitle": "Custom Mascot Stress Balls | Football Player PU Squishy",
-  "seoDescription": "Custom mascot stress balls in slow-rising PU foam. Personalize football player figures, jersey colors, numbers and packaging. Request a custom project quote.",
+  "seoTitle": "Custom Football Player Stress Balls | Team Mascot Squishies",
+  "seoDescription": "Plan custom football player squishies in slow-rising PU foam for sports clubs. Compare home and away jerseys, team numbers and packaging from 1,000 per shape and color.",
   "alt": "Smiling football player squishy concept with short brown hair, a teal number 17 jersey and a football under one arm",
   "keywords": [
     "custom mascot stress balls",
@@ -986,7 +986,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     }
   ],
   "referenceSize": "Custom size confirmed on the approved sample",
-  "lastModified": "2026-12-17",
+  "lastModified": "2026-12-26",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
