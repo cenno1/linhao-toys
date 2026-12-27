@@ -64,6 +64,46 @@ const concepts = [
   { slug: "custom-piggy-bank-stress-ball", label: "Piggy bank" },
 ];
 
+const corporateGifts = [
+  { slug: "custom-coffee-cup-stress-ball", label: "Coffee cup", event: "Café openings", detail: "Check that the full café name fits on the front of the sleeve." },
+  { slug: "custom-passenger-jet-stress-ball", label: "Passenger jet", event: "Route launches", detail: "Put your airline name below the windows and the route on a souvenir card." },
+  { slug: "custom-excavator-stress-ball", label: "Excavator", event: "Dealer open houses", detail: "Fold the bucket in close to keep the dealer logo visible above the tracks." },
+  { slug: "custom-pill-bottle-stress-ball", label: "Pill bottle", event: "Pharmacy events", detail: "Use the white band for a store logo. The foam cap stays fixed." },
+  { slug: "custom-shipping-container-stress-ball", label: "Cargo container", event: "Freight expos", detail: "Leave a smooth strip between the ribs for a long shipping line name." },
+];
+
+function CorporateGifts() {
+  return (
+    <section id="corporate-gifts" aria-labelledby="gift-heading" className="scroll-mt-24 border-b border-slate-200 bg-white py-10 sm:py-14">
+      <div className="shell">
+        <p className="eyebrow">Corporate gifts · AI design concepts</p>
+        <h2 id="gift-heading" className="mt-3 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Five ways to put your logo on a stress ball</h2>
+        <p className="mt-3 max-w-3xl leading-7 text-slate-700">Choose a shape to see what to send for a quote and what to check on your first PU foam sample.</p>
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+          {corporateGifts.map(({ slug, label, event, detail }) => {
+            const product = products.find(item => item.slug === slug);
+            if (!product) return null;
+            return (
+              <li key={slug}>
+                <Link href={`/products/${slug}`} className="group flex h-full items-center gap-4 rounded-xl border border-slate-200 p-3 transition-colors hover:border-blue-400 focus-visible:outline-2 focus-visible:outline-blue-700 sm:flex-col sm:items-start sm:p-4">
+                  <Image src={product.images.hero} alt={product.alt} width={480} height={480}
+                    sizes="(min-width: 1024px) 195px, (min-width: 640px) 28vw, 28vw"
+                    className="aspect-square w-[28vw] max-w-32 shrink-0 object-contain sm:mx-auto sm:w-full sm:max-w-48" />
+                  <div>
+                    <p className="text-xs font-bold text-slate-600">{event}</p>
+                    <h3 className="mt-1 text-lg leading-tight font-extrabold text-blue-800 group-hover:underline">{label}&nbsp;<span aria-hidden="true">↗</span></h3>
+                    <p className="mt-2 text-sm leading-5 text-slate-700">{detail}</p>
+                  </div>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 function StressBallHero() {
   return (
     <section className="border-b border-blue-100 bg-linear-to-b from-white from-40% to-blue-50 text-center">
@@ -260,11 +300,12 @@ export default function Page() {
       introduction={intro}
       quoteHref="#logo-quote"
       hero={<StressBallHero />}
-      heroProductSlugs={concepts.map(({ slug }) => slug)}
+      heroProductSlugs={[...concepts, ...corporateGifts].map(({ slug }) => slug)}
       beforeProducts={
         <>
           <nav id="promotional-shape-heading" aria-label="Stress ball buying options" className="scroll-mt-24 border-b border-slate-200 bg-white">
             <div className="shell flex flex-wrap justify-center gap-x-6 gap-y-3 py-4 text-sm font-bold text-blue-800">
+              <a href="#corporate-gifts" className="hover:underline!">Corporate gifts</a>
               <a href="#compare-options" className="hover:underline!">Print vs. mold</a>
               <a href="#products" className="hover:underline!">Industry examples</a>
               <a href="#sports-logo-options" className="hover:underline!">Logo placement</a>
@@ -273,6 +314,7 @@ export default function Page() {
               <a href="#buyer-faq" className="hover:underline!">FAQ</a>
             </div>
           </nav>
+          <CorporateGifts />
           <CompareOptions />
         </>
       }

@@ -29,6 +29,76 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-coffee-cup-stress-ball": {
+    specifications: [
+      { label: "Cup profile", value: "Measure the base and lid diameters separately. The difference determines how much the cup tapers and how the logo sits on the front." },
+      { label: "Sleeve artwork", value: "The colored band is part of the foam design. Center the café mark between its upper and lower edges and keep the smallest letters on the front." },
+      { label: "Counter check", value: "Stand the sample beside your takeaway cup. Compare the lid shape and band height, then check whether the full shop name is visible without turning the toy." },
+    ],
+    customization: ["Cup taper and lid shape", "Band height and color", "Café stamp or shop name", "Opening day card or gift box"],
+    useCases: [
+      "A café chain can pair one branded cup with a different opening offer for each store.",
+      "Coffee roasters can add a foam cup to a wholesale tasting kit alongside a printed roast guide.",
+    ],
+    buyerBrief: ["Front and side photos of your takeaway cup", "Target toy height and lid diameter", "Logo file, band color and quantity per version", "Pack type, delivery postcode and opening date"],
+    packagingAnswer: "If you plan to include a voucher, send its finished size and say whether it folds. Request a packed sample with the offer behind the cup so the card leaves the logo visible.",
+  },
+  "custom-passenger-jet-stress-ball": {
+    specifications: [
+      { label: "Fleet details", value: "Choose the tail symbol, window line or stripe that passengers recognize first. Mark that feature on the artwork so it survives the change to a short, rounded jet." },
+      { label: "Airline name", value: "Send separate left and right views. Keep the text readable on both sides and check where the wing meets the lettering." },
+      { label: "Launch kit fit", value: "Measure the sample across the wingtips and from the base to the top of the tail. These dimensions determine whether the jet fits the welcome box." },
+    ],
+    customization: ["Nose and tail profile", "Wing color and window pattern", "Airline name and tail artwork", "Route card or welcome box"],
+    useCases: [
+      "An airline can present the jet with a souvenir boarding pass for the first flight on a new route.",
+      "Airports can pair the same aircraft design with destination cards for a travel trade event.",
+    ],
+    buyerBrief: ["Authorized livery artwork for both sides and the tail", "Target jet length, wingspan and maximum box height", "Quantity per livery and any destination card versions", "Delivery airport or postcode and launch date"],
+    packagingAnswer: "Request an insert that supports the fuselage and leaves room around both wingtips. Close the sample box with the route card in place and check the tail for pressure marks when you reopen it.",
+  },
+  "custom-excavator-stress-ball": {
+    specifications: [
+      { label: "Digging arm", value: "The proposed boom, bucket and tracks form one foam shape. A folded arm keeps the front compact and leaves the cab visible from the side." },
+      { label: "Dealer logo", value: "Compare a short name above the tracks with a symbol on the rear counterweight. Mark the area that should face visitors at the counter." },
+      { label: "Sample check", value: "Set the sample on its tracks and check for rocking. Squeeze the body, release it and look at the narrow area where the boom meets the cab." },
+    ],
+    customization: ["Cab outline and folded boom position", "Fleet paint and track details", "Side or rear dealer mark", "Individual pack or equipment gift set"],
+    useCases: [
+      "A dealer can match the foam model to the machine on display at a demonstration day.",
+      "A rental company can pair the excavator with a branch contact card for contractor accounts.",
+    ],
+    buyerBrief: ["Machine photos from the side and rear", "Overall length including the bucket and target height", "Dealer artwork, fleet colors and quantities", "Packing format, delivery postcode and show date"],
+    packagingAnswer: "For a display box, specify which side of the cab should face out. Check the total length from the bucket to the rear of the machine so the box closes without pressing the bucket inward.",
+  },
+  "custom-pill-bottle-stress-ball": {
+    specifications: [
+      { label: "Foam shape", value: "The cap and bottle form one solid squeeze toy. A short, wide body leaves room for a simple pharmacy mark." },
+      { label: "Label design", value: "Keep the band limited to the store logo or a short event message. Leave medicine names, directions and prescription details off the artwork." },
+      { label: "Sample check", value: "Read the store name from the front with the bottle upright. Check the narrowest letters against the white band and make sure the pack identifies the item as a foam toy." },
+    ],
+    customization: ["Bottle proportions and fixed cap profile", "Body and band colors", "Pharmacy logo or event mark", "Toy packaging and store insert"],
+    useCases: [
+      "A pharmacy chain can include a logo squeeze toy with an invitation to a new store opening.",
+      "Pharmacy service providers can hand out the toy with a booth card at an industry convention.",
+    ],
+    buyerBrief: ["Store logo and brand colors without patient information", "Target height and width including the cap", "Quantities per color and any store card versions", "Packaging artwork, delivery postcode and event date"],
+    packagingAnswer: "Choose a gift bag or carton that clearly identifies a foam squeeze toy. Use a separate store card for opening details and avoid packaging that resembles a prescription label.",
+  },
+  "custom-shipping-container-stress-ball": {
+    specifications: [
+      { label: "Side panel", value: "Mark the smooth print area on a side drawing before deciding how many ribs to include. Leave a margin at both ends of the company name." },
+      { label: "Door end", value: "Use shallow relief for the doors and locking bars. The end stays closed as part of the solid foam shape." },
+      { label: "Sample check", value: "Look along the long side at an angle. Check whether a raised rib casts a shadow on the first or last letter, then check both corners after a squeeze." },
+    ],
+    customization: ["Container proportions and corner radius", "Rib spacing and door details", "One or two printed sides", "Freight route insert or display box"],
+    useCases: [
+      "A freight forwarder can present a container with a map of a new ocean service at a logistics exhibition.",
+      "Terminal operators can give visitors a desk souvenir in the port’s colors after a facility tour.",
+    ],
+    buyerBrief: ["Target length, width and height of the foam container", "Reference side and door views with logo area marked", "Quantity per color and print layout for each long side", "Packing needs, destination postcode and event date"],
+    packagingAnswer: "For a window box, specify the long side you want buyers to see. Compare the window width with the printed name on a packed sample, especially if the first and last letters sit near the corners.",
+  },
   "custom-delivery-truck-stress-ball": {
     specifications: [
       { label: "Fleet likeness", value: "Mark the cab height, cargo box length and wheel locations on a side photo. The wheels are part of the foam shape and do not roll." },
@@ -2732,6 +2802,11 @@ export function getProductBuyerBrief(product: Product): string[] {
 }
 
 const promotionalStressToySlugs = [
+  "custom-coffee-cup-stress-ball",
+  "custom-passenger-jet-stress-ball",
+  "custom-excavator-stress-ball",
+  "custom-pill-bottle-stress-ball",
+  "custom-shipping-container-stress-ball",
   "custom-delivery-truck-stress-ball",
   "custom-hard-hat-stress-ball",
   "custom-piggy-bank-stress-ball",
@@ -2751,6 +2826,26 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-coffee-cup-stress-ball": [
+      { question: "Can you use our existing coffee sleeve artwork?", answer: "Send the flat artwork and a photo of it wrapped around your cup. We can mark the part that faces forward on the foam version and show where the outer letters would curve away." },
+      { question: "Does the lid come off the coffee cup stress ball?", answer: "No. The lid is part of the solid foam cup. The toy cannot hold a drink." },
+    ],
+    "custom-passenger-jet-stress-ball": [
+      { question: "Can we use one passenger jet design for several new routes?", answer: "Keep the livery the same and print each city pair on a separate card. Send the card quantities by destination so we can check print minimums and quote packing by route." },
+      { question: "Will a detailed airline crest fit on the tail?", answer: "Send the full crest and a simplified version with the proposed tail height. Ask for both at actual print size. If the lettering disappears, put the symbol on the tail and the airline name along the fuselage." },
+    ],
+    "custom-excavator-stress-ball": [
+      { question: "Does the excavator bucket move?", answer: "The bucket stays in a fixed position. Send a side photo with the boom at your preferred angle so we can review the silhouette and its support before tooling." },
+      { question: "Can we show both the equipment brand and our dealership logo?", answer: "Provide approved artwork for both marks and indicate which one should be most prominent. Ask for a side and rear layout so you can compare each logo at its proposed size." },
+    ],
+    "custom-pill-bottle-stress-ball": [
+      { question: "Can the pill bottle stress ball hold tablets?", answer: "No. This design is a solid PU foam promotional toy. It has a fixed cap and no opening." },
+      { question: "Can a long pharmacy name fit on the curved band?", answer: "Send the name in one line and a stacked version. We can compare both on the front at the size you want. If the edges wrap out of view, use a short store mark and print the full name on the insert." },
+    ],
+    "custom-shipping-container-stress-ball": [
+      { question: "Can you model a short and a long freight container?", answer: "Send the finished toy length you want for each version. Different proportions count as separate shapes, so one color of each starts at 1,000 short and 1,000 long containers. Ask for a tooling estimate for each." },
+      { question: "Can a shipping line and a freight forwarder share the same container?", answer: "Request a separate logo on each long side. Send both approved files and identify the side that should face out in the box. Ask for a two-sided print quote and a sample showing both views." },
+    ],
     "custom-delivery-truck-stress-ball": [
       { question: "Can you turn a photo of our delivery truck into a stress ball?", answer: "Send a side view and a front view that you have permission to use. Mark the cab profile, fleet stripe and other details that make the truck recognizable so we can plan which to mold and which to print." },
       { question: "How do we quote a logo on both sides of the truck?", answer: "Provide one layout for each side and specify the print colors. Ask for one-sided and two-sided printing at the same quantity so you can compare the decoration cost." },

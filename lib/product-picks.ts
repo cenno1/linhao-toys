@@ -20,8 +20,13 @@ export const priorityDescriptions: Record<string, string> = {
 // Stable product slugs, independent of the display order of the catalog.
 // The three entries in each row are ordered for comparison by a wholesale buyer.
 export const productPicks: Record<string, [string, string, string]> = {
+  "custom-coffee-cup-stress-ball": ["pu-coffee-cola-cup-slow-rising-squishy", "custom-pill-bottle-stress-ball", "custom-passenger-jet-stress-ball"],
+  "custom-passenger-jet-stress-ball": ["custom-pu-airplane-stress-ball", "custom-shipping-container-stress-ball", "custom-coffee-cup-stress-ball"],
+  "custom-excavator-stress-ball": ["custom-hard-hat-stress-ball", "custom-delivery-truck-stress-ball", "custom-shipping-container-stress-ball"],
+  "custom-pill-bottle-stress-ball": ["custom-tooth-shaped-pu-stress-balls", "custom-coffee-cup-stress-ball", "custom-piggy-bank-stress-ball"],
+  "custom-shipping-container-stress-ball": ["custom-delivery-truck-stress-ball", "custom-passenger-jet-stress-ball", "custom-excavator-stress-ball"],
   "custom-delivery-truck-stress-ball": ["custom-pu-foam-vehicle-squishy", "custom-hard-hat-stress-ball", "custom-piggy-bank-stress-ball"],
-  "custom-hard-hat-stress-ball": ["house-squishy", "custom-delivery-truck-stress-ball", "custom-piggy-bank-stress-ball"],
+  "custom-hard-hat-stress-ball": ["house-squishy", "custom-excavator-stress-ball", "custom-piggy-bank-stress-ball"],
   "custom-piggy-bank-stress-ball": ["custom-bull-mascot-stress-toy", "custom-hard-hat-stress-ball", "custom-delivery-truck-stress-ball"],
   "adult-desk-sensory-squishy": ["sea-salt-blue-coconut-oil-squishy-ball", "custom-eva-geometric-cutout-squeeze-ball", "stretchy-noodle-fidget-toys"],
   "apple-squishy": ["grape-building-block-clay-squishy", "kawaii-smiley-banana-squishy-toys", "fruit-building-block-squishy-assortment"],
@@ -68,7 +73,7 @@ export const productPicks: Record<string, [string, string, string]> = {
   "custom-smiling-burger-squishy": ["pu-coffee-cola-cup-slow-rising-squishy", "custom-food-squishy-fidget-toys", "custom-pickle-squishy-stress-balls"],
   "custom-teddy-bear-plush-keychain": ["custom-bunny-plush-keychain", "mini-fuzzy-character-keychain", "bow-fuzzy-ball-bag-charm"],
   "custom-toast-waffle-pu-squishy-toys": ["custom-pu-toast-squishy-blind-box", "custom-croissant-squishy", "bakery-slow-rise-squishy-assortment"],
-  "custom-tooth-shaped-pu-stress-balls": ["custom-bull-mascot-stress-toy", "premium-custom-pu-character-figure", "custom-football-player-slow-rising-squishy"],
+  "custom-tooth-shaped-pu-stress-balls": ["custom-pill-bottle-stress-ball", "custom-bull-mascot-stress-toy", "premium-custom-pu-character-figure"],
   "custom-tpr-kitten-squishy-multipack": ["cat-soft-rubber-squishy-toys", "stretchable-animal-toys", "crystal-clear-cat-paw-squishy"],
   "custom-tpr-popsicle-butter-cube-squishy": ["custom-crunchy-butter-squishy", "butter-stick", "transparent-gel-cube-squishy"],
   "custom-tpr-squishy-3d-accessories": ["custom-tpr-squishy-brand-inserts", "transparent-gel-cube-squishy", "tpr-slow-rising-dice-squishy-color-box"],
