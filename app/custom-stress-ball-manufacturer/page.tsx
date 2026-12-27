@@ -64,12 +64,27 @@ const concepts = [
   { slug: "custom-piggy-bank-stress-ball", label: "Piggy bank" },
 ];
 
-const corporateGifts = [
-  { slug: "custom-coffee-cup-stress-ball", label: "Coffee cup", event: "Café openings", detail: "Check that the full café name fits on the front of the sleeve." },
-  { slug: "custom-passenger-jet-stress-ball", label: "Passenger jet", event: "Route launches", detail: "Put your airline name below the windows and the route on a souvenir card." },
-  { slug: "custom-excavator-stress-ball", label: "Excavator", event: "Dealer open houses", detail: "Fold the bucket in close to keep the dealer logo visible above the tracks." },
-  { slug: "custom-pill-bottle-stress-ball", label: "Pill bottle", event: "Pharmacy events", detail: "Use the white band for a store logo. The foam cap stays fixed." },
-  { slug: "custom-shipping-container-stress-ball", label: "Cargo container", event: "Freight expos", detail: "Leave a smooth strip between the ribs for a long shipping line name." },
+const giftGroups = [
+  {
+    heading: "Vehicles and heavy equipment",
+    items: [
+      { slug: "custom-forklift-stress-ball", label: "Forklift", event: "Warehouse demos", detail: "Place the dealer name below the cab, clear of both wheel arches." },
+      { slug: "custom-concrete-mixer-truck-stress-ball", label: "Concrete mixer", event: "Ready-mix suppliers", detail: "Compare a level logo with lettering that follows the angle of the drum." },
+      { slug: "custom-excavator-stress-ball", label: "Excavator", event: "Dealer open houses", detail: "Fold the bucket in close to keep the dealer logo visible above the tracks." },
+      { slug: "custom-fire-truck-stress-ball", label: "Fire truck", event: "Station anniversaries", detail: "Use the white stripe for the department name and the cab for the unit number." },
+      { slug: "custom-tire-stress-ball", label: "Tire", event: "Auto service counters", detail: "Put the tire brand on one face and the local shop logo on the other." },
+    ],
+  },
+  {
+    heading: "Freight, travel and retail",
+    items: [
+      { slug: "custom-container-ship-stress-ball", label: "Container ship", event: "First sailings", detail: "Print the shipping line name on the hull and list the ports on a route card." },
+      { slug: "custom-shipping-container-stress-ball", label: "Cargo container", event: "Freight expos", detail: "Leave a smooth strip between the ribs for a long shipping line name." },
+      { slug: "custom-passenger-jet-stress-ball", label: "Passenger jet", event: "Route launches", detail: "Put your airline name below the windows and the route on a souvenir card." },
+      { slug: "custom-coffee-cup-stress-ball", label: "Coffee cup", event: "Café openings", detail: "Check that the full café name fits on the front of the sleeve." },
+      { slug: "custom-pill-bottle-stress-ball", label: "Pill bottle", event: "Pharmacy events", detail: "Use the white band for a store logo. The foam cap stays fixed." },
+    ],
+  },
 ];
 
 function CorporateGifts() {
@@ -77,28 +92,37 @@ function CorporateGifts() {
     <section id="corporate-gifts" aria-labelledby="gift-heading" className="scroll-mt-24 border-b border-slate-200 bg-white py-10 sm:py-14">
       <div className="shell">
         <p className="eyebrow">Corporate gifts · AI design concepts</p>
-        <h2 id="gift-heading" className="mt-3 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Five ways to put your logo on a stress ball</h2>
-        <p className="mt-3 max-w-3xl leading-7 text-slate-700">Choose a shape to see what to send for a quote and what to check on your first PU foam sample.</p>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-          {corporateGifts.map(({ slug, label, event, detail }) => {
-            const product = products.find(item => item.slug === slug);
-            if (!product) return null;
-            return (
-              <li key={slug}>
-                <Link href={`/products/${slug}`} className="group flex h-full items-center gap-4 rounded-xl border border-slate-200 p-3 transition-colors hover:border-blue-400 focus-visible:outline-2 focus-visible:outline-blue-700 sm:flex-col sm:items-start sm:p-4">
-                  <Image src={product.images.hero} alt={product.alt} width={480} height={480}
-                    sizes="(min-width: 1024px) 195px, (min-width: 640px) 28vw, 28vw"
-                    className="aspect-square w-[28vw] max-w-32 shrink-0 object-contain sm:mx-auto sm:w-full sm:max-w-48" />
-                  <div>
-                    <p className="text-xs font-bold text-slate-600">{event}</p>
-                    <h3 className="mt-1 text-lg leading-tight font-extrabold text-blue-800 group-hover:underline">{label}&nbsp;<span aria-hidden="true">↗</span></h3>
-                    <p className="mt-2 text-sm leading-5 text-slate-700">{detail}</p>
-                  </div>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
+        <h2 id="gift-heading" className="mt-3 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Custom stress balls by industry</h2>
+        <p className="mt-3 max-w-3xl leading-7 text-slate-700">Choose a shape to see where your logo fits, what to send for a quote and what to check on your first PU foam sample.</p>
+        {giftGroups.map(({ heading, items }) => (
+          <div className="mt-8" key={heading}>
+            <h3 className="text-xl font-extrabold text-slate-950">{heading}</h3>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+              {items.map(({ slug, label, event, detail }) => {
+                const product = products.find(item => item.slug === slug);
+                if (!product) return null;
+                return (
+                  <li key={slug}>
+                    <Link href={`/products/${slug}`} className="group flex h-full items-center gap-4 rounded-xl border border-slate-200 bg-white p-3 transition-colors hover:border-blue-400 focus-visible:outline-2 focus-visible:outline-blue-700 sm:flex-col sm:items-start sm:p-4">
+                      <Image src={product.images.hero} alt={product.alt} width={480} height={480}
+                        sizes="(min-width: 1024px) 195px, 28vw"
+                        className="aspect-square w-[28vw] max-w-32 shrink-0 object-contain sm:mx-auto sm:w-full sm:max-w-48" />
+                      <div>
+                        <p className="text-xs font-bold text-slate-600">{event}</p>
+                        <h4 className="mt-1 text-lg leading-tight font-extrabold text-blue-800 group-hover:underline">{label}&nbsp;<span aria-hidden="true">↗</span></h4>
+                        <p className="mt-2 text-sm leading-5 text-slate-700">{detail}</p>
+                      </div>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-xl bg-blue-50 px-5 py-4">
+          <p className="max-w-2xl text-sm leading-6 text-slate-800">Have another shape in mind? Send a photo, logo, target size and quantity. Orders start at 1,000 pieces per shape and color.</p>
+          <TrackedLink href="#design-link" method="quote" location="corporate_gifts_design" className="btn btn-outline">Send your design</TrackedLink>
+        </div>
       </div>
     </section>
   );
@@ -300,7 +324,7 @@ export default function Page() {
       introduction={intro}
       quoteHref="#logo-quote"
       hero={<StressBallHero />}
-      heroProductSlugs={[...concepts, ...corporateGifts].map(({ slug }) => slug)}
+      heroProductSlugs={[...concepts, ...giftGroups.flatMap(group => group.items)].map(({ slug }) => slug)}
       beforeProducts={
         <>
           <nav id="promotional-shape-heading" aria-label="Stress ball buying options" className="scroll-mt-24 border-b border-slate-200 bg-white">

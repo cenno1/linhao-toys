@@ -137,7 +137,7 @@ export default function ProductShowcase({
                     alt={p.alt ?? p.name}
                     width={1200}
                     height={900}
-                    style={{ objectFit: p.slug === "custom-food-squishy-fidget-toys" || p.slug === "house-squishy" || p.images.hero.includes("/stretchy-toys/") ? "contain" : imageFit }}
+                    style={{ objectFit: p.madeToOrderConcept || p.slug === "custom-food-squishy-fidget-toys" || p.slug === "house-squishy" || p.images.hero.includes("/stretchy-toys/") ? "contain" : imageFit }}
                     sizes="(max-width: 620px) 50vw, (max-width: 980px) 50vw, 25vw"
                     unoptimized={p.images.hero.includes("ready-stock-halloween-butter-bar-squishy") || p.images.hero.includes("ready-stock-chocolate-bar-squishy") || p.images.hero.includes("squeaky-tongue-popping-animal-squishy")}
                   />

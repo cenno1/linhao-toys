@@ -20,11 +20,16 @@ export const priorityDescriptions: Record<string, string> = {
 // Stable product slugs, independent of the display order of the catalog.
 // The three entries in each row are ordered for comparison by a wholesale buyer.
 export const productPicks: Record<string, [string, string, string]> = {
+  "custom-forklift-stress-ball": ["custom-shipping-container-stress-ball", "custom-excavator-stress-ball", "custom-container-ship-stress-ball"],
+  "custom-concrete-mixer-truck-stress-ball": ["custom-excavator-stress-ball", "custom-tire-stress-ball", "custom-fire-truck-stress-ball"],
+  "custom-fire-truck-stress-ball": ["custom-delivery-truck-stress-ball", "custom-concrete-mixer-truck-stress-ball", "custom-tire-stress-ball"],
+  "custom-tire-stress-ball": ["custom-pu-foam-vehicle-squishy", "custom-fire-truck-stress-ball", "custom-forklift-stress-ball"],
+  "custom-container-ship-stress-ball": ["custom-shipping-container-stress-ball", "custom-passenger-jet-stress-ball", "custom-pu-cruise-ship-squishy"],
   "custom-coffee-cup-stress-ball": ["pu-coffee-cola-cup-slow-rising-squishy", "custom-pill-bottle-stress-ball", "custom-passenger-jet-stress-ball"],
   "custom-passenger-jet-stress-ball": ["custom-pu-airplane-stress-ball", "custom-shipping-container-stress-ball", "custom-coffee-cup-stress-ball"],
-  "custom-excavator-stress-ball": ["custom-hard-hat-stress-ball", "custom-delivery-truck-stress-ball", "custom-shipping-container-stress-ball"],
+  "custom-excavator-stress-ball": ["custom-hard-hat-stress-ball", "custom-concrete-mixer-truck-stress-ball", "custom-forklift-stress-ball"],
   "custom-pill-bottle-stress-ball": ["custom-tooth-shaped-pu-stress-balls", "custom-coffee-cup-stress-ball", "custom-piggy-bank-stress-ball"],
-  "custom-shipping-container-stress-ball": ["custom-delivery-truck-stress-ball", "custom-passenger-jet-stress-ball", "custom-excavator-stress-ball"],
+  "custom-shipping-container-stress-ball": ["custom-delivery-truck-stress-ball", "custom-passenger-jet-stress-ball", "custom-container-ship-stress-ball"],
   "custom-delivery-truck-stress-ball": ["custom-pu-foam-vehicle-squishy", "custom-hard-hat-stress-ball", "custom-piggy-bank-stress-ball"],
   "custom-hard-hat-stress-ball": ["house-squishy", "custom-excavator-stress-ball", "custom-piggy-bank-stress-ball"],
   "custom-piggy-bank-stress-ball": ["custom-bull-mascot-stress-toy", "custom-hard-hat-stress-ball", "custom-delivery-truck-stress-ball"],

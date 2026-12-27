@@ -29,6 +29,76 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-forklift-stress-ball": {
+    specifications: [
+      { label: "Fork position", value: "Measure from the back of the truck to the fork tips. Mark how far the forks should project beyond the mast so we can review their thickness at the proposed toy size." },
+      { label: "Side panel", value: "Place the dealer name on the body below the cab. Leave a gap between the first letter and the front wheel arch." },
+      { label: "Sample check", value: "Set the sample on a desk and check that the truck sits level. Gently squeeze the fork tips together, release them and check that they line up again." },
+    ],
+    customization: ["Mast height and fork length", "Fleet colors and printed cab windows", "Dealer name or equipment logo", "Branch card or demonstration kit"],
+    useCases: [
+      "A material handling dealer can pair the forklift with a demo booking card at a warehouse equipment show.",
+      "A distribution center can give visiting suppliers a miniature in the colors of its own fleet.",
+    ],
+    buyerBrief: ["Front and side photos of your forklift", "Overall length including forks and height to the top of the mast", "Approved dealer artwork, fleet colors and quantity per version", "Kit dimensions, delivery postcode and event date"],
+    packagingAnswer: "For a demo kit, reserve space in front of the mast for the full length of the forks. Ask for a packed sample with the booking card behind the cab so the card edge stays clear of the tips.",
+  },
+  "custom-concrete-mixer-truck-stress-ball": {
+    specifications: [
+      { label: "Drum angle", value: "A side photo shows how high the drum rises behind the cab. Mark the stripe direction and the end where the chute sits so the miniature matches your fleet." },
+      { label: "Company name", value: "Choose whether the lettering follows the drum angle or runs parallel to the road. Compare both layouts at the finished toy size." },
+      { label: "Sample check", value: "View the mixer from both sides with its wheels on a table. Check that the lettering faces the right way on each side and that the stripe clears the name." },
+    ],
+    customization: ["Cab shape and drum angle", "Drum stripe and fleet colors", "One or two printed sides", "Plant contact card or handover box"],
+    useCases: [
+      "A ready-mix concrete supplier can pair a miniature of its trucks with a dispatch card for new contractor accounts.",
+      "A truck dealer can include the mixer in a fleet handover gift for a concrete producer.",
+    ],
+    buyerBrief: ["Left and right views of your cement mixer truck", "Target length and maximum height over the drum", "Drum artwork, cab color and quantity by fleet design", "Packing preference, destination postcode and handover date"],
+    packagingAnswer: "Measure the highest point of the drum before choosing a window box. Ask to see the mixer packed at eye level so you can check that the top edge of the window leaves the whole drum logo visible.",
+  },
+  "custom-fire-truck-stress-ball": {
+    specifications: [
+      { label: "Apparatus profile", value: "Use a broadside photo to show the length of the crew cab and the position of the equipment compartments. Pick the features that distinguish your engine at a glance." },
+      { label: "Station lettering", value: "Reserve the light side panel for the department name. A short unit number can go on the cab door if you want visitors to recognize a particular truck." },
+      { label: "Sample check", value: "Place the foam truck beside a photo of the actual engine. Compare the red and white color split, then check that the compartment outlines leave the lettering clear." },
+    ],
+    customization: ["Crew cab and roof ladder profile", "Department colors and equipment panels", "Station name or unit number", "Open house souvenir card"],
+    useCases: [
+      "A fire department can offer a miniature of its own engine at a station open house.",
+      "A fire apparatus dealer can present a foam truck in the department’s colors at a vehicle handover.",
+    ],
+    buyerBrief: ["Side and roof views of the engine", "Target truck length and height including the ladder", "Approved station name, unit number, colors and quantities", "Intended audience, destination market, packing and event date"],
+    packagingAnswer: "An individual pack with a header card leaves space for an open house date or a station anniversary. Send the audience age range and destination market so the team can review the pack labeling for your event.",
+  },
+  "custom-tire-stress-ball": {
+    specifications: [
+      { label: "Tire proportions", value: "Specify the outside diameter and the width across the tread separately. A wider tread gives the miniature a stockier profile even when the face diameter stays the same." },
+      { label: "Print area", value: "The white center is a solid foam face. Mark its diameter on the drawing so you can judge the logo at the size it will actually print." },
+      { label: "Sample check", value: "Look straight at the sample and compare the black border around the white center on all sides. Turn it over to check the second design if you requested two prints." },
+    ],
+    customization: ["Outside diameter and tread width", "Tread groove pattern", "Center color and dealer artwork", "Counter tray or service voucher pack"],
+    useCases: [
+      "A tire shop can pair a logo stress ball with a seasonal tire change voucher at the service counter.",
+      "A tire distributor can show a distinctive tread pattern on a foam giveaway at an automotive trade show.",
+    ],
+    buyerBrief: ["Straight-on sidewall photo and close-up of the tread", "Target outside diameter, tread width and center diameter", "Artwork for each face and quantities by design and color", "Counter tray or individual pack, postcode and show date"],
+    packagingAnswer: "For a counter display, ask for a shallow tray with a recess for each tire. Check that a packed row stays upright with the dealer names facing shoppers when someone removes one sample.",
+  },
+  "custom-container-ship-stress-ball": {
+    specifications: [
+      { label: "Ship silhouette", value: "Mark the bow, bridge position and height of the container stacks on a side photo. These features help identify the vessel when its length is reduced to fit a hand." },
+      { label: "Hull lettering", value: "Keep the shipping line name on the straight section of the hull. Check where the bow starts to curve so the last letters stay in view from the side." },
+      { label: "Sample check", value: "Set the ship on a desk and check that it sits level. View it from above to compare the order of the cargo colors with your approved deck layout." },
+    ],
+    customization: ["Bow shape and bridge position", "Container rows and cargo colors", "Shipping line name on the hull", "Trade lane map or presentation box"],
+    useCases: [
+      "A shipping line can mark the first sailing of a new service with a ship in its fleet colors.",
+      "A freight forwarder can pair the ship with a map of the ports it serves at a logistics exhibition.",
+    ],
+    buyerBrief: ["Side and overhead references for the vessel", "Length from bow to stern and height to the top of the bridge", "Hull logo, container color layout and quantity per version", "Route card size, packing format, delivery postcode and sailing date"],
+    packagingAnswer: "For a presentation box, ask for an insert that holds the base of the hull. Check the lid clearance above the bridge and tuck the route map behind the vessel so buyers see the company name when the box opens.",
+  },
   "custom-coffee-cup-stress-ball": {
     specifications: [
       { label: "Cup profile", value: "Measure the base and lid diameters separately. The difference determines how much the cup tapers and how the logo sits on the front." },
@@ -2802,6 +2872,11 @@ export function getProductBuyerBrief(product: Product): string[] {
 }
 
 const promotionalStressToySlugs = [
+  "custom-forklift-stress-ball",
+  "custom-concrete-mixer-truck-stress-ball",
+  "custom-fire-truck-stress-ball",
+  "custom-tire-stress-ball",
+  "custom-container-ship-stress-ball",
   "custom-coffee-cup-stress-ball",
   "custom-passenger-jet-stress-ball",
   "custom-excavator-stress-ball",
@@ -2826,6 +2901,26 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-forklift-stress-ball": [
+      { question: "Can the forks on a foam forklift move up and down?", answer: "The forks and mast stay fixed on this one-piece PU foam design. Send a photo of the lift height you prefer so we can check how the forks would connect to the body." },
+      { question: "How can we tell our electric forklift from a propane model in miniature?", answer: "Show the back of each truck. The counterweight outline or the rounded shape of a rear tank can distinguish the two. Ask for a rear view of the proposed design before approving the shape." },
+    ],
+    "custom-concrete-mixer-truck-stress-ball": [
+      { question: "Does the cement mixer drum rotate?", answer: "The drum is molded into the foam truck and stays fixed. Choose the part of the drum artwork you want facing visitors when the mixer sits on a desk." },
+      { question: "Can several ready-mix plants share one truck design?", answer: "Use the same fleet artwork on the truck and put each plant’s dispatch number on a separate card. List the card quantities by plant so we can quote the printing and packing for each location." },
+    ],
+    "custom-fire-truck-stress-ball": [
+      { question: "Can the ladder extend on the fire engine stress ball?", answer: "The ladder forms part of the solid foam roof. Ask for a top view of the design to check how the rungs and rails will look at the proposed size." },
+      { question: "Will our fire department badge fit on the cab door?", answer: "Send an approved badge file and the proposed door width. Review a proof at actual size. If the lettering around the badge is too small to read, use the central symbol on the door and the full crest on the card." },
+    ],
+    "custom-tire-stress-ball": [
+      { question: "Can the tire stress ball show our own tread pattern?", answer: "Send a photo taken squarely across the tread and mark one full repeat. Choose the grooves that make the pattern recognizable so the designer can simplify the finer cuts for a foam sample." },
+      { question: "Can a tire brand and a local dealer share one giveaway?", answer: "Request a different print on each circular face. Supply both approved logos and identify which one should face the customer in the display. Ask for the extra printing cost when comparing quotes." },
+    ],
+    "custom-container-ship-stress-ball": [
+      { question: "Are the cargo containers removable from the ship?", answer: "The stacks and hull form one PU foam piece. You can mark individual stacks in different colors on a deck sketch to show how you want the cargo arranged." },
+      { question: "How can we put a long list of ports on a container ship giveaway?", answer: "Use the hull for a short service name and put the port rotation on a folded route map. If the service changes, you can update the map while keeping the same ship artwork." },
+    ],
     "custom-coffee-cup-stress-ball": [
       { question: "Can you use our existing coffee sleeve artwork?", answer: "Send the flat artwork and a photo of it wrapped around your cup. We can mark the part that faces forward on the foam version and show where the outer letters would curve away." },
       { question: "Does the lid come off the coffee cup stress ball?", answer: "No. The lid is part of the solid foam cup. The toy cannot hold a drink." },
