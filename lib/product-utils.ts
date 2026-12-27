@@ -29,6 +29,48 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  "custom-delivery-truck-stress-ball": {
+    specifications: [
+      { label: "Fleet likeness", value: "Mark the cab height, cargo box length and wheel locations on a side photo. The wheels are part of the foam shape and do not roll." },
+      { label: "Side artwork", value: "Lay out both sides with the truck facing opposite directions. Keep the name readable on each side, even if a stripe or arrow changes direction." },
+      { label: "Sample check", value: "Inspect the print above the wheels and where the box meets the cab. Check that the edges of a long wordmark stay on the flat panel." },
+    ],
+    customization: ["Cab and cargo box proportions", "Fleet colors and wheel graphics", "Separate left and right logo layouts", "Individual bag or printed box"],
+    useCases: [
+      "Freight forwarders can pair a truck with a route card for a logistics exhibition.",
+      "Use a vehicle in fleet colors as a desk gift for a new distribution center opening.",
+    ],
+    buyerBrief: ["Front and side views of the delivery vehicle", "Target length and quantity per color", "Left and right artwork with text direction marked", "Pack type, destination postcode and event date"],
+    packagingAnswer: "For a window box, choose the side that should face out. Ask for a packed sample to check the whole logo through the opening before approving the box.",
+  },
+  "custom-hard-hat-stress-ball": {
+    specifications: [
+      { label: "Promotional use", value: "A miniature PU foam squeeze toy for construction events. It has no protective function." },
+      { label: "Front logo", value: "Keep a compact mark between the molded ridges and above the brim. A long contractor name may read more clearly on a printed card." },
+      { label: "Sample check", value: "Look at the sample from desk height. Check if the brim casts a shadow on the lettering or the outside letters curve out of sight." },
+    ],
+    customization: ["Helmet profile and brim width", "Shell color and ridge details", "Front logo size and contrast", "Event card or branded gift box"],
+    useCases: [
+      "Builders can pair a helmet with a project card at a groundbreaking.",
+      "Equipment suppliers can use a company logo on the helmet and keep booth details on the packaging.",
+    ],
+    buyerBrief: ["Preferred helmet profile and target width including the brim", "Compact logo and full company name for comparison", "Quantity per color and packing format", "Delivery destination and handout date"],
+    packagingAnswer: "For a groundbreaking gift, ask for a box sized to the full brim width. Check lid clearance on the packed sample so the brim stays in shape.",
+  },
+  "custom-piggy-bank-stress-ball": {
+    specifications: [
+      { label: "Savings theme", value: "The foam pig uses a painted mark for the coin slot. It has no opening or coin storage." },
+      { label: "Side logo", value: "Center the credit union or bank name on the widest part of the body. Leave space between the lettering and the rounded shoulders." },
+      { label: "Sample check", value: "View the pig from both sides at counter height. Compare a short symbol with the full name at the proposed print size before choosing one." },
+    ],
+    customization: ["Body shape and color", "Facial details and decorative slot", "Side logo layout", "Campaign card or individual box"],
+    useCases: [
+      "Banks can pair one common pig design with branch-specific savings campaign cards.",
+      "Credit unions can display a branded pig at a new membership desk and pack the event details separately.",
+    ],
+    buyerBrief: ["Target length and preferred pig silhouette", "Side logo artwork and quantity per color", "Branch quantities and any separate card designs", "Packing needs, delivery postcode and campaign date"],
+    packagingAnswer: "Ask for the same pig in each pack with separate branch cards. List quantities by location so we can check card minimums and quote sorting and packing separately.",
+  },
   "custom-food-squishy-fidget-toys": {
     "specifications": [
       {
@@ -2486,6 +2528,7 @@ export function getProductBySlug(slug: string): Product | undefined {
 
 export function getProductGallery(product: Product): ProductGalleryItem[] {
   if (product.gallery?.length) return product.gallery;
+  if (product.madeToOrderConcept) return [{ id: "made-to-order-concept", src: product.images.hero, label: product.alt }];
   if (product.slug === "christmas-mystery-dumpling-squishy-advent-calendar") {
     return [
       { id: "hero", src: product.images.hero, label: "Assortment photograph" },
@@ -2580,6 +2623,7 @@ export function getCustomizationOptions(product: Product): string[] {
 
   if (product.customMaterial === "TPR") return ["Existing TPR mold selection", "Logo printing", "Custom colors", "Custom hand feel", "Custom packaging"];
   const customization = productBuyingProfiles[product.slug]?.customization ?? options[product.filterGroup];
+  if (product.madeToOrderConcept) return customization;
   return product.customMaterial === "PU" ? [...customization, "Custom hardness or softness", "Custom scent"] : customization;
 }
 
@@ -2599,7 +2643,9 @@ export function getProductSpecifications(product: Product): ProductSpecification
       { label: "Product", value: product.name },
       ...(profile?.specifications ?? []),
       { label: "Order quantity", value: orderMinimum },
-      { label: "Supply timing", value: "Confirmed after availability, packing and destination review" },
+      { label: "Supply timing", value: product.madeToOrderConcept
+        ? "We review the artwork and tooling before quoting the sample, production and freight schedule."
+        : "Confirmed after availability, packing and destination review" },
     ];
   }
 
@@ -2686,6 +2732,9 @@ export function getProductBuyerBrief(product: Product): string[] {
 }
 
 const promotionalStressToySlugs = [
+  "custom-delivery-truck-stress-ball",
+  "custom-hard-hat-stress-ball",
+  "custom-piggy-bank-stress-ball",
   "custom-bull-mascot-stress-toy",
   "custom-tooth-shaped-pu-stress-balls",
   "custom-football-player-slow-rising-squishy",
@@ -2702,6 +2751,18 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-delivery-truck-stress-ball": [
+      { question: "Can you turn a photo of our delivery truck into a stress ball?", answer: "Send a side view and a front view that you have permission to use. Mark the cab profile, fleet stripe and other details that make the truck recognizable so we can plan which to mold and which to print." },
+      { question: "How do we quote a logo on both sides of the truck?", answer: "Provide one layout for each side and specify the print colors. Ask for one-sided and two-sided printing at the same quantity so you can compare the decoration cost." },
+    ],
+    "custom-hard-hat-stress-ball": [
+      { question: "Will our entire construction company name fit above the brim?", answer: "It depends on the width of the front panel and the smallest letter in the artwork. Send your logo and target helmet width for a print layout. Test readability on the curved sample." },
+      { question: "Can we split the order into two helmet colors?", answer: "Each color requires its own minimum. For two colors of the same hard hat, plan for at least 1,000 pieces in each color, or 2,000 total." },
+    ],
+    "custom-piggy-bank-stress-ball": [
+      { question: "Does the piggy bank stress ball take coins?", answer: "No. The slot in this AI concept is a painted dash. This custom PU foam pig is a squeeze toy for savings promotions." },
+      { question: "Can the pig carry different branch names?", answer: "Send the longest branch name and a quantity breakdown for each version. We can check the usable side area and quote separate prints after reviewing the artwork." },
+    ],
     "custom-food-squishy-fidget-toys": [
       {
         "question": "Can I split 1,000 toys between the burger, fries and soda?",
@@ -3187,6 +3248,18 @@ export function getProductFAQs(product: Product) {
     }
   ]
 };
+  if (product.madeToOrderConcept) {
+    const profile = productBuyingProfiles[product.slug];
+    return [
+      ...(customFAQs[product.slug] ?? []),
+      ...(profile ? [{ question: "What packaging should I request?", answer: profile.packagingAnswer }] : []),
+      {
+        question: "What should I budget for a custom order?",
+        answer: `LINHAO Toys quotes from ${product.minimumOrderQuantity.toLocaleString("en-US")} pieces per shape and color. Send a reference, target size, quantity and destination. We quote tooling, the physical sample and freight separately from the unit price.`,
+      },
+    ];
+  }
+
   const manufacturingFAQs = product.customMaterial ? [
 { question: "What is the MOQ per shape and color?", answer: "MOQ is 1,000 pieces per shape and per color." },
 { question: "What is the sampling and production process?", answer: "The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate." },

@@ -15,6 +15,7 @@ export type BuyerGuide = {
   sections: Array<{
     heading: string;
     paragraphs: string[];
+    comparisonLink?: { href: string; label: string };
     figure?: { image: string; alt: string; caption: string; href: string; linkLabel: string };
     comparison?: { image: string; alt: string; label: string; caption: string; href?: string }[];
     demo?: { src: string; poster: string; captions?: string; square?: boolean; label: string; caption: string; href: string };

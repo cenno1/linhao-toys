@@ -46,7 +46,7 @@ type ProductDetailProps = {
 
 export default function ProductDetail({ product }: ProductDetailProps) {
   const minimum = product.minimumOrderQuantity.toLocaleString("en-US");
-  const featured = prioritySlugs.includes(product.slug);
+  const featured = prioritySlugs.includes(product.slug) || product.madeToOrderConcept === true;
   const brief = industryBriefs[product.slug];
   const isReadyStock = product.availability === "ready-stock";
   const detailsOnRequest = product.detailsOnRequest === true;
@@ -119,7 +119,19 @@ export default function ProductDetail({ product }: ProductDetailProps) {
               </div>
             )}
 
-            {product.customMaterial && (
+            {product.madeToOrderConcept ? (
+              <div className="mt-6 rounded-2xl border border-blue-100 bg-blue-50 p-5">
+                <h2 className="text-lg font-black text-slate-950">From concept to sample</h2>
+                <p className="mt-3 text-sm leading-7 text-slate-700">
+                  This AI illustration shows a made-to-order design. Send your artwork for a tooling review.
+                  Approve the shape, squeeze feel and logo on a physical sample before bulk production.
+                  We quote the mold, sample and freight separately.
+                </p>
+                <Link href={categoryPath + "#compare-options"} className="mt-3 inline-block text-sm font-bold text-blue-700! underline! underline-offset-4">
+                  Compare logo printing and custom molding →
+                </Link>
+              </div>
+            ) : product.customMaterial && (
               <div className="mt-6 rounded-2xl border border-blue-100 bg-blue-50 p-5">
                 <h2 className="text-lg font-black text-slate-950">Confirmed customization & order terms</h2>
                 <p className="mt-3 text-sm leading-7 text-slate-700">{product.customMaterial === "PU" ? "Custom PU shapes include characters, food, animals and other designs. Hardness or softness, scent, colors, logos and packaging can be customized." : "TPR customization is limited to existing molds, including square and other available shapes. We support logo printing, colors, hand feel and custom packaging; new TPR shapes are not currently offered."}</p>
@@ -366,7 +378,16 @@ export default function ProductDetail({ product }: ProductDetailProps) {
             </p>
           </div>
           <div className="rounded-[2rem] border border-slate-200 bg-[#f8fafc] p-6 shadow-sm sm:p-8">
-            <ProductInquiryForm productName={product.name} stockItem={isReadyStock} showArtwork={featured || !!brief} quoteOptions={brief?.options} />
+            <ProductInquiryForm
+              productName={product.name}
+              stockItem={isReadyStock}
+              showArtwork={featured || !!brief}
+              quoteOptions={product.madeToOrderConcept ? [
+                "Show my logo at the proposed print size.",
+                "List tooling, sampling and freight separately.",
+                "Compare an individual bag with a printed box.",
+              ] : brief?.options}
+            />
           </div>
         </div>
       </section>
@@ -382,7 +403,9 @@ function FactoryOffer({ product, minimum }: ProductDetailProps & { minimum: stri
   const benefits = ["Custom Shape & Logo", "OEM / ODM Manufacturing", "Custom Retail Packaging", "Sample Development Available"];
   return (
     <div className="min-w-0 lg:col-start-2 lg:row-start-1">
-      <p className="text-xs font-black uppercase tracking-wider text-blue-700">Custom Squishy Toys — Factory Direct</p>
+      <p className="text-xs font-black uppercase tracking-wider text-blue-700">
+        {product.madeToOrderConcept ? "AI concept · Made-to-order PU foam" : "Custom Squishy Toys — Factory Direct"}
+      </p>
       <h1 className="mt-2 text-2xl font-black leading-tight tracking-tight text-slate-950 sm:text-4xl">
         {product.name}
       </h1>

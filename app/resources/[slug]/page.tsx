@@ -230,6 +230,13 @@ export default async function GuidePage({ params }: Props) {
                     </table>
                   </div>
                 )}
+                {section.comparisonLink && (
+                  <p className="mt-5 leading-7">
+                    <Link href={section.comparisonLink.href} className="font-bold text-blue-700 underline underline-offset-4">
+                      {section.comparisonLink.label}
+                    </Link>
+                  </p>
+                )}
                 {section.quoteFor && (
                   <div className="mt-6 rounded-2xl bg-slate-950 p-5 text-white sm:p-7">
                     <h3 className="text-xl font-bold">Get a quote for your design</h3>

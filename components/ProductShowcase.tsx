@@ -13,6 +13,7 @@ type ProductShowcaseProps = {
   prioritySlugs?: string[];
   cardDescriptions?: Record<string, string>;
   cardTags?: Record<string, string>;
+  cardGuides?: Record<string, { href: string; label: string }>;
   showFilters?: boolean;
   limit?: number;
   newSquishyCount?: number;
@@ -38,6 +39,7 @@ export default function ProductShowcase({
   prioritySlugs,
   cardDescriptions,
   cardTags,
+  cardGuides,
   showFilters = true,
   limit,
   newSquishyCount = 0,
@@ -125,6 +127,7 @@ export default function ProductShowcase({
         </div>}
         <div className="v7-product-grid">
           {remaining.map((p, index) => {
+            const guide = cardGuides?.[p.slug];
 
             return (
               <article className="v7-card" key={p.slug}>
@@ -148,6 +151,11 @@ export default function ProductShowcase({
                   </h3>
                   <p>{cardDescriptions?.[p.slug] ?? p.note}</p>
                   <Link href={`/products/${p.slug}`}>View details →</Link>
+                  {guide && (
+                    <Link href={guide.href} className="mt-3 block border-t border-slate-200 pt-3 text-blue-800! hover:underline!">
+                      {guide.label} →
+                    </Link>
+                  )}
                 </div>
               </article>
             );

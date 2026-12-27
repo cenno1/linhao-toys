@@ -1,5 +1,7 @@
 import type { BuyerGuide } from "./guides";
 
+const stressBallOptions = "/custom-stress-ball-manufacturer#compare-options";
+
 export const industryGuides = {
   finance: {
     slug: "custom-stress-balls-for-financial-events",
@@ -8,7 +10,7 @@ export const industryGuides = {
     description: "Split 1,000 bull stress balls between two events. Plan separate sponsor cards, check QR codes and work back from each venue’s delivery deadline.",
     eyebrow: "Financial event giveaways",
     published: "2026-12-25",
-    updated: "2026-12-25",
+    updated: "2026-12-27",
     readTime: "4 min read",
     keywords: [
       "custom bull stress balls",
@@ -51,6 +53,10 @@ export const industryGuides = {
       },
       {
         heading: "Which details belong on the bull and which go on the card?",
+        comparisonLink: {
+          href: stressBallOptions,
+          label: "Compare printing the bank’s logo on a standard ball with molding its bull mascot"
+        },
         paragraphs: [
           "A card gives a small QR code a flat surface. It also lets the two teams change a speaker name or a booking link independently. Print a short, readable web address below each code so guests have another way to reach the page.",
           "If the sponsor requires its mark on the toy itself, request a second quote for 620 pieces with print A and 380 with print B. Ask for the minimum, setup charge and proof required for each print. A second body color would require its own 1,000 pieces under LINHAO’s minimum."
@@ -412,7 +418,7 @@ export const industryGuides = {
     description: "Plan 1,000 house stress balls for 24 open houses and 120 closing gifts. Compare two roof logo layouts and test what buyers see when they open the box.",
     eyebrow: "Real estate giveaways",
     published: "2026-12-26",
-    updated: "2026-12-26",
+    updated: "2026-12-27",
     readTime: "4 min read",
     keywords: [
       "custom house stress balls",
@@ -462,6 +468,10 @@ export const industryGuides = {
       },
       {
         heading: "Will the full brokerage name fit on the roof?",
+        comparisonLink: {
+          href: stressBallOptions,
+          label: "Compare printing on an existing shape with molding your development’s roofline"
+        },
         paragraphs: [
           "Make a small display board with two roof outlines. Ask the supplier for each roof’s usable print width and height in millimeters. Mark the chimney, rounded edges and any area the printer needs to leave clear. The catalog images below show the shapes. Use the supplier’s measurements to draw the outlines at actual size.",
           "Print the full brokerage name and the approved short logo on separate slips of paper. Try each on both outlines. Fold the board along the ridges to match the roof slopes and set it beside a stack of listing sheets. Ask a colleague standing on the visitor’s side of the table to read the name aloud. Note which letters they miss or which part of the logo the sheets hide.",
@@ -547,7 +557,7 @@ export const industryGuides = {
     description: "Check a clinic name on the side and crown of a tooth-shaped stress ball. See how long 1,000 giveaways last across three branches and when to reorder.",
     eyebrow: "Dental clinic giveaways",
     published: "2026-12-26",
-    updated: "2026-12-26",
+    updated: "2026-12-27",
     readTime: "4 min read",
     keywords: [
       "custom tooth stress balls",
@@ -573,6 +583,10 @@ export const industryGuides = {
       },
       {
         heading: "Can someone read the whole clinic name in one glance?",
+        comparisonLink: {
+          href: stressBallOptions,
+          label: "Compare a printed clinic logo with a custom mold for a tooth mascot"
+        },
         paragraphs: [
           "Give the supplier the shortest and longest names in your group. Request actual-size layouts showing print width and letter height in millimeters. Keep the letter height the same for the first comparison so you can see where the longer name runs out of space.",
           "Ask a colleague who has not seen the artwork to read each candidate aloud from the handout position. Record any missing letters. Repeat the check on the physical printed sample before approval."
@@ -701,7 +715,7 @@ export const industryGuides = {
     description: "Plan a club order for 1,250 home and 750 away giveaways. Check jersey colors, number visibility and the fit of the football under the mascot’s arm.",
     eyebrow: "American football clubs",
     published: "2026-12-26",
-    updated: "2026-12-26",
+    updated: "2026-12-27",
     readTime: "4 min read",
     keywords: [
       "custom football player squishies",
@@ -713,6 +727,10 @@ export const industryGuides = {
     sections: [
       {
         heading: "Can fans read the number with the ball tucked under the arm?",
+        comparisonLink: {
+          href: stressBallOptions,
+          label: "Compare a football printed with your club crest and a custom player figure"
+        },
         paragraphs: [
           "Start with the pose. In this quarterback concept, the football sits close to the first digit of 17. Trace the inside edge of the ball and the opposite glove on a front view at the proposed toy size. The space between those lines tells the artist how much room the jersey number has.",
           "Try your actual digits in that space. If the club uses 88, the first 8 may run behind the ball. Ask the designer to show the number from the front and from the ball side. Have someone read it from a packed sample on the club shop counter before showing them the artwork."

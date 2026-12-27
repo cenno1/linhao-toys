@@ -20,6 +20,9 @@ export const priorityDescriptions: Record<string, string> = {
 // Stable product slugs, independent of the display order of the catalog.
 // The three entries in each row are ordered for comparison by a wholesale buyer.
 export const productPicks: Record<string, [string, string, string]> = {
+  "custom-delivery-truck-stress-ball": ["custom-pu-foam-vehicle-squishy", "custom-hard-hat-stress-ball", "custom-piggy-bank-stress-ball"],
+  "custom-hard-hat-stress-ball": ["house-squishy", "custom-delivery-truck-stress-ball", "custom-piggy-bank-stress-ball"],
+  "custom-piggy-bank-stress-ball": ["custom-bull-mascot-stress-toy", "custom-hard-hat-stress-ball", "custom-delivery-truck-stress-ball"],
   "adult-desk-sensory-squishy": ["sea-salt-blue-coconut-oil-squishy-ball", "custom-eva-geometric-cutout-squeeze-ball", "stretchy-noodle-fidget-toys"],
   "apple-squishy": ["grape-building-block-clay-squishy", "kawaii-smiley-banana-squishy-toys", "fruit-building-block-squishy-assortment"],
   "aurora-glitter-strawberry-slow-rise-squishy": ["glitter-bao-bun", "glitter-basket-blue", "custom-pu-foam-realistic-fruit-squishy"],

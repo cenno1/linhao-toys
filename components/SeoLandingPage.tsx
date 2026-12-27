@@ -15,17 +15,16 @@ type RelatedPage = { title: string; text: string; href: string };
 
 type Props = {
   path: string;
-  eyebrow: string;
   title: string;
   introduction: string;
-  buyerNote: string;
   productHeading: string;
   productDescription: string;
   initialFilter?: "all" | ProductFilterGroup;
   productSlugs?: string[];
   cardDescriptions?: Record<string, string>;
   beforeProducts?: ReactNode;
-  heroMedia?: ReactNode;
+  heroProductSlugs?: string[];
+  cardGuides?: Record<string, { href: string; label: string }>;
   cardTags?: Record<string, string>;
   imageFit?: "cover" | "contain";
   browseLabel?: string;
@@ -38,6 +37,9 @@ type Props = {
   relatedPages: RelatedPage[];
   faqs: FAQItem[];
 } & (
+  | { hero: ReactNode; eyebrow?: never; buyerNote?: never }
+  | { hero?: never; eyebrow: string; buyerNote: string }
+) & (
   | { projectDetails?: never; capabilities: InfoItem[]; process: InfoItem[]; buyerChecklist: string[] }
   | { projectDetails: ReactNode; serviceOutputs: string[] }
 );
@@ -47,7 +49,7 @@ export default function SeoLandingPage(props: Props) {
   const faqs = isPuHub ? [...props.faqs, ...puSourcingQuestions] : props.faqs;
   const reviewed = props.lastReviewed ?? (isPuHub ? "2026-10-11" : undefined);
   const listedProducts = props.productSlugs
-    ? props.productSlugs
+    ? [...(props.heroProductSlugs ?? []), ...props.productSlugs]
         .map((slug) => products.find((product) => product.slug === slug))
         .filter((product): product is (typeof products)[number] => Boolean(product))
     : products
@@ -121,14 +123,15 @@ export default function SeoLandingPage(props: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <section className={props.heroMedia ? "relative overflow-hidden bg-slate-950 py-10 text-white sm:py-14" : "relative overflow-hidden bg-slate-950 py-24 text-white sm:py-28"}>
+      {props.hero ?? (
+      <section className="relative overflow-hidden bg-slate-950 py-24 text-white sm:py-28">
         <div className="absolute right-0 top-0 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
-        <div className={props.heroMedia ? "relative mx-auto grid max-w-7xl items-center gap-8 px-5 sm:px-6 lg:grid-cols-[1.4fr_1fr] lg:gap-16 lg:px-8" : "relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8"}>
+        <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <div>
             <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">{props.eyebrow}</p>
-            <h1 className={props.heroMedia ? "mt-4 text-4xl font-black tracking-tight sm:text-5xl lg:text-6xl" : "mt-5 max-w-5xl text-5xl font-black tracking-[-0.055em] sm:text-6xl"}>{props.title}</h1>
+            <h1 className="mt-5 max-w-5xl text-5xl font-black tracking-[-0.055em] sm:text-6xl">{props.title}</h1>
             <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-300">{props.introduction}</p>
-            <p className={props.heroMedia ? "mt-4 text-base font-bold text-blue-200" : "mt-5 max-w-3xl text-sm leading-7 text-slate-400"}>{props.buyerNote}</p>
+            <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400">{props.buyerNote}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <TrackedLink href={props.quoteHref ?? "/contact"} method="quote" location={props.path + "_hero"} className="btn btn-primary">{props.quoteLabel ?? "Request a quotation"}</TrackedLink>
               <a href={props.browseLabel ? "#products" : "#buyer-brief"} className="btn border border-white/30 text-white">{props.browseLabel ?? "Prepare your brief"}</a>
@@ -144,9 +147,9 @@ export default function SeoLandingPage(props: Props) {
               </p>
             )}
           </div>
-          {props.heroMedia}
         </div>
       </section>
+      )}
 
       {props.beforeProducts}
 
@@ -157,6 +160,7 @@ export default function SeoLandingPage(props: Props) {
         productSlugs={props.productSlugs}
         cardDescriptions={props.cardDescriptions}
         cardTags={props.cardTags}
+        cardGuides={props.cardGuides}
         imageFit={props.imageFit}
         prioritySlugs={props.preserveProductOrder ? props.productSlugs : undefined}
         showFilters={false}
@@ -246,7 +250,7 @@ export default function SeoLandingPage(props: Props) {
         </div>
       </section>
 
-      <section className="section section-soft">
+      <section id="buyer-faq" className="section section-soft scroll-mt-24">
         <div className="shell faq-grid">
           <div><span className="eyebrow">Buyer FAQ</span><h2>Practical answers for sourcing teams.</h2></div>
           <div>

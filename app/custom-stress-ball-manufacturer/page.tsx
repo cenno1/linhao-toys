@@ -5,9 +5,11 @@ import ProductInquiryForm from "@/components/ProductInquiryForm";
 import SeoLandingPage from "@/components/SeoLandingPage";
 import TrackedLink from "@/components/TrackedLink";
 import { standardPuBudget } from "@/lib/guides";
+import { industryGuides } from "@/lib/industry-guides";
+import { products } from "@/lib/products";
 
-const title = "Custom Stress Relievers & Stress Balls with Company Logo";
-const description = "Order custom stress balls with your logo or mascot from 1,000 pieces. Compare shapes, see a physical PU sample and check budget estimates before requesting a quote.";
+const title = "Custom Stress Balls & Stress Relievers | Logo or 3D Mold";
+const description = "Order bulk custom stress balls from 1,000 per shape and color. Compare logo printing and custom PU molds, see physical samples and request a factory quote.";
 const mascot = "/images/cases/custom-pu/robot-mascot.jpg";
 const mascotAlt = "White PU robot mascot with a smiling black face panel, green accents and black boots";
 const mascotGuide = "/resources/custom-mascot-stress-relievers-guide";
@@ -26,6 +28,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/custom-stress-ball-manufacturer" },
   keywords: [
     "custom stress ball manufacturer",
+    "bulk custom stress balls",
+    "custom molded stress balls",
     "stress balls with company logo",
     "custom stress relievers",
     "personalized stress balls",
@@ -51,6 +55,91 @@ export const metadata: Metadata = {
     images: [mascot],
   },
 };
+
+const pageHeading = "Custom stress balls in your shape";
+const intro = "LINHAO Toys turns your product photos or mascot artwork into custom-molded PU foam stress balls. You can also add your logo to an existing shape.";
+const concepts = [
+  { slug: "custom-hard-hat-stress-ball", label: "Hard hat" },
+  { slug: "custom-delivery-truck-stress-ball", label: "Delivery truck" },
+  { slug: "custom-piggy-bank-stress-ball", label: "Piggy bank" },
+];
+
+function StressBallHero() {
+  return (
+    <section className="border-b border-blue-100 bg-linear-to-b from-white from-40% to-blue-50 text-center">
+      <div className="mx-auto max-w-6xl px-4 pt-5 pb-9 sm:pb-12">
+        <p className="text-xs font-bold tracking-wide text-slate-600">New designs · AI concepts for custom orders</p>
+        <div className="mx-auto mt-2 grid max-w-4xl grid-cols-3 items-end gap-2 sm:gap-8">
+          {concepts.map(({ slug, label }) => {
+            const item = products.find(product => product.slug === slug);
+            if (!item) return null;
+            return (
+              <Link key={slug} href={`/products/${slug}`} className="group block rounded-xl pb-1 text-blue-900! hover:text-blue-700!">
+                <Image src={item.images.hero} alt={item.alt} width={600} height={600}
+                  sizes="(min-width: 768px) 220px, 30vw" preload
+                  className="mx-auto aspect-square w-full max-w-56 object-contain mix-blend-multiply motion-safe:transition-transform motion-safe:group-hover:-translate-y-1" />
+                <span className="text-xs font-bold group-hover:underline sm:text-sm">{label} <span aria-hidden="true">↗</span></span>
+              </Link>
+            );
+          })}
+        </div>
+        <h1 className="mt-6 text-4xl leading-[1.04] font-black tracking-[-0.045em] text-balance text-slate-950 sm:text-5xl lg:text-6xl">
+          Custom stress balls <span className="text-blue-700">in your shape</span>
+        </h1>
+        <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-pretty text-slate-700 sm:text-lg">{intro}</p>
+        <p className="mt-4 text-sm font-bold text-blue-950 sm:text-base">Factory direct · From 1,000 pieces per shape and color</p>
+        <div className="mt-5 flex flex-wrap justify-center gap-3">
+          <TrackedLink href="#logo-quote" method="quote" location="/custom-stress-ball-manufacturer_hero" className="btn btn-primary">Get a free quote</TrackedLink>
+          <TrackedLink href="#design-link" method="quote" location="stress_ball_send_artwork" className="btn btn-outline">Send your design</TrackedLink>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const choices = [
+  ["Artwork", "Send your logo, its width and a photo of the shape you like.", "Send front and side views, target size and the details that define your design."],
+  ["Tooling", "We check whether an existing mold fits your size and print area.", "A new outline or a raised detail may need new tooling. We quote it separately."],
+  ["Sample", "Check the smallest letters and whether a seam cuts through the logo.", "Check the silhouette, squeeze feel and recovery of thin parts such as ears or wheels."],
+  ["Schedule", "For the sports balls below, allow about 15 days after artwork approval for a sample and 25 days after sample approval for production.", "We confirm tooling, sample revisions and production timing once we review your design."],
+];
+
+function CompareOptions() {
+  return (
+    <section id="compare-options" aria-labelledby="options-heading" className="scroll-mt-24 bg-white py-12 sm:py-16">
+      <div className="shell">
+        <p className="eyebrow">Custom stress ball manufacturer</p>
+        <h2 id="options-heading" className="mt-3 max-w-4xl text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Print a logo or mold a new shape?</h2>
+        <p className="mt-3 max-w-3xl leading-7 text-slate-700">If a team crest is enough, start with a football. If fans should recognize the player by the pose alone, start with a custom mold.</p>
+        <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200">
+          <table className="w-full table-fixed text-left text-sm leading-relaxed text-slate-700 sm:text-base">
+            <caption className="sr-only">Printing an existing stress ball versus commissioning a new PU mold</caption>
+            <thead className="bg-blue-950 text-white">
+              <tr>
+                <th scope="col" className="w-1/5 px-2 py-4 text-xs sm:px-6 sm:text-base">Check</th>
+                <th scope="col" className="p-3 sm:px-6 sm:py-4">Logo on an existing shape</th>
+                <th scope="col" className="p-3 sm:px-6 sm:py-4">Custom-molded replica</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200">
+              {choices.map(([label, printed, molded]) => (
+                <tr key={label} className="align-top">
+                  <th scope="row" className="px-2 py-4 text-xs font-bold wrap-anywhere text-slate-900 sm:px-6 sm:text-base">{label}</th>
+                  <td className="p-3 sm:px-6 sm:py-4">{printed}</td>
+                  <td className="bg-blue-50/60 p-3 sm:px-6 sm:py-4">{molded}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
+          <p className="max-w-3xl text-sm leading-6 text-slate-700">Plan 1,000 pieces per shape and color. Allow separate time for approvals and freight. Include your delivery postcode and event date when you request a quote.</p>
+          <TrackedLink href="#logo-quote" method="quote" location="stress_ball_compare" className={textLink}>Request an itemized quote →</TrackedLink>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 function ProjectDetails() {
   return (
@@ -117,10 +206,20 @@ function ProjectDetails() {
             <h2 id="sample-heading" className="mt-3 text-3xl font-black tracking-tight sm:text-4xl">What should you check before production?</h2>
             <p className="mt-4 leading-7 text-slate-700">Watch where the thumb leaves a dent and how the curve returns after release. This anonymized project shows a sample review. For your own mascot, check the narrow details and the logo again after squeezing.</p>
             <Link href="/custom-pu-squishy-case-studies/soft-foam-sampling" className={textLink + " mt-4"}>Compare this sample with its 3D design</Link>
+            <div className="mt-6 flex items-center gap-4">
+              <Link href="/custom-pu-squishy-case-studies#robot-mascot" className="shrink-0">
+                <Image src={mascot} alt={mascotAlt} width={1200} height={1600} sizes="112px" className="h-36 w-28 rounded-xl object-cover" />
+              </Link>
+              <div>
+                <p className="text-sm font-bold text-slate-900">Physical PU sample</p>
+                <Link href="/custom-pu-squishy-case-studies#robot-mascot" className={textLink + " mt-1"}>Inspect the robot mascot’s painted details</Link>
+              </div>
+            </div>
             <div className="mt-7 border-t border-slate-200 pt-6">
               <h3 className="text-xl font-bold">Starting with a character drawing?</h3>
               <p className="mt-2 leading-7 text-slate-700">Decide which features must change the outline and which can be painted. A horn, a smile and a sponsor name each need a different check.</p>
               <Link href={mascotGuide} className={textLink + " mt-3"}>How to turn a mascot into a custom stress reliever</Link>
+              <Link href="/products/premium-custom-pu-character-figure" className={textLink + " mt-3 block!"}>Watch a PU character squeeze test</Link>
             </div>
           </div>
         </div>
@@ -138,7 +237,15 @@ function ProjectDetails() {
               <li>For events, include quantities by color, packaging, postcode and required arrival date.</li>
             </ul>
           </div>
-          <ProductInquiryForm productName="Custom stress balls with company logo or mascot" showArtwork />
+          <ProductInquiryForm
+            productName="Custom stress balls with company logo or mascot"
+            showArtwork
+            quoteOptions={[
+              "Quote my logo on an existing shape.",
+              "Quote a new mold for my mascot or product replica.",
+              "List tooling, sample, packing and freight costs separately.",
+            ]}
+          />
         </div>
       </section>
     </>
@@ -149,55 +256,51 @@ export default function Page() {
   return (
     <SeoLandingPage
       path="/custom-stress-ball-manufacturer"
-      eyebrow="Custom stress ball manufacturer"
-      title="Custom stress relievers with your logo or mascot"
-      introduction="Put your company logo on a sports ball or turn original artwork into a custom-shaped PU stress ball. Compare shapes, check a sample and plan your first order."
-      buyerNote="From 1,000 pieces · Custom shapes, logos and retail packaging"
+      title={pageHeading}
+      introduction={intro}
       quoteHref="#logo-quote"
-      quoteLabel="Get a free quote"
-      browseLabel="Compare shapes"
-      heroMedia={
-        <figure className="mx-auto w-full max-w-md">
-          <Link href="/custom-pu-squishy-case-studies#robot-mascot" className="group block overflow-hidden rounded-3xl bg-white">
-            <Image src={mascot} alt={mascotAlt} width={1200} height={1600} preload sizes="(max-width: 480px) 92vw, 448px"
-              className="aspect-square w-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105" />
-          </Link>
-          <figcaption className="mt-3 flex flex-wrap justify-between gap-2 text-sm text-blue-100">
-            <span>Physical sample · PU robot mascot</span>
-            <Link href="/custom-pu-squishy-case-studies#robot-mascot" className="font-bold underline! underline-offset-4">View case →</Link>
-          </figcaption>
-        </figure>
-      }
+      hero={<StressBallHero />}
+      heroProductSlugs={concepts.map(({ slug }) => slug)}
       beforeProducts={
-        <nav id="promotional-shape-heading" aria-label="Stress ball buying options" className="scroll-mt-24 border-b border-slate-200 bg-white">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-7 gap-y-4 px-5 py-5 text-sm font-bold text-blue-700 sm:px-6 lg:px-8">
-            <a href="#sports-logo-options" className="hover:underline!">Sports logos</a>
-            <a href="#budget" className="hover:underline!">Budget by quantity</a>
-            <a href="#sample-check" className="hover:underline!">Watch a sample test</a>
-            <Link href={mascotGuide} className="hover:underline!">Mascot design guide</Link>
-            <TrackedLink href="#design-link" method="quote" location="stress_ball_send_artwork" className="hover:underline!">Send your design →</TrackedLink>
-          </div>
-        </nav>
+        <>
+          <nav id="promotional-shape-heading" aria-label="Stress ball buying options" className="scroll-mt-24 border-b border-slate-200 bg-white">
+            <div className="shell flex flex-wrap justify-center gap-x-6 gap-y-3 py-4 text-sm font-bold text-blue-800">
+              <a href="#compare-options" className="hover:underline!">Print vs. mold</a>
+              <a href="#products" className="hover:underline!">Industry examples</a>
+              <a href="#sports-logo-options" className="hover:underline!">Logo placement</a>
+              <a href="#budget" className="hover:underline!">Pricing</a>
+              <a href="#sample-check" className="hover:underline!">Physical samples</a>
+              <a href="#buyer-faq" className="hover:underline!">FAQ</a>
+            </div>
+          </nav>
+          <CompareOptions />
+        </>
       }
-      productSlugs={["custom-bull-mascot-stress-toy", "premium-custom-pu-character-figure", "custom-tooth-shaped-pu-stress-balls", "custom-football-player-slow-rising-squishy"]}
+      productSlugs={["custom-bull-mascot-stress-toy", "house-squishy", "custom-tooth-shaped-pu-stress-balls", "custom-football-player-slow-rising-squishy"]}
       preserveProductOrder
       imageFit="contain"
-      productEyebrow="Company gifts & promotional merchandise"
+      productEyebrow="Promotional stress balls by industry"
       productHeading="Which shape fits your campaign?"
-      productDescription="Choose a mascot for brand recognition, a tooth for a dental giveaway or a player for a team event. Open a design to check what you can customize."
+      productDescription="Open a product for a custom quote or use its buying guide to plan the artwork, order split and delivery."
       cardTags={{
-        "custom-bull-mascot-stress-toy": "AI concept",
-        "premium-custom-pu-character-figure": "Physical sample",
-        "custom-tooth-shaped-pu-stress-balls": "Dental gifts",
-        "custom-football-player-slow-rising-squishy": "Team merchandise",
+        "custom-bull-mascot-stress-toy": "Finance · AI concept",
+        "house-squishy": "Real estate · Mockup",
+        "custom-tooth-shaped-pu-stress-balls": "Dental clinics",
+        "custom-football-player-slow-rising-squishy": "Sports · AI concept",
       }}
       cardDescriptions={{
-        "custom-bull-mascot-stress-toy": "Check your logo against the curve of the belly. The blue bull is an AI branding concept.",
-        "premium-custom-pu-character-figure": "Watch the squeeze video and compare the cap, expression and painted details with your own character brief.",
-        "custom-tooth-shaped-pu-stress-balls": "Compare a simple molar with a smiling tooth. Check the practice name at its actual print size.",
-        "custom-football-player-slow-rising-squishy": "Plan a player in your team colors. Mark the uniform number and the features that must stay visible.",
+        "custom-bull-mascot-stress-toy": "Keep the same bull for both events and change the sponsor card. Check the print minimum for each card.",
+        "house-squishy": "Try the brokerage name on a wide roof. Check which side faces up when the buyer opens the box.",
+        "custom-tooth-shaped-pu-stress-balls": "Check the clinic name on a curved molar. Plan one shared print for several branches.",
+        "custom-football-player-slow-rising-squishy": "Check the jersey number beside the ball and plan quantities for home and away colors.",
       }}
-      lastReviewed="2026-12-25"
+      cardGuides={{
+        "custom-bull-mascot-stress-toy": { href: `/resources/${industryGuides.finance.slug}`, label: "Plan two financial events" },
+        "house-squishy": { href: `/resources/${industryGuides.property.slug}`, label: "Plan a real estate closing gift" },
+        "custom-tooth-shaped-pu-stress-balls": { href: `/resources/${industryGuides.dental.slug}`, label: "Split a dental giveaway across clinics" },
+        "custom-football-player-slow-rising-squishy": { href: `/resources/${industryGuides.sports.slug}`, label: "Plan a club’s jersey colors" },
+      }}
+      lastReviewed="2026-12-27"
       serviceType="Custom stress ball and squeeze toy OEM manufacturing"
       serviceOutputs={["Printed sports stress balls", "Custom PU mascot stress relievers", "Physical samples", "Branded retail packaging"]}
       projectDetails={<ProjectDetails />}
@@ -207,11 +310,13 @@ export default function Page() {
         { title: "Custom squishy manufacturing", text: "Explore the process from artwork review to bulk production and packaging.", href: "/custom-squishy-toy-manufacturer" },
       ]}
       faqs={[
-        { question: "Can you make a stress ball in the shape of our mascot?", answer: "Yes. Send a drawing you have permission to use, the target height and the quantity. We review the outline, projections and print area before quoting a sample and any new mold." },
+        { question: "Can you make a stress ball in the shape of our mascot or product?", answer: "LINHAO Toys makes custom-molded PU foam stress balls from your authorized drawings or product photos. Send front and side views, the target size and your logo. We review the shape and quote any new mold and sample separately." },
         { question: "What is the difference between embossed and debossed logos?", answer: "An embossed logo stands above the surface. A debossed logo sits below it. Both change the molded shape. For a flat mark in your brand colors, ask about printing and check the smallest letters on a sample." },
-        { question: "How many personalized stress balls can I order?", answer: "The minimum is 1,000 pieces. List the quantity for each design and color so we can confirm the split and quote the order." },
+        { question: "How many personalized stress balls can I order?", answer: "LINHAO Toys starts at 1,000 pieces per shape and color. For example, 500 hats and 500 trucks are two different shapes. Each needs its own 1,000-piece run." },
         { question: "How long do custom stress balls take?", answer: "Sports balls take about 15 days for a sample after artwork approval and about 25 days for production after sample approval. Freight is additional. Original mascot shapes need a separate tooling and sampling schedule." },
         { question: "Can I specify how firm a squeeze ball feels?", answer: "Yes. Share a reference or squeeze video, then compare the resistance in hand and the recovery after release on a physical sample." },
+        { question: "How can I compare bulk custom stress ball quotes?", answer: "Use the same size, shape, color count, print locations, quantity and packing for both quotes. Ask for the unit cost, tooling, sample and delivery to the same postcode as separate amounts." },
+        { question: "Can I see a sample before bulk production?", answer: "Ask for a physical sample and agree on the sampling cost before work begins. Check the logo at actual size, squeeze the printed area and compare the recovery with your approved reference before signing off on production." },
         { question: "Can you supply retail packaging?", answer: "Yes. Ask for individual bags, backing cards, boxes or display packaging. Include any barcode and labeling requirements so you can check the packed sample." },
       ]}
     />

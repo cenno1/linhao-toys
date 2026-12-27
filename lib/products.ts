@@ -23,6 +23,7 @@ export type Product = {
   note: string;
   seoTitle?: string;
   customMaterial?: "PU" | "TPR";
+  madeToOrderConcept?: boolean;
   seoDescription?: string;
   alt: string;
   keywords: string[];
@@ -50,6 +51,57 @@ function images(slug: string, hero: string): ProductImageSet {
 }
 
 const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
+  {
+    slug: "custom-delivery-truck-stress-ball",
+    name: "Custom Delivery Truck Stress Ball with Logo",
+    category: "PU Foam / Logistics Gifts",
+    tag: "AI concept",
+    note: "Turn a fleet vehicle into a PU foam giveaway for a logistics show or depot opening. This AI concept pairs an orange cab with a cream cargo box. Use the long side panel for your company name and send a side view of your truck to plan the proportions.",
+    seoTitle: "Custom Delivery Truck Stress Balls with Logo",
+    seoDescription: "Plan a custom PU foam box truck with your fleet colors and side logo. Request a quote for 1,000 or more per shape and color. AI design concept.",
+    alt: "AI concept for a delivery truck stress ball with an orange cab, cream cargo box and black wheels",
+    keywords: ["custom delivery truck stress balls", "box truck stress relievers", "promotional truck stress balls with logo", "logistics trade show giveaways"],
+    images: { hero: "/images/products/custom-delivery-truck-stress-ball/concept.webp" },
+    customMaterial: "PU",
+    madeToOrderConcept: true,
+    detailsOnRequest: true,
+    lastModified: "2026-12-27",
+    filterGroup: "squishy",
+  },
+  {
+    slug: "custom-hard-hat-stress-ball",
+    name: "Custom Hard Hat Stress Ball for Construction Events",
+    category: "PU Foam / Construction Gifts",
+    tag: "AI concept",
+    note: "Put a contractor’s logo above the brim of a yellow hard hat stress ball. This AI concept shows how the curved front can carry a compact mark for a groundbreaking or construction expo. The PU foam miniature is a promotional squeeze toy only.",
+    seoTitle: "Custom Hard Hat Stress Balls for Construction Gifts",
+    seoDescription: "Customize a PU foam hard hat stress ball for a contractor event. Compare front logo placement and packaging from 1,000 per shape and color. AI concept.",
+    alt: "AI concept for a yellow construction hard hat stress ball with a front panel for a company logo",
+    keywords: ["custom hard hat stress balls", "construction helmet stress relievers", "contractor promotional products", "groundbreaking giveaways"],
+    images: { hero: "/images/products/custom-hard-hat-stress-ball/concept.webp" },
+    customMaterial: "PU",
+    madeToOrderConcept: true,
+    detailsOnRequest: true,
+    lastModified: "2026-12-27",
+    filterGroup: "squishy",
+  },
+  {
+    slug: "custom-piggy-bank-stress-ball",
+    name: "Custom Piggy Bank Stress Ball for Banks & Credit Unions",
+    category: "PU Foam / Financial Gifts",
+    tag: "AI concept",
+    note: "Plan a coral pink piggy bank stress ball for a savings campaign or new branch opening. This AI concept leaves room on the rounded side for a bank logo. A painted dash suggests a coin slot. The PU foam pig cannot hold coins.",
+    seoTitle: "Custom Piggy Bank Stress Balls with Bank Logos",
+    seoDescription: "Explore a custom PU foam piggy bank giveaway for banks and credit unions. Choose a side logo and campaign card from 1,000 per shape and color. AI concept.",
+    alt: "AI concept for a coral pink piggy bank stress ball with a painted coin-slot detail and a curved logo area",
+    keywords: ["custom piggy bank stress balls", "pig shaped stress relievers", "bank giveaways", "credit union promotional gifts"],
+    images: { hero: "/images/products/custom-piggy-bank-stress-ball/concept.webp" },
+    customMaterial: "PU",
+    madeToOrderConcept: true,
+    detailsOnRequest: true,
+    lastModified: "2026-12-27",
+    filterGroup: "squishy",
+  },
   {
     "slug": "house-squishy",
     "name": "Custom House Squishy – Slow-Rising PU Foam Stress Ball",

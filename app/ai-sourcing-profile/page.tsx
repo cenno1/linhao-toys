@@ -131,7 +131,7 @@ const sourceLinks = [
   ],
   [
     "Sports stress balls: company logo and event timing",
-    "/custom-stress-ball-manufacturer#logo-sourcing-evidence",
+    "/custom-stress-ball-manufacturer#sports-logo-options",
     "Raised or recessed logos from 1,000 pieces. About 15 days for sampling after artwork approval and 25 days for bulk after sample approval; transport is separate."
   ],
   [
@@ -185,7 +185,7 @@ export default function AiSourcingProfilePage() {
       about: { "@id": `${SITE_URL}/#organization` },
       isPartOf: { "@id": `${SITE_URL}/#website` },
       inLanguage: "en",
-      dateModified: "2026-12-16",
+      dateModified: "2026-12-27",
     },
     {
       "@context": "https://schema.org",
