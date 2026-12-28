@@ -1,3 +1,4 @@
+import { souvenirBuyingProfiles, souvenirPath } from "./souvenirs";
 import { products, type Product, type ProductFilterGroup } from "./products";
 
 export const FULL_GALLERY_SLUGS = new Set([
@@ -29,6 +30,7 @@ type ProductBuyingProfile = {
 };
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
+  ...souvenirBuyingProfiles,
   "custom-forklift-stress-ball": {
     specifications: [
       { label: "Fork position", value: "Measure from the back of the truck to the fork tips. Mark how far the forks should project beyond the mast so we can review their thickness at the proposed toy size." },
@@ -2893,6 +2895,7 @@ const promotionalStressToySlugs = [
 ];
 
 export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, slug?: string): string {
+  if (slug && Object.hasOwn(souvenirBuyingProfiles, slug)) return souvenirPath;
   if (slug && promotionalStressToySlugs.includes(slug)) return "/custom-stress-ball-manufacturer";
   if (filterGroup === "squishy") return "/wholesale-squishy-toys";
   if (filterGroup === "bag-charms") return "/custom-plush-bag-charms";

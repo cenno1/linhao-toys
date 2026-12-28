@@ -20,6 +20,16 @@ export const priorityDescriptions: Record<string, string> = {
 // Stable product slugs, independent of the display order of the catalog.
 // The three entries in each row are ordered for comparison by a wholesale buyer.
 export const productPicks: Record<string, [string, string, string]> = {
+  "custom-original-character-squishy": ["custom-animal-mascot-squishy", "custom-character-squishy-blind-box", "premium-custom-pu-character-figure"],
+  "custom-animal-mascot-squishy": ["custom-original-character-squishy", "custom-aquarium-souvenir-squishy", "custom-bull-mascot-stress-toy"],
+  "custom-museum-vase-stress-toy": ["custom-museum-statue-squishy", "custom-dinosaur-fossil-stress-toy", "custom-landmark-stress-ball"],
+  "custom-museum-statue-squishy": ["custom-museum-vase-stress-toy", "custom-dinosaur-fossil-stress-toy", "custom-animal-mascot-squishy"],
+  "custom-landmark-stress-ball": ["custom-tourist-bus-stress-ball", "custom-museum-vase-stress-toy", "custom-bakery-souvenir-squishy"],
+  "custom-tourist-bus-stress-ball": ["custom-landmark-stress-ball", "custom-bakery-souvenir-squishy", "custom-pu-cruise-ship-squishy"],
+  "custom-bakery-souvenir-squishy": ["custom-tourist-bus-stress-ball", "sesame-braided-bread-pu-squishy", "custom-jumbo-cookie-squishy-pillow"],
+  "custom-aquarium-souvenir-squishy": ["custom-dinosaur-fossil-stress-toy", "custom-character-squishy-blind-box", "custom-pu-octopus-squishy"],
+  "custom-dinosaur-fossil-stress-toy": ["custom-museum-statue-squishy", "custom-aquarium-souvenir-squishy", "custom-museum-vase-stress-toy"],
+  "custom-character-squishy-blind-box": ["custom-original-character-squishy", "custom-animal-mascot-squishy", "custom-aquarium-souvenir-squishy"],
   "custom-forklift-stress-ball": ["custom-shipping-container-stress-ball", "custom-excavator-stress-ball", "custom-container-ship-stress-ball"],
   "custom-concrete-mixer-truck-stress-ball": ["custom-excavator-stress-ball", "custom-tire-stress-ball", "custom-fire-truck-stress-ball"],
   "custom-fire-truck-stress-ball": ["custom-delivery-truck-stress-ball", "custom-concrete-mixer-truck-stress-ball", "custom-tire-stress-ball"],

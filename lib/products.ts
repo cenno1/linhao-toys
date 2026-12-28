@@ -1,3 +1,4 @@
+import { souvenirProducts } from "./souvenirs";
 import { MINIMUM_ORDER_QUANTITY } from "./order-minimum";
 
 export type ProductFilterGroup =
@@ -51,6 +52,7 @@ function images(slug: string, hero: string): ProductImageSet {
 }
 
 const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
+  ...souvenirProducts,
   {
     slug: "custom-forklift-stress-ball",
     name: "Custom Forklift Stress Ball for Equipment Dealers",

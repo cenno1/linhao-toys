@@ -38,7 +38,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/taba-squishy-manufacturer": "2026-12-28",
     "/custom-plush-bag-charms": minimumOrderUpdate,
     "/trending-squishy-toys": minimumOrderUpdate,
-    "/products": "2026-12-27",
+    "/products": "2026-12-28",
+    "/custom-souvenirs-character-merchandise": "2026-12-28",
     "/contact": minimumOrderUpdate,
     "/industries": "2026-12-26",
     "/resources": "2026-12-26",
@@ -49,6 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = [
     "",
     "/products",
+    "/custom-souvenirs-character-merchandise",
     "/custom-pu-squishy-case-studies",
     "/custom-pu-squishy-case-studies/soft-foam-sampling",
     "/industries",

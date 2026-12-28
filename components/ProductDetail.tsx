@@ -9,6 +9,7 @@ import TrackedLink from "@/components/TrackedLink";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import PriorityBuyerGuides from "@/components/PriorityBuyerGuides";
 import PuCustomBuyingGuide from "@/components/PuCustomBuyingGuide";
+import { souvenirPath } from "@/lib/souvenirs";
 import type { Product } from "@/lib/products";
 import { characterSlug, priorityDescriptions, prioritySlugs } from "@/lib/product-picks";
 import { getRelatedProducts } from "@/lib/related-products";
@@ -145,12 +146,12 @@ export default function ProductDetail({ product }: ProductDetailProps) {
               <div className="mt-6 rounded-2xl border border-blue-100 bg-blue-50 p-5">
                 <h2 className="text-lg font-black text-slate-950">From concept to sample</h2>
                 <p className="mt-3 text-sm leading-7 text-slate-700">
-                  This AI illustration shows a made-to-order design. Send your artwork for a tooling review.
+                  This AI preview shows a possible design for a custom order. Send your artwork for a tooling review.
                   Approve the shape, squeeze feel and logo on a physical sample before bulk production.
                   We quote the mold, sample and freight separately.
                 </p>
                 <Link href={categoryPath + "#compare-options"} className="mt-3 inline-block text-sm font-bold text-blue-700! underline! underline-offset-4">
-                  Compare logo printing and custom molding →
+                  {categoryPath === souvenirPath ? "Explore all ten souvenir and character concepts →" : "Compare logo printing and custom molding →"}
                 </Link>
               </div>
             ) : product.customMaterial && (

@@ -23,13 +23,14 @@ export default function Products() {
         <h1 className="mt-3 max-w-4xl text-4xl font-black tracking-tight text-slate-950 sm:text-6xl">Squishy toys, plush charms and custom gifts</h1>
         <nav aria-label="Catalog shortcuts" className="mt-5 flex flex-wrap gap-x-6 gap-y-3 pb-8 text-sm font-bold text-blue-700">
           <a className="hover:underline" href="#more-products">Browse by category ↓</a>
+          <Link className="hover:underline" href="/custom-souvenirs-character-merchandise">Souvenirs &amp; character merchandise →</Link>
           <Link className="hover:underline" href="/custom-stress-ball-manufacturer#corporate-gifts">Corporate stress balls →</Link>
           <Link className="hover:underline" href="/resources/pu-vs-tpr-vs-silicone-squishy-material-guide">Compare materials →</Link>
           <Link className="hover:underline" href="/products/custom-food-squishy-fidget-toys">Fast food sets →</Link>
         </nav>
       </div>
       <ProductShowcase
-        newSquishyCount={8}
+        newSquishyCount={10}
         prioritySlugs={prioritySlugs}
         cardTags={priorityTags}
         cardDescriptions={priorityDescriptions}

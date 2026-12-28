@@ -17,6 +17,7 @@ export default function Footer() {
           <Link href="/trending-squishy-toys">Trending Squishy Toys</Link>
           <Link href="/custom-squishy-toy-manufacturer">Custom Squishy Toys</Link>
           <Link href="/custom-pu-squishy-manufacturer">Custom PU Manufacturing</Link>
+          <Link href="/custom-souvenirs-character-merchandise">Souvenirs &amp; Character Merch</Link>
           <Link href="/custom-stress-ball-manufacturer">Custom Stress Balls</Link>
           <Link href="/custom-blind-box-toys-manufacturer">Custom Blind Box Toys</Link>
           <Link href="/wholesale-squishy-toys">Wholesale Squishy Toys</Link>
