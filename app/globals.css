@@ -92,3 +92,65 @@ img[src*="custom-jumbo-cookie-squishy-pillow"] {
   object-fit: contain;
   object-position: center 64%;
 }
+
+/* Keep product and sourcing inquiries on the page the buyer selected. */
+.contact-float--mobile-only { display: none }
+@media (max-width: 900px) {
+  .contact-float--contextual {
+    --inset: max(10px, env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    inset: auto 0 0;
+    padding: 9px max(14px, env(safe-area-inset-right)) var(--inset) max(14px, env(safe-area-inset-left));
+    border-width: 1px 0 0;
+    border-radius: 0;
+    box-shadow: 0 -4px 18px rgba(8,26,60,.08);
+  }
+  .contact-float--contextual a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 6px;
+    min-height: 46px;
+    font-size: 15px;
+  }
+  .contact-float--contextual .email { display: none }
+  .contact-float--contextual .whatsapp { background: #087346; color: white }
+  .contact-float--contextual a:focus-visible { outline: 3px solid #0c2149; outline-offset: 2px }
+  body:has(.contact-float--contextual) {
+    --quote-bar-space: calc(66px + env(safe-area-inset-bottom));
+    padding-bottom: var(--quote-bar-space);
+  }
+  body:has(.contact-float--contextual) .consent-banner {
+    bottom: calc(var(--quote-bar-space) + 6px);
+    padding: 12px 14px;
+    gap: 10px;
+    max-height: 45dvh;
+    overflow: auto;
+  }
+  body:has(.contact-float--contextual) .privacy-settings-button {
+    position: static;
+    display: block;
+    margin: 12px auto;
+    box-shadow: none;
+  }
+  html:has(.contact-float--contextual) { scroll-behavior: auto; scroll-padding-bottom: calc(78px + env(safe-area-inset-bottom)) }
+  main:has(form :is(input,select,textarea):focus) .contact-float--contextual { display: none }
+  #quote-form { gap: 14px }
+  #quote-form button[type="submit"] { min-height: 48px; width: 100%; font-size: 16px }
+  #first-wholesale-order table { overflow-wrap: anywhere }
+  #first-wholesale-order input[type=number] { font-size: 16px }
+}
+@media (max-width: 480px) and (max-height: 740px) {
+  .sourcing-hero { padding-top: 18px }
+  .sourcing-hero h1 { margin-top: 8px; font-size: 28px }
+  .sourcing-hero h1 + p { margin-top: 8px; font-size: 14px }
+  .sourcing-hero .order-first { margin-top: 12px }
+  .sourcing-hero p.uppercase { font-size: 11px; letter-spacing: .1em }
+  body:has(.contact-float--contextual) .consent-banner { gap: 6px; padding: 9px 12px }
+  body:has(.contact-float--contextual) .consent-banner p { margin-top: 2px; line-height: 1.35 }
+  body:has(.contact-float--contextual) .consent-actions button { padding: 8px 4px; min-height: 44px }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+}

@@ -40,14 +40,24 @@ export default function Page() {
     <SeoLandingPage
       path="/tpr-squishy-toy-manufacturer"
       eyebrow="TPR SQUISHY TOY MANUFACTURER"
-      title="Custom TPR squishy toys for OEM and wholesale programs."
-      introduction="TPR customization is available only in our existing molds, including square and other available shapes. We support logo printing, custom colors, hand-feel adjustment and custom packaging. Choose an available mold first; new custom TPR shapes are not currently offered."
-      buyerNote="MOQ is 1,000 pieces per shape and color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate."
-      productSlugs={["custom-tpr-popsicle-butter-cube-squishy","custom-tpr-squishy-brand-inserts","transparent-gel-cube-squishy","soft-sticky-squishy-assortment"]}
+      title="Custom TPR squishy toys for OEM and wholesale"
+      introduction="Choose an existing TPR mold, from squeeze tubes to ice cubes. Customize the color, logo, squeeze feel and packaging. We do not develop new TPR shapes."
+      buyerNote="Allow 12–15 days for samples and 25–30 days for production after approval. Shipping time is separate."
+      buyingInfo={{
+        topic: "Custom TPR squishy toys",
+        minimum: "MOQ 1,000 pieces per shape and color",
+        quickForm: {
+          name: "tpr_quote",
+          hint: "Which mold are you considering? Add a product link or describe the shape and finish. For a printed logo, tell us how many colors it uses.",
+        },
+      }}
+      quoteHref="#quote-form"
+      quoteLabel="Get a TPR quote"
+      browseLabel="Compare TPR styles"
+      productSlugs={["custom-tpr-tube-squishy","custom-tpr-popsicle-butter-cube-squishy","custom-tpr-squishy-brand-inserts","transparent-gel-cube-squishy","soft-sticky-squishy-assortment"]}
       preserveProductOrder
       productEyebrow="ACTUAL CUSTOMIZATION CASES"
-      quoteLabel="Discuss Your TPR Design"
-      lastReviewed="2026-12-16"
+      lastReviewed="2026-12-28"
       serviceType="Custom TPR squishy toy OEM and wholesale manufacturing"
       productHeading="TPR and gel-feel squishy directions for buyer review."
       productDescription="These products show actual customization cases using existing TPR molds. Review the available mold and specify logo printing, colors, hand feel and packaging."

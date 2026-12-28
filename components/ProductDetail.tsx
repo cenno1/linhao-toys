@@ -12,6 +12,7 @@ import PuCustomBuyingGuide from "@/components/PuCustomBuyingGuide";
 import type { Product } from "@/lib/products";
 import { characterSlug, priorityDescriptions, prioritySlugs } from "@/lib/product-picks";
 import { getRelatedProducts } from "@/lib/related-products";
+import { absoluteUrl } from "@/lib/seo";
 import {
   getCustomizationOptions,
   getProductCategoryLandingPath,
@@ -45,9 +46,11 @@ type ProductDetailProps = {
 };
 
 export default function ProductDetail({ product }: ProductDetailProps) {
+  const productUrl = absoluteUrl(`/products/${product.slug}`);
   const minimum = product.minimumOrderQuantity.toLocaleString("en-US");
   const featured = prioritySlugs.includes(product.slug) || product.madeToOrderConcept === true;
   const brief = industryBriefs[product.slug];
+  const isTube = product.slug === "custom-tpr-tube-squishy";
   const isReadyStock = product.availability === "ready-stock";
   const detailsOnRequest = product.detailsOnRequest === true;
   const gallery = getProductGallery(product);
@@ -66,43 +69,62 @@ export default function ProductDetail({ product }: ProductDetailProps) {
 
   return (
     <main>
-      <Header />
-      <section className={featured ? "bg-[#f4f7fb] py-4" : "bg-[#f4f7fb] py-10 sm:py-14"}>
+      <Header quoteHref="#quote-form" productName={product.name} />
+      <section className="bg-[#f4f7fb] py-4">
         <div className="shell">
           <nav className="text-sm font-bold text-slate-500">
             <Link href="/products" className="text-blue-600 hover:underline">
               Products
             </Link>
             <span className="mx-2">/</span>
-            <span className={featured ? "inline-block max-w-[70%] truncate align-bottom text-slate-700" : "text-slate-700"}>{product.name}</span>
+            <span className="inline-block max-w-[70%] truncate align-bottom text-slate-700">{product.name}</span>
           </nav>
         </div>
       </section>
 
       <section className="bg-[#f4f7fb] pb-16 sm:pb-20">
-        <div className={featured
-          ? "shell grid gap-y-5 lg:grid-cols-[1.05fr_.95fr] lg:items-start lg:gap-x-12"
-          : "shell grid gap-12 lg:grid-cols-[1.05fr_.95fr] lg:items-start"}>
-          {featured && <FactoryOffer product={product} minimum={minimum} />}
-          <div className={featured ? "min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2" : "contents"}>
+        <div className="shell grid gap-y-5 lg:grid-cols-[1.05fr_.95fr] lg:items-start lg:gap-x-12">
+          {featured ? (
+            <FactoryOffer product={product} minimum={minimum} />
+          ) : (
+            <div className="min-w-0 lg:col-start-2 lg:row-start-1">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] font-black uppercase">
+                <span className="tracking-[0.14em] text-blue-600">{product.category}</span>
+                {product.tag && (
+                  <span className="rounded-full bg-blue-50 px-3 py-1 tracking-[0.08em] text-blue-700">
+                    {product.tag}
+                  </span>
+                )}
+              </div>
+              <h1 className="mt-2 text-2xl font-black leading-tight tracking-tight text-slate-950 sm:text-4xl">
+                {product.name}
+              </h1>
+              {isTube && (
+                <p className="mt-2 text-sm leading-6 text-slate-700">Existing toothpaste tube mold · Custom colors, logo and packaging</p>
+              )}
+              <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+                <TrackedLink
+                  href="#quote-form"
+                  className="btn btn-primary min-h-12 text-center hover:brightness-95"
+                  method="quote"
+                  location="product_hero"
+                  productName={product.name}
+                >
+                  {isReadyStock ? "Check Stock & Price" : "Get a Quote"}
+                </TrackedLink>
+                <p className="text-sm font-bold text-slate-700">
+                  MOQ {minimum} pieces
+                  {product.customMaterial && <span className="block font-normal">per shape and color</span>}
+                </p>
+              </div>
+            </div>
+          )}
+          <div className="min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2">
             <ProductGallery productName={product.name} items={gallery} videoSrc={product.video} />
           </div>
 
-          <div className={featured ? "min-w-0 lg:col-start-2" : undefined}>
-            {!featured && <>
-            <span className="text-[10px] font-black uppercase tracking-[0.14em] text-blue-600">
-              {product.category}
-            </span>
-            {product.tag && (
-              <span className="ml-3 rounded-full bg-blue-50 px-3 py-1 text-[10px] font-black uppercase tracking-[0.08em] text-blue-700">
-                {product.tag}
-              </span>
-            )}
-            <h1 className="mt-4 text-4xl font-black tracking-[-0.04em] text-slate-950 sm:text-5xl">
-              {product.name}
-            </h1>
-            </>}
-            <p className={featured ? "text-base leading-7 text-slate-600" : "mt-5 text-base leading-8 text-slate-600"}>{product.note}</p>
+          <div className="min-w-0 lg:col-start-2">
+            <p className="text-base leading-7 text-slate-600">{product.note}</p>
             {product.customMaterial && (
               <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-blue-600">
                 <Link
@@ -227,16 +249,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
               )}
             </div>
 
-            <TrackedLink
-              href="#inquiry"
-              className="mt-8 inline-flex rounded-full bg-blue-600 px-8 py-4 text-sm font-black text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700"
-              method="quote"
-              location="product_hero"
-              productName={product.name}
-            >
-              Request price & samples →
-            </TrackedLink>
-            <WhatsAppButton context="product" productName={product.name} />
+            <WhatsAppButton context="product" productName={product.name} productUrl={productUrl} />
             {brief && !featured && (
               <a href="#industry-question" className="mt-4 block text-sm font-bold text-blue-700! underline! underline-offset-4">
                 {brief.question}
@@ -380,9 +393,14 @@ export default function ProductDetail({ product }: ProductDetailProps) {
           <div className="rounded-[2rem] border border-slate-200 bg-[#f8fafc] p-6 shadow-sm sm:p-8">
             <ProductInquiryForm
               productName={product.name}
+              productUrl={productUrl}
               stockItem={isReadyStock}
               showArtwork={featured || !!brief}
-              quoteOptions={product.madeToOrderConcept ? [
+              quoteOptions={isTube ? [
+                "Quote a single color with my logo.",
+                "Show available glitter and insert options.",
+                "Include the sample cost and shipping time.",
+              ] : product.madeToOrderConcept ? [
                 "Show my logo at the proposed print size.",
                 "List tooling, sampling and freight separately.",
                 "Compare an individual bag with a printed box.",
@@ -393,7 +411,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
       </section>
 
       <Footer />
-      <ContactFloat />
+      <ContactFloat quoteHref="#quote-form" productName={product.name} productUrl={productUrl} />
     </main>
   );
 }

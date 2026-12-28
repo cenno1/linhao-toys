@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { trackEvent } from "@/lib/analytics";
+import { rememberQuoteEntry, trackEvent } from "@/lib/analytics";
 
 type TrackedLinkProps = {
   href: string;
@@ -35,13 +35,17 @@ export default function TrackedLink({
       target={target}
       rel={rel}
       aria-label={ariaLabel}
-      onClick={() =>
-        trackEvent(eventName, {
+      onClick={(event) => {
+        const tracked = trackEvent(eventName, {
           contact_method: method,
           contact_location: location,
           ...(productName ? { product_name: productName } : {}),
-        })
-      }
+        });
+        if (tracked && method === "quote" && (!target || target === "_self") &&
+          !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+          rememberQuoteEntry(event.currentTarget, location);
+        }
+      }}
     >
       {children}
     </a>

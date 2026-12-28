@@ -1,7 +1,7 @@
 import Link from "next/link";
 import TrackedLink from "@/components/TrackedLink";
 
-export default function Header() {
+export default function Header({ quoteHref = "/contact", productName }: { quoteHref?: string; productName?: string }) {
   return (
     <header className="site-header">
       <div className="shell nav">
@@ -21,7 +21,7 @@ export default function Header() {
           <Link href="/factory">Factory</Link>
           <Link href="/resources">Guides</Link>
         </nav>
-        <TrackedLink className="btn btn-primary" href="/contact" method="quote" location="header">
+        <TrackedLink className="btn btn-primary" href={quoteHref} method="quote" location="header" productName={productName}>
           Get a Quote
         </TrackedLink>
       </div>

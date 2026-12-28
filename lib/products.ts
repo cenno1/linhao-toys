@@ -1490,7 +1490,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
   "customMaterial": "TPR",
   "category": "Custom TPR Squishy / OEM",
   "tag": "Squeeze Tube · Custom Logo & Colors",
-  "note": "Source custom TPR tube squishy toys using our existing squeeze-tube mold. The supplied product photos show translucent red, green, yellow and blue designs with visible decorative pieces, glitter and printed artwork; the hand-pressed photo and reference video demonstrate the squeeze action. Customize body colors, logo printing, hand feel and branded packaging. Confirm the final filling composition, available decorative insert options, dimensions and squeeze feel against a physical sample. Reference printing is shown for appearance only; your order uses approved artwork. MOQ is 1,000 pieces per shape and per color. Send your artwork and select an available mold, review the rendering and physical sample, then approve the shipped sample before bulk production. Sampling takes 12–15 days and bulk production takes 25–30 days, with sample delivery, approval and freight transit separate. This is a non-edible sensory squeeze toy with a toothpaste-style tube appearance, not toothpaste or a skincare product.",
+  "note": "Customize our existing toothpaste-style TPR squeeze toy with your logo, colors, hand feel and retail packaging. The photos show translucent red, green, yellow and blue tubes with glitter and decorative pieces. Watch the squeeze video to see how the tube flexes. Share your preferred color and quantity per color for a quote. We’ll confirm the available inserts, filling, dimensions and feel on a sample. Allow 12–15 days for sampling and 25–30 days for production after sample approval, plus delivery and freight time. Reference prints illustrate placement only. This is a non-edible toy.",
   "seoTitle": "Custom TPR Tube Squishy | Squeeze Toy Manufacturer",
   "seoDescription": "Custom TPR squeeze-tube squishy toys using existing molds. Customize colors, logo, hand feel and packaging. MOQ 1,000 per shape and color. Request a factory quote.",
   "alt": "Transparent red green yellow and blue TPR tube squishy toys with glitter decorative inserts and caps",
@@ -1519,7 +1519,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
   ],
   "video": "/images/products/custom-tpr-tube-squishy-demo.mp4",
   "videoUploadDate": "2026-10-14T11:00:00+08:00",
-  "lastModified": "2026-10-14",
+  "lastModified": "2026-12-28",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"

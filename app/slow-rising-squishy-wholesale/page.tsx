@@ -45,9 +45,9 @@ export default function Page() {
       path="/slow-rising-squishy-wholesale"
       eyebrow="SLOW-RISING SQUISHY WHOLESALE"
       title="Slow rising toys for wholesale"
-      introduction="Develop soft PU foam squishies that gradually return to their shape after squeezing. For buyers sourcing slow rebound toys, LINHAO offers original food, fruit, animal, mascot and keychain designs, with custom colors, logo artwork, hand feel and retail packaging."
-      buyerNote="Custom PU orders start at 1,000 pieces per shape and per color. Allow 12–15 days for sampling and 25–30 days for bulk production after sample approval; buyer review, revisions, sample delivery and freight transit are separate."
-      quoteHref="#slow-rise-quote"
+      introduction="Order slow-rising PU foam toys in food, animal, mascot and keychain designs. Customize the colors, logo, squeeze feel and retail packaging."
+      buyerNote="Allow 12–15 days for sampling and 25–30 days for production after approval. Sample delivery, revisions and freight add time."
+      quoteHref="#quote-form"
       quoteLabel="Get a slow-rise toy quote"
       browseLabel="Compare PU styles"
       beforeProducts={
@@ -86,6 +86,10 @@ export default function Page() {
           </div>
         </section>
       }
+      buyingInfo={{
+        topic: "Wholesale slow-rising PU toys",
+        minimum: "MOQ 1,000 pieces per shape and color",
+      }}
       productSlugs={[
         "ultra-slow-rising-realistic-pu-food-squishy",
         "bakery-slow-rise-squishy-assortment",
@@ -94,7 +98,7 @@ export default function Page() {
         "custom-pu-octopus-squishy",
       ]}
       preserveProductOrder
-      lastReviewed="2026-12-16"
+      lastReviewed="2026-12-28"
       serviceType="Custom PU slow-rising squishy wholesale and private-label manufacturing"
       productHeading="Slow-rise formats for food, character and collectible programs."
       productDescription="Review PU food samples, bakery assortments, animal keychains and character designs as starting points for an original wholesale collection."

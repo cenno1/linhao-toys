@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import ProductInquiryForm from "@/components/ProductInquiryForm";
+import TrackedLink from "@/components/TrackedLink";
 import WholesaleOrder from "@/components/WholesaleOrder";
 import SeoLandingPage from "@/components/SeoLandingPage";
 import SourcingEvidence from "@/components/SourcingEvidence";
@@ -39,13 +41,17 @@ export default function Page() {
     path="/wholesale-squishy-toys"
     eyebrow="READY-STOCK WHOLESALE SQUISHY TOYS"
     title="Wholesale squishy toys for resale"
-    introduction="Order bulk squishy toys for your gift shop or retail display. Compare shipping carton options for 21 clay-filled designs, from caramel pudding to sweet corn, or browse our other wholesale styles below."
-    buyerNote="The clay-filled collection starts at 1,000 pieces per style. Select your styles and quantities to prepare a wholesale quote request."
+    introduction="Ask for bulk pricing for your store, even if you haven’t picked a design. We’ll check available styles, colors and shipping options for your destination."
+    buyerNote="For clay-filled squishies, compare carton sizes and enter quantities for any of the 21 styles below."
+    buyingInfo={{
+      topic: "Wholesale squishy toys for resale",
+      minimum: "MOQ 1,000 pieces per style",
+    }}
     productSlugs={["ready-stock-highland-cow-tpr-squishy", "ready-stock-chocolate-bar-squishy", "ready-stock-mango-squishy", "ready-stock-cheese-cube-squishy", "ready-stock-giant-strawberry-squishy", "ready-stock-giant-peach-squishy", "ready-stock-giant-banana-squishy", "ready-stock-dragon-fruit-squishy"]}
     preserveProductOrder
     browseLabel="Browse wholesale styles"
     quoteLabel="Get a wholesale quote"
-    quoteHref="#first-wholesale-order"
+    quoteHref="#quote-form"
     cardDescriptions={{
       "ready-stock-highland-cow-tpr-squishy": "Brown and orange Highland cow styles with a retail presentation box. View the packing photo and request availability by color.",
       "ready-stock-chocolate-bar-squishy": "Chocolate-bar squeeze toy in retail packaging. Request live quantity, unit packing and carton details.",
@@ -56,8 +62,27 @@ export default function Page() {
       "ready-stock-giant-banana-squishy": "Oversized banana for display-focused ranges. Reference size: 35 × 7.5 cm. Request carton and freight details.",
       "ready-stock-dragon-fruit-squishy": "Colorful fruit style. Reference size: 18.2 × 12 cm. Request live quantity and packing information.",
     }}
-    beforeProducts={<><WholesaleOrder /><SourcingEvidence route="wholesale" /></>}
-    lastReviewed="2026-12-16"
+    beforeProducts={
+      <>
+        <section id="wholesale-quote" className="scroll-mt-24 bg-slate-50 py-8 sm:py-12" aria-labelledby="wholesale-quote-title">
+          <div className="mx-auto grid max-w-5xl items-start gap-5 px-5 sm:gap-8 sm:px-6 lg:grid-cols-[.8fr_1.2fr]">
+            <div>
+              <h2 id="wholesale-quote-title" className="text-3xl font-black tracking-tight text-slate-950">Request wholesale pricing</h2>
+              <p className="mt-3 leading-7 text-slate-600">We can suggest available styles for your quantity and destination. If you have a product in mind, include its name or link.</p>
+              <TrackedLink href="#first-wholesale-order" method="quote" location="wholesale_style_quote" className="mt-3 inline-block py-2 text-sm font-bold text-blue-700 underline underline-offset-4">
+                Choose from 21 clay-filled styles and enter quantities
+              </TrackedLink>
+            </div>
+            <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+              <ProductInquiryForm productName="Wholesale squishy toys for resale" formName="wholesale_quick" stockItem />
+            </div>
+          </div>
+        </section>
+        <WholesaleOrder />
+        <SourcingEvidence route="wholesale" />
+      </>
+    }
+    lastReviewed="2026-12-28"
     serviceType="Ready-stock wholesale squishy toy supply"
     productHeading="More wholesale squishy styles"
     productDescription="Reference items for live-stock checks. Quantity, color mix, carton packing and dispatch timing are reconfirmed with every inquiry."
@@ -96,7 +121,7 @@ export default function Page() {
       { question: "How do I buy wholesale squishy toys for resale?", answer: "Choose the product links and quantities per SKU, then send your destination, receiving date and retail packaging requirements. LINHAO checks live stock, minimum quantities, packing and freight before confirming the quotation. For an original design, use the custom PU development route with sampling before bulk production." },
       { question: "Can you supply custom dumpling squishies and blind-box packaging?", answer: "Our custom PU dumpling route supports buyer-defined shapes, expressions and steamer-style or blind-box packaging for sample review. It is a development order, not a promise of ready stock. MOQ is 1,000 pieces per shape and color; confirm the approved sample, packing and schedule for your order." },
       { question: "Are the displayed wholesale squishy toys always in stock?", answer: "They are current ready-stock directions, but live quantity and colors must be reconfirmed because warehouse availability changes with orders." },
-      { question: "What information is needed for a stock quotation?", answer: "Send the product name, quantity, destination, receiving date and any packing or document requirements." },
+      { question: "What information is needed for a stock quotation?", answer: "Start with your email, estimated quantity and delivery country or region. If you already know the style, include its name or link, your preferred receiving date and any packing or document requirements." },
       { question: "Can several ready-stock squishy toys ship together?", answer: "A mixed shipment may be possible after the selected SKUs, quantity, carton data and warehouse availability are checked." },
       { question: "How fast can ready-stock squishy toys be dispatched?", answer: "Dispatch depends on live availability, payment, inspection, warehouse handling and the selected freight route. We confirm timing with the quotation." },
       { question: "What is the minimum order for the clay-filled collection?", answer: "The minimum is 1,000 pieces per style for the 21 clay-filled designs listed in the first-order table. Tell us the colour split and delivery destination for a packing and freight quote. Other ranges are quoted separately." },

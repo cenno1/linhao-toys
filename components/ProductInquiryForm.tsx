@@ -1,13 +1,20 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { type ProductInquiryFormData } from "@/lib/product-utils";
+import { buildProductInquiryMailto, INQUIRY_EMAIL, type ProductInquiryFormData } from "@/lib/product-utils";
 import { useInquirySubmission } from "@/lib/use-inquiry-submission";
 import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-minimum";
 import TrackedLink from "@/components/TrackedLink";
 import InquiryActions from "@/components/InquiryActions";
 
-type Props = { productName: string; stockItem?: boolean; showArtwork?: boolean; quoteOptions?: string[] };
+type Props = {
+  productName: string;
+  productUrl?: string;
+  stockItem?: boolean;
+  showArtwork?: boolean;
+  quoteOptions?: string[];
+  formName?: string;
+};
 const initialForm: ProductInquiryFormData = {
   company: "", email: "", projectType: "", quantity: "", market: "",
   timeline: "", packaging: "", referenceUrl: "", requirements: "",
@@ -15,10 +22,12 @@ const initialForm: ProductInquiryFormData = {
 const inputClass = "mt-2 block w-full rounded-xl border border-slate-300 px-4 py-3 text-base outline-none ring-blue-600 focus:ring-2";
 const labelClass = "text-sm font-bold text-slate-700";
 
-export default function ProductInquiryForm({ productName, stockItem = false, showArtwork = false, quoteOptions }: Props) {
+export default function ProductInquiryForm({
+  productName, productUrl, stockItem = false, showArtwork = false, quoteOptions, formName = "product_inquiry",
+}: Props) {
   const [form, setForm] = useState<ProductInquiryFormData>(initialForm);
   const [website, setWebsite] = useState("");
-  const inquiry = useInquirySubmission(productName, "product_inquiry");
+  const { formRef, ...inquiry } = useInquirySubmission(productName, formName);
   function updateField(field: keyof ProductInquiryFormData, value: string) {
     setForm(current => ({ ...current, [field]: value }));
   }
@@ -38,10 +47,22 @@ export default function ProductInquiryForm({ productName, stockItem = false, sho
     </label>
   );
   return (
-    <form id={showArtwork ? "quote-form" : undefined} onSubmit={handleSubmit} onChange={inquiry.markStarted} onInvalidCapture={inquiry.markInvalid} className="grid scroll-mt-24 gap-5 sm:grid-cols-2" aria-busy={inquiry.status === "sending"}>
+    <form ref={formRef} id="quote-form" onSubmit={handleSubmit} onChange={inquiry.markStarted} onInvalidCapture={inquiry.markInvalid} className="grid scroll-mt-24 gap-5 sm:grid-cols-2" aria-busy={inquiry.status === "sending"}>
       <fieldset disabled={inquiry.status === "sending"} className="contents">
       <label className="hidden" aria-hidden="true">Website<input type="text" name="website" value={website} onChange={event => setWebsite(event.target.value)} tabIndex={-1} autoComplete="off" /></label>
-      <p className="text-sm leading-6 text-slate-600 sm:col-span-2">Orders start at {MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pieces. Send your email, estimated quantity and destination.</p>
+      <p className="text-sm leading-6 text-slate-600 sm:col-span-2">
+        <strong className="mb-1 block text-slate-900 lg:hidden">{productName}</strong>
+        Orders start at {MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pieces.
+        {formName === "wholesale_quick" ? (
+          <> No selection required. Or <TrackedLink href="#first-wholesale-order" method="quote" location="wholesale_quick_styles" className="font-bold text-blue-700 underline">choose from 21 clay-filled styles</TrackedLink>.</>
+        ) : " Send your email, estimated quantity and destination."}
+      </p>
+      {productUrl && !showArtwork && (
+        <TrackedLink method="email" location="product_form_email" productName={productName}
+          href={buildProductInquiryMailto(productName, productUrl)} className="text-sm font-bold underline sm:col-span-2 lg:hidden">
+          Prefer email? Send a design or request pricing
+        </TrackedLink>
+      )}
       <label className="block"><span className={labelClass}>Email</span><input required name="email" autoComplete="email" type="email" maxLength={320} value={form.email} onChange={event => updateField("email", event.target.value)} className={inputClass} placeholder="you@company.com" /></label>
       <label className="block"><span className={labelClass}>Estimated quantity</span><input required name="quantity" type="text" maxLength={100} value={form.quantity} onChange={event => updateField("quantity", event.target.value)} className={inputClass} placeholder={`e.g. ${MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pcs per style`} /></label>
       {showArtwork && (
@@ -50,7 +71,8 @@ export default function ProductInquiryForm({ productName, stockItem = false, sho
           <p className="mt-2 text-sm text-slate-600">
             Share a viewable link or{" "}
             <TrackedLink method="email" location="featured_artwork_email" productName={productName}
-              href={"mailto:sales@lh-industrial.com?subject=" + encodeURIComponent("Design for " + productName)}
+              href={`mailto:${INQUIRY_EMAIL}?subject=${encodeURIComponent("Design for " + productName)}` +
+                (productUrl ? "&body=" + encodeURIComponent("Product: " + productUrl + "\n\n") : "")}
               className="font-bold underline">email your design as an attachment</TrackedLink>.
           </p>
         </div>
@@ -90,7 +112,7 @@ export default function ProductInquiryForm({ productName, stockItem = false, sho
         </div>
       </details>
       </fieldset>
-      <InquiryActions status={inquiry.status} fallbackHref={inquiry.fallbackHref} location="product_inquiry" />
+      <InquiryActions status={inquiry.status} fallbackHref={inquiry.fallbackHref} location={formName} />
     </form>
   );
 }

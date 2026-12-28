@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/seo";
 import { describeAiTrafficSource } from "@/lib/ai-traffic-source";
 
 export type InquiryAttribution = {
@@ -69,7 +70,7 @@ function createLeadId() {
 export function createInquiryAttribution(): InquiryAttribution {
   const emptyAttribution: InquiryAttribution = {
     leadId: createLeadId(),
-    sourcePage: typeof window === "undefined" ? "" : clean(window.location.pathname),
+    sourcePage: typeof window === "undefined" ? "" : SITE_URL + clean(window.location.pathname),
     landingPage: "",
     referrerHost: "",
     utmSource: "",

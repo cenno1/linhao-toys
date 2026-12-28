@@ -1,6 +1,8 @@
 import { PuSourcingFacts, puSourcingQuestions } from "@/components/PuCustomBuyingGuide";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import ContactFloat from "@/components/ContactFloat";
+import ProductInquiryForm from "@/components/ProductInquiryForm";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -32,6 +34,11 @@ type Props = {
   productEyebrow?: string;
   quoteHref?: string;
   quoteLabel?: string;
+  buyingInfo?: {
+    topic: string;
+    minimum: string;
+    quickForm?: { name: string; hint: string };
+  };
   lastReviewed?: string;
   serviceType: string;
   relatedPages: RelatedPage[];
@@ -56,6 +63,7 @@ export default function SeoLandingPage(props: Props) {
         .filter((product) => !props.initialFilter || props.initialFilter === "all" || product.filterGroup === props.initialFilter)
         .slice(0, 6);
   const pageUrl = absoluteUrl(props.path);
+  const buying = props.buyingInfo;
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -118,23 +126,26 @@ export default function SeoLandingPage(props: Props) {
 
   return (
     <main>
-      <Header />
+      <Header quoteHref={props.quoteHref} productName={buying?.topic} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       {props.hero ?? (
-      <section className="relative overflow-hidden bg-slate-950 py-24 text-white sm:py-28">
+      <section className={"relative overflow-hidden bg-slate-950 text-white " + (buying ? "sourcing-hero py-9 sm:py-16" : "py-24 sm:py-28")}>
         <div className="absolute right-0 top-0 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <div>
             <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">{props.eyebrow}</p>
-            <h1 className="mt-5 max-w-5xl text-5xl font-black tracking-[-0.055em] sm:text-6xl">{props.title}</h1>
-            <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-300">{props.introduction}</p>
-            <p className="mt-5 max-w-3xl text-sm leading-7 text-slate-400">{props.buyerNote}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <TrackedLink href={props.quoteHref ?? "/contact"} method="quote" location={props.path + "_hero"} className="btn btn-primary">{props.quoteLabel ?? "Request a quotation"}</TrackedLink>
-              <a href={props.browseLabel ? "#products" : "#buyer-brief"} className="btn border border-white/30 text-white">{props.browseLabel ?? "Prepare your brief"}</a>
+            <h1 className={"max-w-5xl font-black tracking-[-0.045em] sm:text-6xl " + (buying ? "mt-3 text-4xl leading-[1.08]" : "mt-5 text-5xl")}>{props.title}</h1>
+            {buying && <p className="mt-4 text-base font-bold text-blue-200">{buying.minimum}</p>}
+            <div className="flex flex-col">
+              <p className="mt-6 max-w-3xl text-base leading-7 text-slate-200 sm:text-lg sm:leading-8">{props.introduction}</p>
+              <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-300">{props.buyerNote}</p>
+              <div className={"flex flex-wrap items-center gap-3 " + (buying ? "order-first mt-5" : "mt-8")}>
+                <TrackedLink href={props.quoteHref ?? "/contact"} method="quote" productName={buying?.topic} location={props.path + "_hero"} className="btn btn-primary">{props.quoteLabel ?? "Request a quotation"}</TrackedLink>
+                <a href={props.browseLabel ? "#products" : "#buyer-brief"} className="btn border border-white/30 text-white">{props.browseLabel ?? "Prepare your brief"}</a>
+              </div>
             </div>
             {reviewed && (
               <p className="mt-4 text-xs font-bold uppercase tracking-[0.16em] text-blue-300">
@@ -151,6 +162,19 @@ export default function SeoLandingPage(props: Props) {
       </section>
       )}
 
+      {buying?.quickForm && (
+        <section id="factory-quote" aria-labelledby="factory-quote-title" className="scroll-mt-24 bg-slate-50 py-8 sm:py-12">
+          <div className="mx-auto grid max-w-5xl items-start gap-5 px-5 sm:gap-8 sm:px-6 lg:grid-cols-[.8fr_1.2fr]">
+            <div>
+              <h2 id="factory-quote-title" className="text-3xl font-black tracking-tight text-slate-950">{props.quoteLabel}</h2>
+              <p className="mt-3 leading-7 text-slate-600">{buying.quickForm.hint}</p>
+            </div>
+            <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+              <ProductInquiryForm productName={buying.topic} formName={buying.quickForm.name} />
+            </div>
+          </div>
+        </section>
+      )}
       {props.beforeProducts}
 
       {isPuHub && <PuSourcingFacts />}
@@ -263,8 +287,11 @@ export default function SeoLandingPage(props: Props) {
           </div>
         </div>
       </section>
-      <CTA quoteHref={props.quoteHref} />
+      <CTA quoteHref={props.quoteHref} productName={buying?.topic} productUrl={pageUrl} />
       <Footer />
+      {buying && (
+        <ContactFloat mobileOnly quoteHref={props.quoteHref} productName={buying.topic} productUrl={pageUrl} location="landing_mobile" />
+      )}
     </main>
   );
 }

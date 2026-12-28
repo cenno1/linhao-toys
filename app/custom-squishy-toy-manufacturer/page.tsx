@@ -57,14 +57,18 @@ export default function Page() {
     path="/custom-squishy-toy-manufacturer"
     eyebrow="CUSTOM SQUISHY TOYS · FACTORY OEM & PRIVATE LABEL"
     title="Custom squishy toys manufacturer for original PU designs."
-    introduction="LINHAO Toys is a squishy company that turns brand artwork into custom PU foam toys. We develop the shape, tune the squeeze and recovery, and prepare a decorated sample with your packaging for approval. For TPR toys, choose an existing mold and specify the colors, logo, feel and packaging."
-    buyerNote="Custom PU orders start at 1,000 pieces per shape and per color. Allow 12–15 days for sampling and typically 25–30 days for production after approval. Sample delivery, revisions and freight add time."
+    introduction="LINHAO Toys turns your artwork into custom PU foam toys. Review the shape, softness, recovery speed, logo and packaging on a sample. For TPR designs, choose an existing mold."
+    buyerNote="Allow 12–15 days for sampling and typically 25–30 days for production after approval. Sample delivery, revisions and freight add time."
+    buyingInfo={{
+      topic: "Custom PU squishy toys",
+      minimum: "MOQ 1,000 pieces per shape and color",
+    }}
     productSlugs={["premium-custom-pu-character-figure","ultra-slow-rising-realistic-pu-food-squishy","capybara-squishy-assortment","dumpling-squishy-blind-box","custom-smiling-burger-squishy","custom-croissant-squishy","custom-pu-toast-squishy-blind-box","custom-pu-ice-skate-squishy","custom-pu-high-rebound-ball","custom-tpr-squishy-brand-inserts"]}
     preserveProductOrder
     productEyebrow="PU CASES & DESIGN REFERENCES"
     quoteLabel="Request a Custom Quote"
-    quoteHref="#custom-squishy-quote"
-    lastReviewed="2026-12-16"
+    quoteHref="#quote-form"
+    lastReviewed="2026-12-28"
     browseLabel="Explore custom designs"
     beforeProducts={
       <>

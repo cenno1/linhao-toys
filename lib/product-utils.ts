@@ -3549,6 +3549,7 @@ type BuildWhatsAppUrlInput =
   | string
   | {
       productName?: string;
+      productUrl?: string;
       context?: WhatsAppContext;
     };
 
@@ -3565,6 +3566,7 @@ export function buildWhatsAppUrl(input: BuildWhatsAppUrlInput = "your products")
       "Hello LINHAO Toys, I would like factory pricing for custom squishy OEM / wholesale.";
   } else if (context === "product" && options.productName) {
     message = `Hello LINHAO Toys, I would like a quote for: ${options.productName}`;
+    if (options.productUrl) message += `\n${options.productUrl}`;
   } else if (options.productName) {
     message = [
       "Hello LINHAO Toys,",
@@ -3580,9 +3582,10 @@ export function buildWhatsAppUrl(input: BuildWhatsAppUrlInput = "your products")
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
-export function buildProductInquiryMailto(productName: string): string {
+export function buildProductInquiryMailto(productName: string, productUrl?: string): string {
   const body = [
     `Product: ${productName}`,
+    ...(productUrl ? [productUrl] : []),
     "",
     "Estimated quantity:",
     "Target market:",

@@ -18,7 +18,7 @@ const examples = [
 
 export default function WholesaleOrder() {
   const [error, setError] = useState("");
-  const inquiry = useInquirySubmission("Wholesale clay-filled squishy selection", "wholesale_first_order");
+  const { formRef, ...inquiry } = useInquirySubmission("Wholesale clay-filled squishy selection", "wholesale_first_order");
   async function prepareQuote(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const element = event.currentTarget;
@@ -29,14 +29,14 @@ export default function WholesaleOrder() {
     });
     if (!items.length || items.some(item => !Number.isInteger(item.quantity) || item.quantity < MINIMUM_ORDER_QUANTITY || item.quantity > 99999999)) {
       setError(`Enter at least ${minimum} pieces for each selected style.`);
-      inquiry.markInvalid();
+      inquiry.markInvalid("quantity");
       element.querySelector<HTMLInputElement>('input[type="number"]')?.focus();
       return;
     }
     const destination = String(form.get("destination") || "").trim();
     if (!destination) {
       setError("Enter your delivery country and postcode.");
-      inquiry.markInvalid();
+      inquiry.markInvalid("destination");
       element.querySelector<HTMLInputElement>('input[name="destination"]')?.focus();
       return;
     }
@@ -62,7 +62,7 @@ export default function WholesaleOrder() {
             <strong className="mt-2 block text-blue-700">{name}</strong><span className="text-sm">{packing}</span>
           </Link>)}
         </div>
-        <form onSubmit={prepareQuote} onChange={() => { setError(""); inquiry.markStarted(); }} onInvalidCapture={inquiry.markInvalid} aria-busy={inquiry.status === "sending"}>
+        <form ref={formRef} onSubmit={prepareQuote} onChange={() => { setError(""); inquiry.markStarted(); }} onInvalidCapture={inquiry.markInvalid} aria-busy={inquiry.status === "sending"}>
           <fieldset disabled={inquiry.status === "sending"} className="min-w-0">
           <label className="hidden" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
           <table className="w-full border-collapse text-left text-sm">

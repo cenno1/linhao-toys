@@ -25,11 +25,22 @@ export default function Page() {
   return <SeoLandingPage
     path="/taba-squishy-manufacturer"
     eyebrow="TABA SQUISHY MANUFACTURER"
-    title="Custom taba squishy development for sensory and novelty collections."
-    introduction="LINHAO develops visually engaging jelly-style squeeze products for retail, gifting and online sales, with options for color, scale, appearance and private-label presentation."
-    buyerNote="Taba-style squeeze toys start at 1,000 pieces. Material, labeling, age grade and testing requirements are confirmed for each project and destination."
+    title="Custom Taba squishies for sensory toy collections"
+    introduction="Choose a clear paw, a glitter design or a soft animal shape. We can review the squeeze feel, colors and private-label packaging for your collection."
+    buyerNote="We confirm material, age grading, labeling and testing needs for your destination before production."
+    buyingInfo={{
+      topic: "Custom Taba squishies",
+      minimum: "MOQ 1,000 pieces",
+      quickForm: {
+        name: "taba_quote",
+        hint: "Tell us which style you like and how you want it to feel. A photo link helps us match the transparency and finish. You can also ask us to suggest styles.",
+      },
+    }}
+    quoteHref="#quote-form"
+    quoteLabel="Get a Taba quote"
+    browseLabel="Compare Taba styles"
     productSlugs={["soft-sticky-squishy-assortment", "transparent-gel-cube-squishy", "crystal-clear-cat-paw-squishy", "glitter-basket-blue", "mini-animal-mix"]}
-    lastReviewed="2026-12-16"
+    lastReviewed="2026-12-28"
     serviceType="Custom taba-style jelly sensory toy development"
     productHeading="Taba and related sensory product directions."
     productDescription="Start with an existing visual direction or ask us to review a new shape and collection concept."

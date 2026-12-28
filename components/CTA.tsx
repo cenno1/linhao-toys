@@ -1,7 +1,7 @@
 import { buildWhatsAppUrl } from "@/lib/product-utils";
 import TrackedLink from "@/components/TrackedLink";
 
-export default function CTA({ quoteHref = "/contact" }: { quoteHref?: string }) {
+export default function CTA({ quoteHref = "/contact", productName, productUrl }: { quoteHref?: string; productName?: string; productUrl?: string }) {
   return (
     <section className="section">
       <div className="shell v5-cta">
@@ -17,15 +17,16 @@ export default function CTA({ quoteHref = "/contact" }: { quoteHref?: string }) 
           </p>
         </div>
         <div className="flex flex-wrap gap-3">
-          <TrackedLink className="btn btn-white" href={quoteHref} method="quote" location="section_cta">
+          <TrackedLink className="btn btn-white" href={quoteHref} method="quote" productName={productName} location="section_cta">
             Request a Quote
           </TrackedLink>
           <TrackedLink
             className="btn border border-white/40 text-white"
-            href={buildWhatsAppUrl()}
+            href={productName ? buildWhatsAppUrl({ productName, productUrl, context: "product" }) : buildWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
             method="whatsapp"
+            productName={productName}
             location="section_cta"
           >
             Ask on WhatsApp
