@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/custom-souvenirs-character-merchandise": "2026-12-28",
     "/contact": minimumOrderUpdate,
     "/industries": "2026-12-26",
-    "/resources": "2026-12-26",
+    "/resources": "2026-12-29",
     "/custom-pu-squishy-case-studies/soft-foam-sampling": "2026-11-08",
     "/factory": factoryUpdated,
     "/oem": "2026-12-21",

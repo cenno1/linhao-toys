@@ -4,6 +4,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
+import { colorChangingGuide } from "@/lib/color-changing-guide";
 import { buyerGuides } from "@/lib/guides";
 import { industryGuides } from "@/lib/industry-guides";
 import { DEFAULT_OG_IMAGE, SITE_NAME, absoluteUrl } from "@/lib/seo";
@@ -40,6 +41,7 @@ const topics = [
     label: "Design & logos",
     heading: "Turn artwork into a toy",
     slugs: [
+      colorChangingGuide.slug,
       mascotGuide,
       "how-to-prepare-custom-squishy-toy-brief",
       "custom-squishy-toy-logo-printing-packaging-guide",
@@ -240,6 +242,16 @@ export default function ResourcesPage() {
                 {guides.map((guide) => (
                   <li key={guide.slug}>
                     <Link href={`/resources/${guide.slug}`} className="group flex items-center gap-3 py-4 sm:gap-5">
+                      {guide.slug === colorChangingGuide.slug && (
+                        <Image
+                          src={colorChangingGuide.caseStudy.image}
+                          alt={colorChangingGuide.caseStudy.alt}
+                          width={1200}
+                          height={1200}
+                          sizes="(min-width: 640px) 112px, 72px"
+                          className="w-[72px] shrink-0 rounded-xl sm:w-28"
+                        />
+                      )}
                       {guide.slug === mascotGuide && (
                         <Image
                           src="/images/cases/custom-pu/robot-mascot.jpg"

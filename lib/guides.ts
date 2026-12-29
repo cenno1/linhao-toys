@@ -1,3 +1,4 @@
+import { colorChangingGuide } from "./color-changing-guide";
 import { industryGuides } from "./industry-guides";
 
 export type BuyerGuide = {
@@ -38,6 +39,7 @@ export const standardPuBudget = [
 ];
 
 export const buyerGuides: BuyerGuide[] = [
+  colorChangingGuide,
   ...Object.values(industryGuides),
 {
     slug: "custom-mascot-stress-relievers-guide",
