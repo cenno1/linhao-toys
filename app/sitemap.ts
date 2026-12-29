@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/taba-squishy-manufacturer": "2026-12-28",
     "/custom-plush-bag-charms": minimumOrderUpdate,
     "/trending-squishy-toys": minimumOrderUpdate,
-    "/products": "2026-12-28",
+    "/products": "2026-12-29",
     "/custom-souvenirs-character-merchandise": "2026-12-28",
     "/contact": minimumOrderUpdate,
     "/industries": "2026-12-26",

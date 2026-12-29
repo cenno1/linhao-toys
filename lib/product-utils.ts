@@ -31,6 +31,21 @@ type ProductBuyingProfile = {
 
 const productBuyingProfiles: Partial<Record<string, ProductBuyingProfile>> = {
   ...souvenirBuyingProfiles,
+  "custom-color-changing-pu-squishy": {
+    specifications: [
+      { label: "Hand warmth", value: "A thermochromic coating responds to temperature. The mango concept shows a green body that turns yellow where it warms and returns to green as it cools." },
+      { label: "Sunlight", value: "A photochromic coating responds to UV light. In the whale concept, the blue back turns purple outdoors while the white belly stays the same." },
+      { label: "Glow in the dark", value: "The star illustrates a separate finish. After exposure to light, it gives off a fading glow in the dark. Specify the lighting and viewing conditions for your sample." },
+      { label: "Foam feel", value: "Choose the softness and slow-rise feel of the PU foam. Check how the shape recovers separately from how the color returns." },
+    ],
+    customization: ["Original fruit, animal or mascot shape", "Full surface or selected areas", "Colors before and after activation", "Fixed-color face or logo", "Foam softness and recovery", "Branded bag, card or box"],
+    useCases: [
+      "A fruit brand can give shoppers a mango mascot that looks riper as it warms in their hands.",
+      "An aquarium gift shop can use a sunlight effect on a whale and keep its name on the white belly.",
+    ],
+    buyerBrief: ["Artwork and target size with the changing area marked", "Preferred effect and two color references", "Quantity per design and color, plus packaging choice", "Destination market, delivery postcode and requested date"],
+    packagingAnswer: "Ask for a printed card showing both states and a short instruction for the selected finish. Approve the wording and color references against the finished sample before printing.",
+  },
   "custom-forklift-stress-ball": {
     specifications: [
       { label: "Fork position", value: "Measure from the back of the truck to the fork tips. Mark how far the forks should project beyond the mast so we can review their thickness at the proposed toy size." },
@@ -2904,6 +2919,11 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-color-changing-pu-squishy": [
+      { question: "Will the squishy change color every time someone squeezes it?", answer: "Hand warmth triggers a heat-sensitive finish. Squeezing alone may have little effect if the toy and hand are at similar temperatures. Tell us where the toy will be used so we can check the response under those conditions." },
+      { question: "Can my logo stay the same color?", answer: "Mark the areas that should stay fixed on your artwork. We can review a separate print area for the logo and check its contrast against both colors on a decorated sample." },
+      { question: "How do I compare a sunlight effect with a glow-in-the-dark finish?", answer: "Check the sunlight sample indoors and then outside in daylight. For an afterglow sample, expose it to light first and view it in darkness. We confirm the return time or glow duration for the selected coating during sampling." },
+    ],
     "custom-forklift-stress-ball": [
       { question: "Can the forks on a foam forklift move up and down?", answer: "The forks and mast stay fixed on this one-piece PU foam design. Send a photo of the lift height you prefer so we can check how the forks would connect to the body." },
       { question: "How can we tell our electric forklift from a propane model in miniature?", answer: "Show the back of each truck. The counterweight outline or the rounded shape of a rear tank can distinguish the two. Ask for a rear view of the proposed design before approving the shape." },

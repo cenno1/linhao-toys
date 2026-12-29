@@ -150,8 +150,8 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                   Approve the shape, squeeze feel and logo on a physical sample before bulk production.
                   We quote the mold, sample and freight separately.
                 </p>
-                <Link href={categoryPath + "#compare-options"} className="mt-3 inline-block text-sm font-bold text-blue-700! underline! underline-offset-4">
-                  {categoryPath === souvenirPath ? "Explore all ten souvenir and character concepts →" : "Compare logo printing and custom molding →"}
+                <Link href={brief?.path ?? categoryPath + "#compare-options"} className="mt-3 inline-block text-sm font-bold text-blue-700! underline! underline-offset-4">
+                  {brief?.label ?? (categoryPath === souvenirPath ? "Explore all ten souvenir and character concepts →" : "Compare logo printing and custom molding →")}
                 </Link>
               </div>
             ) : product.customMaterial && (
@@ -397,7 +397,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
               productUrl={productUrl}
               stockItem={isReadyStock}
               showArtwork={featured || !!brief}
-              quoteOptions={isTube ? [
+              quoteOptions={brief?.options ?? (isTube ? [
                 "Quote a single color with my logo.",
                 "Show available glitter and insert options.",
                 "Include the sample cost and shipping time.",
@@ -405,7 +405,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                 "Show my logo at the proposed print size.",
                 "List tooling, sampling and freight separately.",
                 "Compare an individual bag with a printed box.",
-              ] : brief?.options}
+              ] : undefined)}
             />
           </div>
         </div>
@@ -475,6 +475,23 @@ type IndustryBriefData = {
 });
 
 const industryBriefs: Partial<Record<string, IndustryBriefData>> = {
+  "custom-color-changing-pu-squishy": {
+    industry: "Custom color effects",
+    question: "Which finish will buyers see in your shop?",
+    design: "For an indoor counter display, consider a hand-warming effect. For a souvenir that changes as visitors step outdoors, request a UV-sensitive coating. If the reveal happens in darkness, ask for a glow sample and plan how staff will show it.",
+    sample: "Compare the two colors under the same viewing light. Check the logo at both stages, then squeeze the sample several times and inspect the folds for rubbing or cracks. Record the room temperature and the time it takes to change back.",
+    example: "Please quote 1,000 mango squishies, 9 cm tall, with a green-to-yellow hand-warming effect. Keep the leaf and logo green. Include a printed card, sample cost and delivery to our warehouse.",
+    path: "/custom-squishy-toy-manufacturer",
+    label: "Explore custom PU shapes and sampling →",
+    guide: "/resources/pu-vs-tpr-vs-silicone-squishy-material-guide",
+    guideLabel: "Compare PU, TPR and silicone",
+    options: [
+      "Quote a heat-sensitive finish for hand warmth.",
+      "Quote a UV color change in sunlight.",
+      "Quote a glow-in-the-dark finish separately.",
+      "Include a decorated sample and shipping cost.",
+    ],
+  },
   "house-squishy": {
     industry: "Real estate promotional gifts",
     question: "Which roof fits your real estate logo?",

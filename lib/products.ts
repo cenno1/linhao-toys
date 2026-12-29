@@ -52,6 +52,28 @@ function images(slug: string, hero: string): ProductImageSet {
 }
 
 const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
+  {
+    slug: "custom-color-changing-pu-squishy",
+    name: "Custom Color-Changing PU Squishy Toys",
+    category: "Slow-Rising PU Foam / Custom Finishes",
+    tag: "Color change · AI concepts",
+    note: "A mango can turn from green to yellow in a warm hand. A whale can change color in sunlight. Choose the effect that fits your design, then customize the shape, foam feel and packaging. The gallery shows three AI concepts, each with two views of one design. We confirm the colors and response on a physical sample.",
+    seoTitle: "Custom Color-Changing PU Squishy Toys | Heat & UV",
+    seoDescription: "Design slow-rising PU squishies that change color with hand warmth or sunlight. Customize your shape, logo and packaging. MOQ 1,000 per shape and color.",
+    alt: "AI concept of a smiling PU mango squishy shown green when cool and yellow when warm",
+    keywords: ["custom color changing squishy toys", "heat sensitive squishy", "thermochromic PU foam", "UV color changing squishy", "slow rising mango squishy", "glow in the dark squishy"],
+    images: { hero: "/images/products/custom-color-changing-pu-squishy/heat-mango.webp" },
+    gallery: [
+      { id: "made-to-order-concept", src: "/images/products/custom-color-changing-pu-squishy/heat-mango.webp", label: "Mango · Hand warmth" },
+      { id: "sunlight", src: "/images/products/custom-color-changing-pu-squishy/uv-whale.webp", label: "Whale · Sunlight" },
+      { id: "afterglow", src: "/images/products/custom-color-changing-pu-squishy/glow-star.webp", label: "Star · Afterglow" },
+    ],
+    customMaterial: "PU",
+    madeToOrderConcept: true,
+    detailsOnRequest: true,
+    lastModified: "2026-12-29",
+    filterGroup: "squishy",
+  },
   ...souvenirProducts,
   {
     slug: "custom-forklift-stress-ball",

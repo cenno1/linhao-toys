@@ -20,6 +20,7 @@ export const priorityDescriptions: Record<string, string> = {
 // Stable product slugs, independent of the display order of the catalog.
 // The three entries in each row are ordered for comparison by a wholesale buyer.
 export const productPicks: Record<string, [string, string, string]> = {
+  "custom-color-changing-pu-squishy": ["custom-pu-foam-realistic-fruit-squishy", "custom-aquarium-souvenir-squishy", "premium-custom-pu-character-figure"],
   "custom-original-character-squishy": ["custom-animal-mascot-squishy", "custom-character-squishy-blind-box", "premium-custom-pu-character-figure"],
   "custom-animal-mascot-squishy": ["custom-original-character-squishy", "custom-aquarium-souvenir-squishy", "custom-bull-mascot-stress-toy"],
   "custom-museum-vase-stress-toy": ["custom-museum-statue-squishy", "custom-dinosaur-fossil-stress-toy", "custom-landmark-stress-ball"],
@@ -77,9 +78,9 @@ export const productPicks: Record<string, [string, string, string]> = {
   "custom-pu-capsule-blind-box-squishy-series": ["premium-custom-pu-character-figure", "dumpling-squishy-blind-box", "capybara-squishy-assortment"],
   "custom-pu-cosmetic-tube-squishy-keychain": ["dessert-cake-pu-squishy-keychain-assortment", "pu-slow-rise-animal-keychain", "custom-gift-set"],
   "custom-pu-cruise-ship-squishy": ["custom-pu-airplane-stress-ball", "custom-pu-foam-vehicle-squishy", "custom-shaped-foam-squishy-stress-balls"],
-  "custom-pu-foam-realistic-fruit-squishy": ["custom-pu-fruit-animal-figures", "ultra-slow-rising-realistic-pu-food-squishy", "aurora-glitter-strawberry-slow-rise-squishy"],
+  "custom-pu-foam-realistic-fruit-squishy": ["custom-color-changing-pu-squishy", "ultra-slow-rising-realistic-pu-food-squishy", "aurora-glitter-strawberry-slow-rise-squishy"],
   "custom-pu-foam-vehicle-squishy": ["custom-pu-airplane-stress-ball", "custom-pu-cruise-ship-squishy", "house-squishy"],
-  "custom-pu-fruit-animal-figures": ["custom-bull-mascot-stress-toy", "custom-mushroom-pu-squishy-toys", "custom-pu-foam-realistic-fruit-squishy"],
+  "custom-pu-fruit-animal-figures": ["custom-bull-mascot-stress-toy", "custom-color-changing-pu-squishy", "custom-pu-foam-realistic-fruit-squishy"],
   "custom-pu-high-rebound-ball": ["pu-wrist-reflex-training-ball", "custom-eva-geometric-cutout-squeeze-ball", "custom-pu-ice-skate-squishy"],
   "custom-pu-ice-skate-squishy": ["custom-football-player-slow-rising-squishy", "pu-wrist-reflex-training-ball", "custom-pu-high-rebound-ball"],
   "custom-pu-octopus-squishy": ["capybara-squishy-assortment", "custom-pu-fruit-animal-figures", "stretchy-sea-animals"],
