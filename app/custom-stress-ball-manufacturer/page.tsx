@@ -7,9 +7,10 @@ import TrackedLink from "@/components/TrackedLink";
 import { standardPuBudget } from "@/lib/guides";
 import { industryGuides } from "@/lib/industry-guides";
 import { products } from "@/lib/products";
+import { absoluteUrl } from "@/lib/seo";
 
-const title = "Custom Stress Balls & Stress Relievers | Logo or 3D Mold";
-const description = "Order bulk custom stress balls from 1,000 per shape and color. Compare logo printing and custom PU molds, see physical samples and request a factory quote.";
+const title = "Custom Stress Balls & Stress Toys with Your Logo";
+const description = "Turn your mascot or product into a custom PU stress toy. Compare printed logos and new molds, review samples and request a quote from 1,000 per shape and color.";
 const mascot = "/images/cases/custom-pu/robot-mascot.jpg";
 const mascotAlt = "White PU robot mascot with a smiling black face panel, green accents and black boots";
 const mascotGuide = "/resources/custom-mascot-stress-relievers-guide";
@@ -57,7 +58,7 @@ export const metadata: Metadata = {
 };
 
 const pageHeading = "Custom stress balls in your shape";
-const intro = "LINHAO Toys turns your product photos or mascot artwork into custom-molded PU foam stress balls. You can also add your logo to an existing shape.";
+const intro = "We make custom stress toys from your mascot artwork or product photos. Choose a shape for your logo or send us a sketch for a new PU foam mold.";
 const concepts = [
   { slug: "custom-hard-hat-stress-ball", label: "Hard hat" },
   { slug: "custom-delivery-truck-stress-ball", label: "Delivery truck" },
@@ -132,7 +133,7 @@ function StressBallHero() {
   return (
     <section className="border-b border-blue-100 bg-linear-to-b from-white from-40% to-blue-50 text-center">
       <div className="mx-auto max-w-6xl px-4 pt-5 pb-9 sm:pb-12">
-        <p className="text-xs font-bold tracking-wide text-slate-600">New designs · AI concepts for custom orders</p>
+        <p className="text-xs font-bold tracking-wide text-slate-600">Made to order · AI design concepts</p>
         <div className="mx-auto mt-2 grid max-w-4xl grid-cols-3 items-end gap-2 sm:gap-8">
           {concepts.map(({ slug, label }) => {
             const item = products.find(product => product.slug === slug);
@@ -153,7 +154,7 @@ function StressBallHero() {
         <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-pretty text-slate-700 sm:text-lg">{intro}</p>
         <p className="mt-4 text-sm font-bold text-blue-950 sm:text-base">Factory direct · From 1,000 pieces per shape and color</p>
         <div className="mt-5 flex flex-wrap justify-center gap-3">
-          <TrackedLink href="#logo-quote" method="quote" location="/custom-stress-ball-manufacturer_hero" className="btn btn-primary">Get a free quote</TrackedLink>
+          <TrackedLink href="#quote-form" method="quote" location="/custom-stress-ball-manufacturer_hero" className="btn btn-primary">Get a free quote</TrackedLink>
           <TrackedLink href="#design-link" method="quote" location="stress_ball_send_artwork" className="btn btn-outline">Send your design</TrackedLink>
         </div>
       </div>
@@ -303,6 +304,8 @@ function ProjectDetails() {
           </div>
           <ProductInquiryForm
             productName="Custom stress balls with company logo or mascot"
+            formName="stress_ball_factory"
+            productUrl={absoluteUrl("/custom-stress-ball-manufacturer")}
             showArtwork
             quoteOptions={[
               "Quote my logo on an existing shape.",
@@ -322,13 +325,15 @@ export default function Page() {
       path="/custom-stress-ball-manufacturer"
       title={pageHeading}
       introduction={intro}
-      quoteHref="#logo-quote"
+      quoteHref="#quote-form"
+      buyingInfo={{ topic: "Custom stress balls and branded PU stress toys", minimum: "From 1,000 pieces per shape and color" }}
       hero={<StressBallHero />}
       heroProductSlugs={[...concepts, ...giftGroups.flatMap(group => group.items)].map(({ slug }) => slug)}
       beforeProducts={
         <>
           <nav id="promotional-shape-heading" aria-label="Stress ball buying options" className="scroll-mt-24 border-b border-slate-200 bg-white">
             <div className="shell flex flex-wrap justify-center gap-x-6 gap-y-3 py-4 text-sm font-bold text-blue-800">
+              <a href="#stress-designs" className="hover:underline!">Mascots and shapes</a>
               <a href="#corporate-gifts" className="hover:underline!">Corporate gifts</a>
               <a href="#compare-options" className="hover:underline!">Print vs. mold</a>
               <a href="#products" className="hover:underline!">Industry examples</a>
@@ -338,6 +343,34 @@ export default function Page() {
               <a href="#buyer-faq" className="hover:underline!">FAQ</a>
             </div>
           </nav>
+          <section className="bg-slate-50 py-8 sm:py-10" aria-labelledby="stress-designs">
+            <div className="shell">
+              <h2 id="stress-designs" className="scroll-mt-28 text-2xl font-black tracking-tight text-slate-950 sm:text-3xl">Which shape will people recognize?</h2>
+              <div className="mt-5 grid gap-4 md:grid-cols-3">
+                {[
+                  { slug: "custom-animal-mascot-squishy", title: "Custom animal stress balls", caption: "Red panda · AI concept", text: "The ears and tail define the mascot. Check the crest size between the paws before you approve the shirt." },
+                  { slug: "custom-shaped-foam-squishy-stress-balls", title: "Custom shaped stress balls", caption: "Unicorn · Shape reference", text: "Send a side view of your product or character. Mark which details should stand out from the foam and which can be printed." },
+                  { slug: "house-squishy", title: "House stress balls", caption: "Roof logo · Mockup", text: "Compare roof widths for your agency name. Ask for a top view and a front view before ordering closing gifts." },
+                ].map(({ slug, title, caption, text }) => {
+                  const item = products.find(product => product.slug === slug);
+                  if (!item) return null;
+                  return (
+                    <Link key={slug} href={`/products/${slug}`} className="group rounded-2xl border border-slate-200 bg-white p-4 hover:border-blue-400 sm:p-5">
+                      <div className="flex items-center gap-3">
+                        <Image src={item.images.hero} alt={item.alt} width={168} height={168} className="size-20 shrink-0 rounded-xl object-contain" />
+                        <div>
+                          <h3 className="text-lg font-black leading-tight text-blue-800 group-hover:underline">{title} →</h3>
+                          <p className="mt-2 text-xs text-slate-600">{caption}</p>
+                        </div>
+                      </div>
+                      <p className="mt-3 text-sm leading-6 text-slate-700">{text}</p>
+                    </Link>
+                  );
+                })}
+              </div>
+              <p className="mt-5 text-sm leading-6">Prefer a seated animal with a wider print area? <Link className={textLink} href="/products/custom-bull-mascot-stress-toy">Compare the bull mascot logo mockup →</Link></p>
+            </div>
+          </section>
           <CorporateGifts />
           <CompareOptions />
         </>
@@ -366,7 +399,7 @@ export default function Page() {
         "custom-tooth-shaped-pu-stress-balls": { href: `/resources/${industryGuides.dental.slug}`, label: "Split a dental giveaway across clinics" },
         "custom-football-player-slow-rising-squishy": { href: `/resources/${industryGuides.sports.slug}`, label: "Plan a club’s jersey colors" },
       }}
-      lastReviewed="2026-12-27"
+      lastReviewed="2026-12-30"
       serviceType="Custom stress ball and squeeze toy OEM manufacturing"
       serviceOutputs={["Printed sports stress balls", "Custom PU mascot stress relievers", "Physical samples", "Branded retail packaging"]}
       projectDetails={<ProjectDetails />}
@@ -376,6 +409,8 @@ export default function Page() {
         { title: "Custom squishy manufacturing", text: "Explore the process from artwork review to bulk production and packaging.", href: "/custom-squishy-toy-manufacturer" },
       ]}
       faqs={[
+        { question: "What do I need for a bulk quote on custom stress toys?", answer: "Send a photo or drawing, the finished size, your logo and the order quantity per shape and color. Give us a delivery postcode and event date. Ask for the unit price, mold, decorated sample, packing and freight on separate lines." },
+        { question: "Can two sponsors use the same animal mascot?", answer: "Yes. For one animal in one color, ask us to compare a shared chest print with different sponsor cards. For different prints on the foam, send the quantity per logo so we can check setup costs and minimums for each version." },
         { question: "Can you make a stress ball in the shape of our mascot or product?", answer: "LINHAO Toys makes custom-molded PU foam stress balls from your authorized drawings or product photos. Send front and side views, the target size and your logo. We review the shape and quote any new mold and sample separately." },
         { question: "What is the difference between embossed and debossed logos?", answer: "An embossed logo stands above the surface. A debossed logo sits below it. Both change the molded shape. For a flat mark in your brand colors, ask about printing and check the smallest letters on a sample." },
         { question: "How many personalized stress balls can I order?", answer: "LINHAO Toys starts at 1,000 pieces per shape and color. For example, 500 hats and 500 trucks are two different shapes. Each needs its own 1,000-piece run." },

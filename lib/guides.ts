@@ -1735,7 +1735,7 @@ export const buyerGuides: BuyerGuide[] = [
     description:
       "Compare three factory estimates for a 10 cm slow-rising PU squishy in an individual OPP bag. See how a new mold and sample credit affect your first order.",
     eyebrow: "CUSTOM PU PRICING",
-    updated: "2026-12-21",
+    updated: "2026-12-30",
     readTime: "4 min read",
     quickAnswer: "For one 10 cm slow-rising PU design in one color, LINHAO estimates US$1.60 each at 1,000 pieces, US$1.35 at 3,000 and US$1.25 at 5,000. Each toy comes in its own OPP bag. Mold, sample and freight charges are separate. Use these figures for budgeting only. Your final price depends on your project quotation.",
     keywords: ["custom squishy toy cost", "custom squishy toy MOQ", "PU squishy price per piece", "custom squishy mold fee", "slow-rising squishy bulk pricing"],
@@ -1754,8 +1754,8 @@ export const buyerGuides: BuyerGuide[] = [
       {
         heading: "What to budget for a first order with a new mold",
         paragraphs: [
-          "For this example, allow $680 for one new mold and $360 for sampling. For 1,000 pieces, add $680 and $360 to the $1,600 product cost for a total of $2,640 before freight. If LINHAO credits the full $360 sample fee toward the bulk order, the net cost falls to $2,280, or $2.28 per toy.",
-          "Both columns include the mold and exclude freight. Each total includes any mold or sample fees you have already paid. Confirm the sample credit in your written quotation.",
+          "Mold and sampling fees depend on your design. For a worked example, suppose a new mold costs $680 and a sample costs $360. At 1,000 pieces, add both amounts to $1,600 for the goods. That gives $2,640 before freight. If your written quote includes a full $360 sample credit, the total falls to $2,280, or $2.28 per toy.",
+          "Use the first column of totals unless your quote specifies a credit. Both totals include the mold and exclude freight. Replace these example fees with the amounts for your project.",
         ],
         table: {
           numeric: true,
@@ -1799,8 +1799,8 @@ export const buyerGuides: BuyerGuide[] = [
       },
     ],
     faqs: [
-      { question: "How much do 1,000 custom squishy toys cost?", answer: "For the 10 cm slow-rising PU example with one OPP bag per toy, 1,000 pieces cost an estimated US$1,600 for goods alone. With one US$680 mold and US$360 sample, budget US$2,640 before freight, or US$2,280 with a full sample credit. Confirm the final price and credit in your quotation." },
-      { question: "Can the sample fee be deducted from my order?", answer: "LINHAO can credit the sample fee toward the bulk order. Confirm the amount and conditions in writing. If you pay $360 for the sample and receive a $360 credit, count that fee once and subtract the credit once." },
+      { question: "How much do 1,000 custom squishy toys cost?", answer: "For the 10 cm slow-rising PU example with one OPP bag per toy, budget US$1,600 for goods alone. The illustrative mold and sample fees bring this to US$2,640 before freight. Ask for a separate tooling and sample quote for your artwork." },
+      { question: "Can the sample fee be deducted from my order?", answer: "Check your written quote for eligibility, the amount and any minimum order conditions. Deduct only the credit confirmed for your project. For example, a $360 payment with a $200 credit leaves $160 in sample costs." },
       { question: "Does the $1.25 estimate apply to every squishy?", answer: "It applies only to the 5,000-piece example for one standard 10 cm PU design in one color, individually packed in OPP bags. Changes in size, sculpted details, printing, material or packaging require a fresh quote." },
       { question: "How long do sampling and bulk production take?", answer: "Allow 12–15 days for a custom PU sample and typically 25–30 days for production after sample approval. Plan separately for sample delivery, revisions, approval and shipping. Confirm the schedule for your project." },
     ],
@@ -3443,12 +3443,19 @@ export const buyerGuides: BuyerGuide[] = [
     description:
       "Find out when to wipe or wash a squishy, how to handle sticky surfaces and what to check before printing care instructions for a private-label toy.",
     eyebrow: "CARE INSTRUCTIONS",
-    updated: "2026-12-24",
+    updated: "2026-12-30",
     readTime: "5 min read",
     quickAnswer: "Check the care label before you get a squishy wet. For loose dust on intact, dry foam, start with a soft, dry cloth and a light touch. Only use a damp cloth, soap or a rinse when the maker allows that method for your exact toy. Stop using a toy with an open seam, a tear or a leak.",
     editorialNote: "Our product photos show where to check the finish and packaging. Confirm the cleaning method on the final decorated sample before printing a care label.",
     keywords: ["how to clean squishy toys", "squishy toy care instructions", "clean slow-rising PU foam", "sticky silicone squishy care", "TPR squeeze toy cleaning", "private label squishy packaging"],
     sections: [
+      {
+        heading: "How to clean a foam squishy with a printed logo",
+        paragraphs: [
+          "Read the care instructions for the finished toy. If dry wiping is allowed, lift dust with a soft cloth and avoid scrubbing the logo. Use a damp cloth only when the maker permits it. Avoid soaking or twisting painted PU foam.",
+          "For bulk orders, ask for a decorated sample and a proposed care card together. Compare the edges of the logo before and after the approved cleaning method. If ink transfers, pause label approval and ask the factory to review the print.",
+        ],
+      },
       {
         heading: "Can you wash a squishy toy with water?",
         paragraphs: [
@@ -3565,7 +3572,7 @@ export const buyerGuides: BuyerGuide[] = [
       { label: "Plan sticky-surface packaging", href: "/resources/taba-squishy-packaging-sticky-surface-guide" },
       { label: "Review scented and unscented specifications", href: "/resources/scented-vs-unscented-squishy-toy-odor-control-guide" },
       { label: "Reddit discussion that informed this buyer question", href: "https://www.reddit.com/r/fidgettoys/comments/1ko69un/how_do_you_keep_the_squishy_slightly_sticky/" },
-      { label: "Plan branded packaging for your design", href: "/custom-squishy-toy-manufacturer" },
+      { label: "Request a decorated PU sample and care card", href: "/custom-pu-squishy-manufacturer#quote-form" },
     ],
   },
   {
@@ -3777,7 +3784,7 @@ export const buyerGuides: BuyerGuide[] = [
     description:
       "Plan realistic custom toy timing by separating brief review, sampling, packaging approval, production, inspection and freight preparation instead of relying on one generic lead-time promise.",
     eyebrow: "PRODUCTION PLANNING",
-    updated: "2026-10-11",
+    updated: "2026-12-30",
     readTime: "7 min read",
     quickAnswer:
       "LINHAO's current custom PU sampling time is 12–15 days, followed by typical bulk production of 25–30 days after sample approval. Shipping time is separate. Plan brief review, sample revisions, packaging approval, production, inspection and freight as separate milestones. Other materials and product types require their own sample schedule.",
@@ -3790,10 +3797,10 @@ export const buyerGuides: BuyerGuide[] = [
     ],
     sections: [
       {
-        heading: "A concrete custom PU sampling reference",
+        heading: "When does the PU sampling period start?",
         paragraphs: [
-          "For a custom PU squishy project, LINHAO's current stated sampling time is 12–15 days, with a US$360 sample fee that can be credited against the bulk order. The sampling schedule reflects the latest manufacturer-confirmed terms; confirm the sample scope and schedule for your exact project before setting a launch date.",
-          "Ask the quotation to identify when the sampling period starts, what the sample includes and how requested revisions affect the schedule. Typical custom PU bulk production takes 25–30 days after sample approval, as confirmed on September 5, 2026. Confirm testing, transport and the final delivery schedule separately; requested revisions and approval time must also be included in launch planning.",
+          "Allow 12–15 days to make a PU sample after artwork and 3D review. Send the dimensions, quantity per shape and color, decoration and packaging so we can quote tooling and sample costs separately. Confirm any credit terms in writing before you budget for the order.",
+          "For a shop opening or a holiday launch, work back from the required warehouse arrival date. Include shipping the sample to your team, revisions and sign-off. Bulk production typically takes 25–30 days after approval. Confirm freight and available production dates separately.",
         ],
       },
       {

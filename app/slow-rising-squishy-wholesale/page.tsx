@@ -46,7 +46,7 @@ export default function Page() {
       path="/slow-rising-squishy-wholesale"
       eyebrow="LINHAO Toys · Bulk PU foam orders"
       title="Slow-rising squishies for wholesale"
-      introduction="Build a private-label range of slow-rising PU foam toys. Tell us your preferred squeeze feel, quantities by shape and color, and how many pieces go in each retail display."
+      introduction="Order slow-rising PU squishies in bulk for your own brand. Send a recovery reference, quantity per shape and color, and the number of toys in each retail display."
       buyerNote="Allow 12–15 days for sampling and 25–30 days for production after approval. Sample delivery, revisions and freight add time."
       quoteHref="#quote-form"
       quoteLabel="Get bulk PU pricing"
@@ -83,7 +83,12 @@ export default function Page() {
             </div>
             <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
               <h3 className="mb-3 text-2xl font-black">Request a bulk quote</h3>
-              <ProductInquiryForm productName="Wholesale slow-rising PU toys" formName="slow_rise_wholesale" productUrl={absoluteUrl("/slow-rising-squishy-wholesale")} />
+              <ProductInquiryForm productName="Wholesale slow-rising PU toys" formName="slow_rise_wholesale" productUrl={absoluteUrl("/slow-rising-squishy-wholesale")}
+                quoteOptions={[
+                  "Compare unit prices at 1,000 and 3,000 pieces of one design.",
+                  "Quote a mixed display with quantities by shape and color.",
+                  "Include a decorated sample and a recovery video.",
+                ]} />
             </div>
           </div>
         </section>
@@ -143,7 +148,7 @@ export default function Page() {
         { question: "How is slow-rise recovery time specified?", answer: "Use an approved physical sample and a repeatable test method, including squeeze conditions, temperature and timing. A marketing phrase alone is not sufficient for bulk control." },
         { question: "What is the MOQ for custom PU slow-rise squishies?", answer: "MOQ is 1,000 pieces per shape and color. One shape in two colors starts at 2,000 pieces. Send the quantity split and packaging requirements for a quotation." },
         { question: "How long do custom sampling and bulk production take?", answer: "Allow 12–15 days for PU sampling and 25–30 days for bulk production after sample approval. Buyer review, revisions, sample delivery and freight transit are separate. Confirm the schedule for the exact order and destination." },
-        { question: "Can food and animal designs be supplied as mixed assortments?", answer: "An assortment can be reviewed using 1,000 pieces per shape and per color. Confirm the selected designs, color split, retail packs and carton allocation in the quotation; a mixed pack does not remove the minimum for each custom design and color." },
+        { question: "Can I order a mix of food and animal squishies in bulk?", answer: "Yes. For a 50/50 mix of a bun and a single animal in one color each, plan 1,000 of each shape. That gives 2,000 toys, enough for 200 ten-piece displays with five of each, subject to tray size and packing approval." },
         { question: "Are scented slow-rise squishies available?", answer: "A scent option can be reviewed. The scent, material, ventilation, packaging, claims and destination-market requirements must be approved for the exact product." },
         { question: "Can you provide private-label packaging?", answer: "Yes. Options may include individual bags, branded boxes, hangtags, inserts, barcode labels, display trays and export cartons, subject to the product and quantity." },
       ]}

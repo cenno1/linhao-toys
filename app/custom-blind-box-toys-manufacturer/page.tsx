@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import SeoLandingPage from "@/components/SeoLandingPage";
 
 const pagePath = "/custom-blind-box-toys-manufacturer";
-const pageTitle = "Custom Blind Box Toy Manufacturer | Squishy Toys & Packaging";
+const pageTitle = "Blind Box Manufacturer for Custom Squishy Toys";
 const description =
-  "Source custom squishy blind boxes from LINHAO Toys. Compare boxes, egg capsules and steamer-style packs, with PU minimums per shape and color and sample approval.";
+  "Order custom PU squishy toys with branded blind boxes, capsules or counter displays. Plan your character mix and get a quote from 1,000 pieces per shape and color.";
 const capsuleImage = "/images/products/custom-pu-capsule-blind-box-squishy-series/bear-bread-series.webp";
-const quoteHref = "/contact#contact-inquiry";
+const quoteHref = "#quote-form";
 
 export const metadata: Metadata = {
   title: pageTitle,
   description,
   alternates: { canonical: pagePath },
-  keywords: ["custom blind box toy manufacturer", "OEM blind box toys", "blind box squishy manufacturer", "private label blind box toys", "capsule squishy toys wholesale"],
+  keywords: ["blind box manufacturer", "custom blind box toy manufacturer", "OEM blind box toys", "blind box squishy manufacturer", "private label blind box toys", "capsule squishy toys wholesale"],
   openGraph: {
     title: pageTitle,
     description,
@@ -50,7 +51,7 @@ function PackagingComparison() {
     <section aria-labelledby="packaging-formats" className="bg-white py-14 sm:py-20">
       <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <h2 id="packaging-formats" className="max-w-3xl text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">
-          Which pack will your customer buy?
+          How will shoppers discover the toy inside?
         </h2>
         <div className="mt-8 grid gap-5 md:grid-cols-3">
           {packagingFormats.map((format) => (
@@ -62,8 +63,13 @@ function PackagingComparison() {
           ))}
         </div>
         <p className="mt-6 max-w-3xl leading-7 text-slate-700">
-          For a packing quote, give three counts separately: toys per retail pack, retail packs per display and displays per shipping carton.
-          We confirm the counts and carton dimensions with your selected packaging.
+          Tell us how many toys go in each retail pack, how many packs fill one display and how many displays go in a shipping carton.
+          We confirm the counts and carton dimensions for your chosen packaging.
+        </p>
+        <p className="mt-4 max-w-3xl leading-7 text-slate-700">
+          <strong>Example for a 12-box display.</strong> With one toy per box and four of each of three characters per display,
+          250 displays use 1,000 toys per character. That gives you 3,000 blind boxes in total, assuming one colorway per character.
+          Confirm the mix per display before approving the packing plan.
         </p>
       </div>
     </section>
@@ -74,25 +80,51 @@ export default function Page() {
   return (
     <SeoLandingPage
       path={pagePath}
-      eyebrow="CUSTOM BLIND BOX TOY MANUFACTURER"
-      title="Custom squishy blind box toys for retail collections"
-      introduction="LINHAO Toys develops squishy blind box collections from your character or food artwork. For custom PU foam, the minimum is 1,000 pieces per shape and color. Two shapes with one colorway each require 2,000 toys in total."
-      buyerNote="For custom PU projects, allow 12–15 days for sampling and 25–30 days for bulk production. Build sample shipping, your approval and freight transit into your launch schedule. Packaging quantities and timing are confirmed in your quotation."
+      eyebrow="OEM TOYS & PRIVATE LABEL PACKAGING"
+      title="Blind box manufacturer for custom squishy toys"
+      introduction="LINHAO Toys turns your original characters or food illustrations into slow-rising PU toys packed in branded blind boxes. Choose the toy designs, the retail pack and the mix of characters in each display."
+      buyerNote="Allow 12–15 days for PU samples and 25–30 days for bulk production after sample approval. Plan extra time for sample shipping, review and freight. We confirm packaging quantities and timing in your quote."
+      buyingInfo={{
+        topic: "Custom blind box squishy toys and packaging",
+        minimum: "Custom PU MOQ 1,000 pieces per shape and color",
+        quickForm: {
+          name: "blind_box_quote",
+          hint: "Start with your total quantity and delivery country. If you know the character mix, add the number of toys per design and how many boxes you want in each display.",
+        },
+      }}
+      heroMedia={
+        <figure className="mx-auto w-full max-w-md overflow-hidden rounded-2xl bg-slate-800">
+          <Link href="/products/custom-character-squishy-blind-box" className="group block">
+            <Image
+              src="/images/products/custom-character-squishy-blind-box/packaging.webp"
+              width={506}
+              height={506}
+              sizes="(min-width: 512px) 448px, 90vw"
+              className="h-auto w-full"
+              alt="AI concept of a lavender cloud sprite squishy beside a matching illustrated blind box"
+            />
+            <span className="block px-5 py-4 text-sm font-bold text-white group-hover:underline">
+              Explore the character and box design · AI concept →
+            </span>
+          </Link>
+        </figure>
+      }
       quoteHref={quoteHref}
-      quoteLabel="Request a blind box quotation"
+      quoteLabel="Get a blind box quote"
       browseLabel="Browse collectible toy designs"
       beforeProducts={<PackagingComparison />}
-      productSlugs={["custom-pu-capsule-blind-box-squishy-series", "dumpling-squishy-blind-box", "custom-pu-toast-squishy-blind-box", "pu-slow-rise-animal-keychain", "capybara-squishy-assortment", "mini-animal-mix", "custom-pu-fruit-animal-figures"]}
+      productSlugs={["custom-character-squishy-blind-box", "custom-pu-capsule-blind-box-squishy-series", "dumpling-squishy-blind-box", "custom-pu-toast-squishy-blind-box", "pu-slow-rise-animal-keychain", "capybara-squishy-assortment", "mini-animal-mix", "custom-pu-fruit-animal-figures"]}
       preserveProductOrder
       cardDescriptions={{
+        "custom-character-squishy-blind-box": "A cloud sprite and its matching box show how an original character can carry through to retail packaging. Explore the AI concept and plan your own series.",
         "custom-pu-capsule-blind-box-squishy-series": "Bear bread, fruit and ocean themes in egg-shaped capsules. Compare capsule wraps and matching countertop displays.",
         "dumpling-squishy-blind-box": "Compare dumpling face concepts and a squeeze video of a reference sample with a different face. Choose individual boxes or a steamer-style pack.",
         "custom-pu-toast-squishy-blind-box": "Honey Butter, Strawberry Cream and Matcha toast design concepts. Choose the variants and box artwork for sampling.",
       }}
       productEyebrow="COLLECTIBLE SQUISHY DESIGNS"
       productHeading="Choose a toy design for your collection"
-      productDescription="Explore food shapes, capsule characters and animal keychains. Include the design link with your quantity and packaging brief."
-      lastReviewed="2026-12-16"
+      productDescription="Explore original characters, food shapes, capsule toys and animal keychains. Include the design link with your quantity and packaging brief."
+      lastReviewed="2026-12-30"
       serviceType="Custom blind box and collectible toy OEM manufacturing"
       capabilities={[
         { title: "Character development", text: "Send original or licensed artwork, including front and side views. Mark the facial features and colors that must carry through to the sample." },
@@ -120,12 +152,15 @@ export default function Page() {
         { title: "Blind Box Assortment Guide", text: "Plan variants, quantity allocation and sample approval for a collectible range.", href: "/resources/blind-box-squishy-assortment-planning-guide" },
         { title: "Custom Squishy Manufacturing", text: "Review custom shapes, mold development and physical sampling.", href: "/custom-squishy-toy-manufacturer" },
         { title: "MOQ & Cost Planning", text: "Compare quantity per design, packaging minimums and development costs.", href: "/resources/custom-squishy-toy-moq-cost-guide" },
-        { title: "Request Collection Review", text: "Send the quantity per variant, delivery country and launch date for a quote.", href: quoteHref },
+        { title: "Contact the Sales Team", text: "Discuss delivery dates or a project that includes several product ranges.", href: "/contact#contact-inquiry" },
       ]}
       faqs={[
+        { question: "Does the quote cover the toy and the box?", answer: "We quote custom squishy toys together with the retail packaging you request. Specify the box or capsule, character card and display tray you need. The PU minimum counts finished toys. If you need empty boxes only, ask us to review the packaging requirements separately." },
         { question: "Can I split 1,000 custom PU toys across two designs?", answer: "Each PU shape and colorway starts at 1,000 pieces. Two shapes with one colorway each require 2,000 toys in total. One shape in two colorways also requires 2,000 toys. Packaging minimums are quoted for the selected format." },
-        { question: "Can I order a rare character for a mystery collection?", answer: "Send the quantity of the rare variant and the planned total. For example, a 5% rare variant in a run of 2,000 toys amounts to 100 pieces. If it requires its own PU shape or colorway, that allocation falls below the 1,000-piece minimum. Revise the variant quantities or collection size before approving the mix." },
+        { question: "Can I order a rare character for a mystery collection?", answer: "Send the quantity of the rare variant and the planned total. For example, a 5% rare variant in a run of 2,000 toys amounts to 100 pieces. If that character needs its own PU shape or colorway, 100 falls below the minimum. To get 1,000 of that variant at 5%, you would need 20,000 toys in total." },
         { question: "Can you use our own character artwork?", answer: "Yes. Send artwork you own or have permission to use, with the target dimensions and colors. We review the design and prepare a physical sample for approval." },
+        { question: "Can you pack a fixed mix in each display?", answer: "Tell us whether the mix must be exact in each display or across the full order. An overall ratio alone does not tell a retailer how many of each character to expect in a single tray. Confirm the packing method and counts before production." },
+        { question: "How long should I allow for a custom blind box launch?", answer: "Plan 12–15 days for PU sampling and 25–30 days for bulk production after approval. Send the date you need the goods at your warehouse so we can check packaging, sample shipping, revisions and freight against your launch schedule." },
         { question: "Will a capsule fit our vending machine?", answer: "Share the machine’s capsule diameter specification before sampling. Confirm that the toy fits the closed capsule, then test the filled capsule in the intended machine." },
       ]}
     />

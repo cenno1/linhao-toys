@@ -131,17 +131,19 @@ export function LocalizedCta({
   title,
   text,
   label,
+  quoteHref = "/contact",
 }: {
   title: string;
   text: string;
   label: string;
+  quoteHref?: string;
 }) {
   return (
     <section className="bg-blue-600 py-16 text-white">
       <div className="mx-auto max-w-4xl px-5 text-center sm:px-6">
         <h2 className="text-3xl font-black tracking-tight sm:text-4xl">{title}</h2>
         <p className="mx-auto mt-5 max-w-2xl leading-8 text-blue-100">{text}</p>
-        <Link href="/contact" className="mt-8 inline-flex rounded-full bg-white px-7 py-4 font-black text-blue-700 shadow-lg">
+        <Link href={quoteHref} className="mt-8 inline-flex rounded-full bg-white px-7 py-4 font-black text-blue-700 shadow-lg">
           {label}
         </Link>
       </div>

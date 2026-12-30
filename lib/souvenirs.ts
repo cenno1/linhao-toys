@@ -15,13 +15,13 @@ const concepts = [
   },
   {
     slug: "custom-animal-mascot-squishy",
-    name: "Custom Animal Mascot Squishies for Brand Merchandise",
+    name: "Custom Animal Stress Balls for Team and Brand Mascots",
     category: "PU Foam / Mascot Merchandise",
-    note: "Give supporters a version of your mascot they can take home. This red panda wears a teal sports shirt with a sun emblem. For your team, send the mascot’s front view and the crest separately so we can check how much detail will fit on the curved chest at your target size.",
-    seoTitle: "Custom Animal Mascot Squishies for Brands & Teams",
-    seoDescription: "Plan a custom animal mascot in your team colors. Check the crest, shirt and expression on a PU foam sample. Order from 1,000 per shape and color.",
+    note: "Turn your animal mascot into a soft PU foam stress ball for a club shop, fan giveaway or company event. The red panda concept has room for a crest between its paws. Send the front and side views of your mascot and the logo as a separate file so we can review the print at its finished size.",
+    seoTitle: "Custom Animal Stress Balls | Mascots with Your Logo",
+    seoDescription: "Create a custom animal mascot squishy with your team colors and logo. Review a PU foam sample with your crest. From 1,000 pieces per shape and color.",
     alt: "AI concept of a red panda mascot squishy in a teal sports shirt with a sun emblem",
-    keywords: ["custom animal mascot squishies", "branded mascot stress toys", "sports team mascot merchandise", "red panda foam mascot"],
+    keywords: ["custom animal stress balls", "custom animal mascot squishies", "branded mascot stress toys", "sports team mascot merchandise", "red panda foam mascot"],
   },
   {
     slug: "custom-museum-vase-stress-toy",
@@ -128,7 +128,7 @@ export const souvenirProducts: Omit<Product, "minimumOrderQuantity">[] = concept
     customMaterial: "PU",
     madeToOrderConcept: true,
     detailsOnRequest: true,
-    lastModified: "2026-12-28",
+    lastModified: concept.slug === "custom-animal-mascot-squishy" ? "2026-12-30" : "2026-12-28",
     filterGroup: "squishy",
   };
 });

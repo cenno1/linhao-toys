@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import TrackedLink from "@/components/TrackedLink";
+import LocalizedPuQuote from "@/components/LocalizedPuQuote";
 import {
   FaqList,
   LocalizedCta,
@@ -26,25 +28,25 @@ export default function LocalizedPuManufacturerPage({
         pagePath="/custom-pu-squishy-manufacturer"
       />
 
-      <section className="bg-slate-950 py-20 text-white sm:py-28">
+      <section className="bg-slate-950 py-8 text-white sm:py-16">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-6 lg:grid-cols-[1.15fr_.85fr] lg:items-center lg:px-8">
           <div>
             <p className="text-sm font-black uppercase tracking-[0.2em] text-blue-400">
               {page.eyebrow}
             </p>
-            <h1 className="mt-5 text-5xl font-black tracking-[-0.055em] sm:text-6xl">
+            <h1 className="mt-4 text-3xl font-black tracking-tight [overflow-wrap:anywhere] sm:text-5xl">
               {page.title}
             </h1>
-            <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-300">
-              {page.introduction}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link
-                href="/contact"
+            <p className="mt-4 font-bold text-blue-200">{page.commercialFacts[0]}</p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <TrackedLink
+                method="quote"
+                location={locale + "_pu_hero"}
+                href="#quote-form"
                 className="rounded-full bg-blue-600 px-7 py-4 font-black text-white hover:bg-blue-500"
               >
                 {page.ctaLabel}
-              </Link>
+              </TrackedLink>
               <Link
                 href="#pu-brief"
                 className="rounded-full border border-slate-600 px-7 py-4 font-black text-white hover:border-white"
@@ -52,6 +54,7 @@ export default function LocalizedPuManufacturerPage({
                 {locale === "es" ? "Preparar el brief" : "Briefing vorbereiten"}
               </Link>
             </div>
+            <p className="mt-6 max-w-3xl text-base leading-7 text-slate-300">{page.introduction}</p>
           </div>
           <div className="relative aspect-square overflow-hidden rounded-[2rem] bg-white">
             <Image
@@ -67,10 +70,12 @@ export default function LocalizedPuManufacturerPage({
       </section>
 
       <section className="bg-blue-50 py-10">
-        <div className="mx-auto max-w-5xl px-5 sm:px-6">
-          <p className="rounded-3xl border border-blue-100 bg-white p-7 text-lg font-bold leading-8 text-slate-800 shadow-sm">
-            {page.directAnswer}
-          </p>
+        <div className="mx-auto grid max-w-6xl items-start gap-6 px-5 sm:px-6 lg:grid-cols-[.9fr_1.1fr] lg:gap-12">
+          <div>
+            <h2 className="text-3xl font-black text-slate-950">{page.ctaTitle}</h2>
+            <p className="mt-4 leading-7 text-slate-700">{page.directAnswer}</p>
+          </div>
+          <LocalizedPuQuote locale={locale} />
         </div>
       </section>
 
@@ -185,6 +190,7 @@ export default function LocalizedPuManufacturerPage({
         title={page.ctaTitle}
         text={page.ctaText}
         label={page.ctaLabel}
+        quoteHref="#quote-form"
       />
       <LocalizedFooter locale={locale} />
     </main>

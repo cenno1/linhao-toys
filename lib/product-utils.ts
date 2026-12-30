@@ -2907,10 +2907,13 @@ const promotionalStressToySlugs = [
   "custom-football-player-slow-rising-squishy",
   "premium-custom-pu-character-figure",
   "house-squishy",
+  "custom-shaped-foam-squishy-stress-balls",
 ];
 
 export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, slug?: string): string {
   if (slug && Object.hasOwn(souvenirBuyingProfiles, slug)) return souvenirPath;
+  if (slug === "custom-pu-ice-skate-squishy") return "/custom-pu-squishy-manufacturer";
+  if (slug === "custom-crunchy-butter-squishy") return "/tpr-squishy-toy-manufacturer";
   if (slug && promotionalStressToySlugs.includes(slug)) return "/custom-stress-ball-manufacturer";
   if (filterGroup === "squishy") return "/wholesale-squishy-toys";
   if (filterGroup === "bag-charms") return "/custom-plush-bag-charms";
@@ -2919,6 +2922,26 @@ export function getProductCategoryLandingPath(filterGroup: ProductFilterGroup, s
 
 export function getProductFAQs(product: Product) {
   const customFAQs: Record<string, { question: string; answer: string }[]> = {
+    "custom-animal-mascot-squishy": [
+      { question: "Can you turn our animal logo into a custom stress ball?", answer: "Yes. Send a drawing you own or have permission to use. Include the ears and tail in the overall height and depth. If you have only a front view, tell us how the mascot should stand or sit so we can review the side profile with you." },
+      { question: "Will the sponsor name fit on the shirt?", answer: "We can check the logo at actual size between the paws. If the letters are too small, keep the symbol on the chest and move the sponsor name to a printed sleeve. Approve the placement on a physical sample." },
+    ],
+    "custom-shaped-foam-squishy-stress-balls": [
+      { question: "Can a stress ball match the shape of our product?", answer: "Send front and side photos with the desired finished length, width and height. We can review which features to mold into the PU foam and which details to print. A raised handle, for example, may need a thicker base to recover after squeezing." },
+      { question: "Do two logos require two molds?", answer: "A change to a printed logo may use the same mold if the dimensions and shape stay the same. A change to raised lettering or the outline can require new tooling. Send both versions and the quantity for each for a cost comparison." },
+    ],
+    "custom-pu-ice-skate-squishy": [
+      { question: "Can we add our rink logo to the ice skating toy?", answer: "Yes. Mark the logo on the outside of the boot, clear of the molded laces. Tell us which side faces shoppers and send the finished height, including the base. We can check the logo on a decorated sample." },
+      { question: "Is the order quantity counted in pairs?", answer: "The unit is one foam skate. For a two-piece gift set, specify whether both boots are identical or need mirrored shapes. Separate left and right shapes each start at 1,000 pieces per color. We quote the set packaging separately." },
+    ],
+    "custom-football-player-slow-rising-squishy": [
+      { question: "Is this a football-shaped toy or a player figure?", answer: "This design is an American football player holding a ball. For a ball alone, send a reference showing the round or oval shape you want and the logo position. We can review a sports ball mold separately." },
+      { question: "How many pieces do we need for home and away jerseys?", answer: "For the same player in two uniform colors, plan for 1,000 pieces of each color, or 2,000 total. If you only need 1,000 toys, ask about one uniform and two different event cards. Card quantities need separate confirmation." },
+    ],
+    "custom-crunchy-butter-squishy": [
+      { question: "What makes this butter squishy crunchy?", answer: "The blocks inside the TPR shell move against each other when squeezed. Listen to the video as a reference, then compare the finished sample with your preferred sound and squeeze resistance." },
+      { question: "Can we print our own butter label on the bar?", answer: "Yes. Send your authorized artwork, preferred body color and quantity. We check the print area on the existing bar mold. Confirm the printed details after squeezing and compare the actual packed weight separately from the label artwork." },
+    ],
     "custom-color-changing-pu-squishy": [
       { question: "Will the squishy change color every time someone squeezes it?", answer: "Hand warmth triggers a heat-sensitive finish. Squeezing alone may have little effect if the toy and hand are at similar temperatures. Tell us where the toy will be used so we can check the response under those conditions." },
       { question: "Can my logo stay the same color?", answer: "Mark the areas that should stay fixed on your artwork. We can review a separate print area for the logo and check its contrast against both colors on a decorated sample." },
@@ -3001,7 +3024,7 @@ export function getProductFAQs(product: Product) {
       },
       {
         "question": "What is the minimum order for custom house stress balls?",
-        "answer": "Orders start at 1,000 pieces. If you want more than one shape, color or logo, send the quantity for each version so we can confirm the minimum and price for your mix."
+        "answer": "Orders start at 1,000 pieces per shape and color. If several branches share a logo, give us the overall quantity and the delivery split. For different branch names, list the quantity per print so we can confirm setup costs."
       },
       {
         "question": "What should we check on a slow-rising foam sample?",

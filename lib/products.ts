@@ -298,11 +298,11 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
   },
   {
     "slug": "house-squishy",
-    "name": "Custom House Squishy – Slow-Rising PU Foam Stress Ball",
+    "name": "Custom House Stress Balls for Real Estate Giveaways",
     "category": "House-Shaped Stress Balls / Custom Logo Gifts",
     "tag": "Roof logo option",
-    "note": "Put your logo on the roof of a slow-rising PU foam house. Choose a wide roof for a long company name, a compact house for a short logo, or a round cottage with painted garden details. Orders start at 1,000 pieces.",
-    "seoTitle": "House Squishy | Custom Real Estate Stress Balls",
+    "note": "Give buyers a slow-rising PU house squishy at a viewing or tuck one into a key handover box. Choose a wide roof for a long brokerage name, a compact house for a simple logo or a round cottage with painted garden details. Request a printed sample before you order.",
+    "seoTitle": "House Stress Balls with Your Logo | Real Estate Gifts",
     "seoDescription": "Compare three slow-rising PU house stress balls with a custom roof logo for open houses and closing gifts. Request a printed sample and a quote from 1,000 pieces.",
     "alt": "Custom house squishy with white walls, a red door and a LINHAO logo mockup on the teal roof",
     "keywords": [
@@ -340,7 +340,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
         "label": "Round cottage, front and back"
       }
     ],
-    "lastModified": "2026-12-26",
+    "lastModified": "2026-12-30",
     "detailsOnRequest": true,
     "filterGroup": "squishy"
   },
@@ -931,13 +931,13 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
 },
 {
   "slug": "custom-shaped-foam-squishy-stress-balls",
-  "name": "Custom Shaped Stress Balls & Foam Squishy Toys",
+  "name": "Custom Shaped Stress Balls from Your Artwork",
   "category": "Custom PU Foam / Character Shapes",
   "tag": "Custom Shapes · Colors & Logo",
   "customMaterial": "PU",
-  "note": "Develop custom shaped stress balls and foam squishy toys from your original character artwork or product silhouette. These two appearance references show a white unicorn resting on a yellow crescent moon and a green cactus character in a terracotta-colored pot with a red flower. Select a theme or send your own design to review shape, dimensions, colors, facial details, logo placement and retail packaging. PU foam softness and slow-rise recovery are approved on a physical sample. For the crescent design, review the horn, legs, tail and raised details; for the cactus, review the flower and side projections together with the finished surface. The supplied photos show existing surface texture and creases, so agree the acceptable finish and handling criteria during sampling. Suitable project directions include brand promotional merchandise, character gift collections and wholesale novelty assortments. Send target dimensions, quantity per design and color, artwork, destination and packaging requirements for a quotation. Orders start at 1,000 pieces. Final size, weight, sampling cost, production schedule and market-specific testing scope are confirmed for the selected project.",
-  "seoTitle": "Custom Shaped Stress Balls | Foam Squishy Toys",
-  "seoDescription": "Custom shaped stress balls and PU foam squishy toys in unicorn moon, cactus or your own design. Customize colors, logos and packaging. Request a sample quote.",
+  "note": "Send a profile view of your product or character to create a custom shaped PU foam stress ball. The unicorn on a crescent and the flowering cactus show how raised details change the silhouette. Specify the size, print area and squeeze feel. Check the surface texture, creases and recovery of thin features on a physical sample.",
+  "seoTitle": "Custom Shaped Stress Balls | PU Foam Product Replicas",
+  "seoDescription": "Turn your mascot or product outline into a PU foam stress ball. Compare a new mold with printed details and request a quote from 1,000 per shape and color.",
   "alt": "White unicorn foam squishy toy resting on a yellow crescent moon with rainbow-colored details",
   "keywords": [
     "custom shaped stress balls",
@@ -962,7 +962,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
       "label": "Flowering cactus in pot · appearance reference"
     }
   ],
-  "lastModified": "2026-11-09",
+  "lastModified": "2026-12-30",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1205,12 +1205,12 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
 },
 {
   "slug": "custom-football-player-slow-rising-squishy",
-  "name": "Custom Mascot Stress Balls – Football Player PU Squishy",
+  "name": "Custom Football Squishy for Teams and Player Mascots",
   "category": "Custom PU Squishy / Sports Character",
   "tag": "Custom Athlete Design · PU Foam",
   "customMaterial": "PU",
-  "note": "Create a slow-rising PU football mascot with your own jersey number, colors and expression. This AI-generated concept shows a smiling quarterback in a teal No. 17 jersey holding a football against his side. Send your authorized artwork, target size and quantity for a quote. Review the grip, painted details and foam recovery on a physical sample before production.",
-  "seoTitle": "Custom Football Player Stress Balls | Team Mascot Squishies",
+  "note": "Make an American football squishy in the shape of a team mascot. This AI concept shows a quarterback in a teal No. 17 jersey holding the ball against his side. Send authorized artwork, uniform colors, the number and quantity for your event. Check the arm, ball and lettering on a physical PU foam sample.",
+  "seoTitle": "Custom Football Squishy | Player Mascots for Teams",
   "seoDescription": "Plan custom football player squishies in slow-rising PU foam for sports clubs. Compare home and away jerseys, team numbers and packaging from 1,000 per shape and color.",
   "alt": "Smiling football player squishy concept with short brown hair, a teal number 17 jersey and a football under one arm",
   "keywords": [
@@ -1232,7 +1232,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
     }
   ],
   "referenceSize": "Custom size confirmed on the approved sample",
-  "lastModified": "2026-12-26",
+  "lastModified": "2026-12-30",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1593,13 +1593,13 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
 },
 {
   "slug": "custom-crunchy-butter-squishy",
-  "name": "Custom Crunchy Butter Squishy — TPR Block-Filled Toy",
+  "name": "Custom Crunchy Butter Squishy with a TPR Shell",
   "customMaterial": "TPR",
   "category": "Custom TPR Squishy / OEM",
   "tag": "Butter Bar · Crunchy Block Filling",
-  "note": "Create a custom crunchy butter squishy with a soft TPR exterior and building-block filling that moves as the bar is squeezed. The combination produces a crunchy, crackling sound for an ASMR-style sensory experience. The supplied photos and demonstration video show the butter-stick design in pastel colors. Customize body colors, printed artwork and the internal block or plastic-piece design for your brand. Confirm the squeeze feel, sound, dimensions and finish with a physical sample before bulk production. Contact LINHAO Toys with your artwork, target quantity and packaging brief for a quotation. This is a non-edible squeeze toy.",
-  "seoTitle": "Custom Crunchy Butter Squishy | TPR OEM Manufacturer",
-  "seoDescription": "Customize TPR crunchy butter squishy toys with moving block filling, squeeze-activated crackling sound, branded printing and packaging. Request an OEM quote.",
+  "note": "Squeeze the soft TPR butter bar to move the small blocks inside and hear the crackle. Watch the squeeze demonstration, then choose the body color, printed butter label and retail pack for your order. We can review a custom insert in the existing bar mold. Approve the sound, feel and print on a physical sample. This is a non-edible squeeze toy.",
+  "seoTitle": "Crunchy Butter Squishy | Custom TPR Toys in Bulk",
+  "seoDescription": "Watch a crunchy butter squishy squeeze test. Compare block filling, colors and branded packaging for wholesale TPR orders from 1,000 per shape and color.",
   "alt": "Pink and mint green TPR crunchy butter squishy bars with printed butter-stick artwork",
   "keywords": [
     "crunchy butter squishy",
@@ -1621,7 +1621,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
   ],
   "video": "/videos/custom-crunchy-butter-squishy.mp4",
   "videoUploadDate": "2026-09-29T08:00:00+08:00",
-  "lastModified": "2026-09-29",
+  "lastModified": "2026-12-30",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"
@@ -1721,13 +1721,13 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
 },
 {
   "slug": "custom-pu-ice-skate-squishy",
-  "name": "Custom PU Ice Skate Squishy Toy",
+  "name": "Custom PU Ice Skate Squishy for Rink Gift Shops",
     customMaterial: "PU",
   "category": "Custom PU Squishy / OEM",
   "tag": "Ice Skate Design · Custom PU",
-  "note": "A custom PU ice skate squishy with sculpted laces, stitched-look details, a rounded boot and a skate-shaped base for an original sports-themed collection. The design shown combines mint green, pale yellow, cream and light blue with a sun motif. Customize the appearance, colors, dimensions and recovery speed to suit your collection. Review the front-angle, side and squeeze-reference images, then send your artwork and requirements for a quotation. MOQ from 1,000 pieces. This is a decorative squeeze toy, not wearable skating equipment.",
-  "seoTitle": "Custom PU Ice Skate Squishy | OEM from 1,000 Pieces",
-  "seoDescription": "Custom PU ice skate squishy toys with sculpted laces and buyer-defined colors, dimensions and recovery speed. MOQ from 1,000 pieces. Request a design quote.",
+  "note": "Create an ice skating souvenir for a rink shop, skating club or winter event. The PU foam boot has molded laces, a rounded base and a side panel for a club emblem. Use the side view to mark your colors and logo, then check the squeeze feel and recovery on a sample. This hand-held toy is for display and squeezing only.",
+  "seoTitle": "Ice Skating Toy | Custom PU Ice Skate Squishy",
+  "seoDescription": "Order a boot-shaped PU foam squishy with your rink logo and club colors. Compare side and squeeze views for skating souvenirs from 1,000 per shape and color.",
   "alt": "Mint green PU ice skate squishy toy with pale yellow laces, cream panels, a sun motif and a light blue skate-shaped base",
   "keywords": ["custom PU ice skate squishy","custom PU ice skate squishy manufacturer","custom PU ice skate squishy OEM"],
   "images": {
@@ -1750,7 +1750,7 @@ const productCatalog: Omit<Product, "minimumOrderQuantity">[] = [
       "src": "/images/products/custom-pu-ice-skate-squishy/squeeze.webp"
     }
   ],
-  "lastModified": "2026-09-26",
+  "lastModified": "2026-12-30",
   "featured": true,
   "detailsOnRequest": true,
   "filterGroup": "squishy"

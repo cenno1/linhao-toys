@@ -4,7 +4,7 @@ import SeoLandingPage from "@/components/SeoLandingPage";
 export const metadata: Metadata = {
   title: "TPR Squishy Toy Manufacturer | OEM & Wholesale",
   description:
-    "TPR squishy customization using existing molds: logo printing, colors, hand feel and packaging. MOQ 1,000 per shape and color. Samples 12–15 days.",
+    "Choose a TPR squishy mold for your brand. Compare crunchy butter bars, squeeze tubes and clear cubes, then request wholesale pricing from 1,000 per shape and color.",
   alternates: { canonical: "/tpr-squishy-toy-manufacturer" },
   keywords: [
     "TPR squishy toy manufacturer",
@@ -41,26 +41,33 @@ export default function Page() {
       path="/tpr-squishy-toy-manufacturer"
       eyebrow="TPR SQUISHY TOY MANUFACTURER"
       title="Custom TPR squishy toys for OEM and wholesale"
-      introduction="Choose an existing TPR mold, from squeeze tubes to ice cubes. Customize the color, logo, squeeze feel and packaging. We do not develop new TPR shapes."
+      introduction="Choose an existing TPR squishy mold. Compare a crunchy butter bar, a soft tube or a clear cube with moving inserts. We can review colors, logo artwork, feel and packaging for each style."
       buyerNote="Allow 12–15 days for samples and 25–30 days for production after approval. Shipping time is separate."
       buyingInfo={{
         topic: "Custom TPR squishy toys",
         minimum: "MOQ 1,000 pieces per shape and color",
         quickForm: {
           name: "tpr_quote",
-          hint: "Which mold are you considering? Add a product link or describe the shape and finish. For a printed logo, tell us how many colors it uses.",
+          hint: "Tell us which TPR toy you want and how it should feel or sound. A link to a butter bar, tube or insert design helps us identify the mold and quote the printed sample.",
         },
       }}
       quoteHref="#quote-form"
       quoteLabel="Get a TPR quote"
       browseLabel="Compare TPR styles"
-      productSlugs={["custom-tpr-tube-squishy","custom-tpr-popsicle-butter-cube-squishy","custom-tpr-squishy-brand-inserts","transparent-gel-cube-squishy","soft-sticky-squishy-assortment"]}
+      productSlugs={["custom-tpr-tube-squishy","custom-crunchy-butter-squishy","custom-tpr-popsicle-butter-cube-squishy","custom-tpr-squishy-brand-inserts","transparent-gel-cube-squishy","soft-sticky-squishy-assortment"]}
       preserveProductOrder
-      productEyebrow="ACTUAL CUSTOMIZATION CASES"
-      lastReviewed="2026-12-28"
+      productEyebrow="Existing TPR molds and sample references"
+      lastReviewed="2026-12-30"
       serviceType="Custom TPR squishy toy OEM and wholesale manufacturing"
-      productHeading="TPR and gel-feel squishy directions for buyer review."
-      productDescription="These products show actual customization cases using existing TPR molds. Review the available mold and specify logo printing, colors, hand feel and packaging."
+      productHeading="Which TPR squishy fits your retail range?"
+      productDescription="Compare the effect of the moving filling, the size of the print area and how the toy fits its pack. Ask for a physical sample in your selected color before approval."
+      cardDescriptions={{
+        "custom-crunchy-butter-squishy": "Watch the TPR butter bar being squeezed. Hear the blocks move and compare options for your own printed wrapper artwork.",
+        "custom-tpr-tube-squishy": "For a tube with a long print area, send your front label and preferred body color.",
+      }}
+      cardGuides={{
+        "custom-crunchy-butter-squishy": { href: "/resources/crunchy-butter-squishy-wholesale-sound-sample-guide", label: "Compare sound samples" },
+      }}
       capabilities={[
         { title: "Existing Mold Selection", text: "Choose from our available square and other existing TPR molds. Customization does not include new TPR shapes or new mold development." },
         { title: "Firmness & Feel", text: "Define the intended squeeze resistance, stretch, recovery and surface behavior with physical samples." },
@@ -70,10 +77,10 @@ export default function Page() {
         { title: "Market Review", text: "Confirm age grading, claims, destination-market testing and labeling before production." },
       ]}
       process={[
-{ title: "Artwork & 3D Rendering", text: "Send your design artwork. We prepare a 3D rendering to review the appearance before sampling. TPR projects use existing molds." },
-{ title: "Sampling: 12–15 Days", text: "Develop the physical sample to check dimensions, colors, hardness or softness, scent for PU, logo and packaging." },
-{ title: "Ship & Approve Samples", text: "We ship the sample for your review. Approve the appearance, hand feel and finish before proceeding to bulk production; delivery time is separate." },
-{ title: "Bulk Production: 25–30 Days", text: "Produce against the approved sample and order specification. Confirm the order schedule and freight transit separately." },
+        { title: "Select a mold", text: "Match the outside shape to one of our existing TPR molds. Mark your logo and any insert artwork on a reference view." },
+        { title: "Sample in 12–15 days", text: "Check the shell color, squeeze resistance and print on the sample. For a filled toy, compare the sound and movement as well." },
+        { title: "Review the packed toy", text: "Check how the surface touches the packaging, whether the label stays readable and how the toy feels after unpacking." },
+        { title: "Allow 25–30 days for production", text: "After sample approval, confirm quantities per color, packing, production dates and freight to your destination." },
 ]}
       buyerChecklist={[
         "Original artwork, sketch or reference product direction",
@@ -91,8 +98,8 @@ export default function Page() {
         { title: "MOQ & Cost Planning", text: "Understand how molds, effects, design count, packaging and volume influence a quotation.", href: "/resources/custom-squishy-toy-moq-cost-guide" },
       ]}
       faqs={[
-{ question: "How long do sampling and bulk production take?", answer: "The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate." },
-{ question: "Are these actual customization cases?", answer: "Yes. The products presented here are actual customization cases supplied by LINHAO. Your own project is developed from your requirements and approved physical sample." },
+        { question: "Which TPR squishy should I choose for a sound effect?", answer: "For a crackling sound, compare a crunchy butter bar with moving blocks to your reference video. For visible movement, consider a clear body with a branded insert. Approve the sound and feel on the finished sample." },
+        { question: "How long do sampling and bulk production take?", answer: "Allow 12–15 days to prepare a TPR sample after selecting the mold and reviewing the artwork. Allow 25–30 days for production after approval. Sample delivery, revisions and freight take additional time." },
         { question: "Can you customize ice-cube and smiley-face squeeze toys?", answer: "We can customize available cube molds and print smiley-face or logo artwork where suitable. Colors, hand feel and packaging can be customized; new TPR shapes are not currently offered." },
         { question: "Can branded blocks or plastic pieces move inside the toy?", answer: "For suitable transparent TPR squeeze designs, custom branded blocks or other plastic inserts can be developed to move when squeezed. Share the insert artwork, dimensions and preferred movement; construction and performance must be checked on a physical sample." },
         { question: "Can LINHAO manufacture custom TPR squishy toys from our artwork?", answer: "Send your artwork for logo printing and decoration on an existing TPR mold. We support custom colors, hand feel and packaging, but do not currently develop new TPR shapes." },
