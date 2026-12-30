@@ -14,6 +14,7 @@ type Props = {
   showArtwork?: boolean;
   quoteOptions?: string[];
   formName?: string;
+  projectOptions?: string[];
 };
 const initialForm: ProductInquiryFormData = {
   company: "", email: "", projectType: "", quantity: "", market: "",
@@ -23,7 +24,7 @@ const inputClass = "mt-2 block w-full rounded-xl border border-slate-300 px-4 py
 const labelClass = "text-sm font-bold text-slate-700";
 
 export default function ProductInquiryForm({
-  productName, productUrl, stockItem = false, showArtwork = false, quoteOptions, formName = "product_inquiry",
+  productName, productUrl, stockItem = false, showArtwork = false, projectOptions, quoteOptions, formName = "product_inquiry",
 }: Props) {
   const [form, setForm] = useState<ProductInquiryFormData>(initialForm);
   const [website, setWebsite] = useState("");
@@ -43,6 +44,12 @@ export default function ProductInquiryForm({
       <span className={labelClass}>Artwork or reference link (optional)</span>
       <input id={showArtwork ? "design-link" : undefined} name="referenceUrl" type="url" maxLength={1000}
         value={form.referenceUrl} onChange={event => updateField("referenceUrl", event.target.value)}
+        onBlur={event => {
+          const value = event.target.value.trim();
+          if (/^[\w-]+(?:\.[\w-]+)+(?:[/?#]|$)/i.test(value) && value.length <= 992) {
+            updateField("referenceUrl", "https://" + value);
+          }
+        }}
         className={inputClass + " scroll-mt-40"} placeholder="https://…" />
     </label>
   );
@@ -52,7 +59,7 @@ export default function ProductInquiryForm({
       <label className="hidden" aria-hidden="true">Website<input type="text" name="website" value={website} onChange={event => setWebsite(event.target.value)} tabIndex={-1} autoComplete="off" /></label>
       <p className="text-sm leading-6 text-slate-600 sm:col-span-2">
         <strong className="mb-1 block text-slate-900 lg:hidden">{productName}</strong>
-        Orders start at {MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pieces.
+        Orders start at {MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pieces{projectOptions ? " per shape and color" : ""}.
         {formName === "wholesale_quick" ? (
           <> No selection required. Or <TrackedLink href="#first-wholesale-order" method="quote" location="wholesale_quick_styles" className="font-bold text-blue-700 underline">choose from 21 clay-filled styles</TrackedLink>.</>
         ) : " Send your email, estimated quantity and destination."}
@@ -64,7 +71,17 @@ export default function ProductInquiryForm({
         </TrackedLink>
       )}
       <label className="block"><span className={labelClass}>Email</span><input required name="email" autoComplete="email" type="email" maxLength={320} value={form.email} onChange={event => updateField("email", event.target.value)} className={inputClass} placeholder="you@company.com" /></label>
-      <label className="block"><span className={labelClass}>Estimated quantity</span><input required name="quantity" type="text" maxLength={100} value={form.quantity} onChange={event => updateField("quantity", event.target.value)} className={inputClass} placeholder={`e.g. ${MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pcs per style`} /></label>
+      <label className="block"><span className={labelClass}>Estimated quantity</span><input required name="quantity" type="text" maxLength={100} value={form.quantity} onChange={event => updateField("quantity", event.target.value)} className={inputClass} placeholder={`e.g. ${MINIMUM_ORDER_QUANTITY.toLocaleString("en-US")} pcs per ${projectOptions ? "shape and color" : "style"}`} /></label>
+      <label className="block sm:col-span-2"><span className={labelClass}>Delivery country / region</span><input required name="market" autoComplete="country-name" maxLength={200} value={form.market} onChange={event => updateField("market", event.target.value)} className={inputClass} placeholder="e.g. United States" /></label>
+      {projectOptions && (
+        <label className="block sm:col-span-2">
+          <span className={labelClass}>Project type (optional)</span>
+          <select name="projectType" value={form.projectType} onChange={event => updateField("projectType", event.target.value)} className={inputClass}>
+            <option value="">Select if known</option>
+            {projectOptions.map(option => <option key={option}>{option}</option>)}
+          </select>
+        </label>
+      )}
       {showArtwork && (
         <div className="sm:col-span-2">
           {artworkField}
@@ -77,7 +94,6 @@ export default function ProductInquiryForm({
           </p>
         </div>
       )}
-      <label className="block sm:col-span-2"><span className={labelClass}>Delivery country / region</span><input required name="market" autoComplete="country-name" maxLength={200} value={form.market} onChange={event => updateField("market", event.target.value)} className={inputClass} placeholder="e.g. United States" /></label>
       {quoteOptions?.length ? (
         <div className="sm:col-span-2">
           <p className={labelClass}>What should we include in your quote? (optional)</p>
@@ -105,7 +121,7 @@ export default function ProductInquiryForm({
         <summary className="cursor-pointer font-bold text-blue-700">{showArtwork ? "Add company or packaging details (optional)" : "Add company, artwork or packaging details (optional)"}</summary>
         <div className="mt-5 grid gap-5 sm:grid-cols-2">
           <label><span className={labelClass}>Company / Brand (optional)</span><input name="company" autoComplete="organization" maxLength={200} value={form.company} onChange={event => updateField("company", event.target.value)} className={inputClass} /></label>
-          <label><span className={labelClass}>Project type (optional)</span><select name="projectType" value={form.projectType} onChange={event => updateField("projectType", event.target.value)} className={inputClass}><option value="">Select if known</option>{projectTypes.map(type => <option key={type}>{type}</option>)}</select></label>
+          {!projectOptions && <label><span className={labelClass}>Project type (optional)</span><select name="projectType" value={form.projectType} onChange={event => updateField("projectType", event.target.value)} className={inputClass}><option value="">Select if known</option>{projectTypes.map(type => <option key={type}>{type}</option>)}</select></label>}
           <label><span className={labelClass}>Requested timeline (optional)</span><input name="timeline" maxLength={200} value={form.timeline} onChange={event => updateField("timeline", event.target.value)} className={inputClass} placeholder="Requested delivery date" /></label>
           <label><span className={labelClass}>Preferred packaging (optional)</span><input name="packaging" maxLength={500} value={form.packaging} onChange={event => updateField("packaging", event.target.value)} className={inputClass} placeholder="e.g. retail box, individual bag" /></label>
           {!showArtwork && artworkField}

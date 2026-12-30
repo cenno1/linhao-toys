@@ -1,4 +1,4 @@
-import { PuSourcingFacts, puSourcingQuestions } from "@/components/PuCustomBuyingGuide";
+import { puSourcingQuestions } from "@/components/PuCustomBuyingGuide";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import ContactFloat from "@/components/ContactFloat";
@@ -25,6 +25,8 @@ type Props = {
   productSlugs?: string[];
   cardDescriptions?: Record<string, string>;
   beforeProducts?: ReactNode;
+  heroMedia?: ReactNode;
+  browseHref?: string;
   heroProductSlugs?: string[];
   cardGuides?: Record<string, { href: string; label: string }>;
   cardTags?: Record<string, string>;
@@ -52,9 +54,10 @@ type Props = {
 );
 
 export default function SeoLandingPage(props: Props) {
-  const isPuHub = ["/custom-pu-squishy-manufacturer", "/custom-squishy-toy-manufacturer"].includes(props.path);
-  const faqs = isPuHub ? [...props.faqs, ...puSourcingQuestions] : props.faqs;
-  const reviewed = props.lastReviewed ?? (isPuHub ? "2026-10-11" : undefined);
+  const faqs = props.path === "/custom-pu-squishy-manufacturer"
+    ? [...props.faqs, ...puSourcingQuestions]
+    : props.faqs;
+  const reviewed = props.lastReviewed;
   const listedProducts = props.productSlugs
     ? [...(props.heroProductSlugs ?? []), ...props.productSlugs]
         .map((slug) => products.find((product) => product.slug === slug))
@@ -134,7 +137,7 @@ export default function SeoLandingPage(props: Props) {
       {props.hero ?? (
       <section className={"relative overflow-hidden bg-slate-950 text-white " + (buying ? "sourcing-hero py-9 sm:py-16" : "py-24 sm:py-28")}>
         <div className="absolute right-0 top-0 h-80 w-80 rounded-full bg-blue-600/20 blur-3xl" />
-        <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+        <div className={"relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8" + (props.heroMedia ? " grid items-center gap-8 lg:grid-cols-[1.15fr_1fr] lg:gap-14" : "")}>
           <div>
             <p className="text-sm font-black uppercase tracking-[0.22em] text-blue-400">{props.eyebrow}</p>
             <h1 className={"max-w-5xl font-black tracking-[-0.045em] sm:text-6xl " + (buying ? "mt-3 text-4xl leading-[1.08]" : "mt-5 text-5xl")}>{props.title}</h1>
@@ -144,7 +147,7 @@ export default function SeoLandingPage(props: Props) {
               <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-300">{props.buyerNote}</p>
               <div className={"flex flex-wrap items-center gap-3 " + (buying ? "order-first mt-5" : "mt-8")}>
                 <TrackedLink href={props.quoteHref ?? "/contact"} method="quote" productName={buying?.topic} location={props.path + "_hero"} className="btn btn-primary">{props.quoteLabel ?? "Request a quotation"}</TrackedLink>
-                <a href={props.browseLabel ? "#products" : "#buyer-brief"} className="btn border border-white/30 text-white">{props.browseLabel ?? "Prepare your brief"}</a>
+                <a href={props.browseHref ?? (props.browseLabel ? "#products" : "#buyer-brief")} className="btn border border-white/30 text-white">{props.browseLabel ?? "Prepare your brief"}</a>
               </div>
             </div>
             {reviewed && (
@@ -158,6 +161,7 @@ export default function SeoLandingPage(props: Props) {
               </p>
             )}
           </div>
+          {props.heroMedia}
         </div>
       </section>
       )}
@@ -176,8 +180,6 @@ export default function SeoLandingPage(props: Props) {
         </section>
       )}
       {props.beforeProducts}
-
-      {isPuHub && <PuSourcingFacts />}
 
       <ProductShowcase
         initialFilter={props.initialFilter}

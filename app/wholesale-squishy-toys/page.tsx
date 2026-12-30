@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { MINIMUM_ORDER_QUANTITY } from "@/lib/order-minimum";
+import { wholesaleStyles } from "@/components/wholesale-styles";
 import ProductInquiryForm from "@/components/ProductInquiryForm";
 import TrackedLink from "@/components/TrackedLink";
 import WholesaleOrder from "@/components/WholesaleOrder";
 import SeoLandingPage from "@/components/SeoLandingPage";
 import SourcingEvidence from "@/components/SourcingEvidence";
 
-const title = "Wholesale Squishy Toys for Resale | Bulk Orders";
+const title = "Wholesale Squishy Toys for Resale | Bulk Supplier";
 const description = "Buy bulk squishy toys for resale. Compare 21 clay-filled styles with a 1,000-piece minimum per style, check pieces per outer carton, and request wholesale pricing.";
 
 export const metadata: Metadata = {
@@ -37,19 +40,40 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
+  const bun = wholesaleStyles.find(style => style.name === "Pineapple bun");
+  const pack = bun?.cartons[0];
+  const cartonCount = pack ? Math.ceil(MINIMUM_ORDER_QUANTITY / pack) : 0;
   return <SeoLandingPage
     path="/wholesale-squishy-toys"
     eyebrow="READY-STOCK WHOLESALE SQUISHY TOYS"
     title="Wholesale squishy toys for resale"
     introduction="Ask for bulk pricing for your store, even if you haven’t picked a design. We’ll check available styles, colors and shipping options for your destination."
-    buyerNote="For clay-filled squishies, compare carton sizes and enter quantities for any of the 21 styles below."
+    buyerNote="Choose from 21 clay-filled styles or send a product reference. We’ll confirm stock, packing and dispatch timing for your order."
+    heroMedia={
+      <aside className="rounded-2xl bg-white p-6 text-slate-950 sm:p-8" aria-labelledby="wholesale-route">
+        <h2 id="wholesale-route" className="text-2xl font-black tracking-tight text-slate-950">What are you buying?</h2>
+        <div className="mt-3 divide-y divide-slate-200">
+          {[
+            { name: "Existing styles for resale", href: "#first-wholesale-order", detail: "Compare 21 styles and enter the piece count for each style." },
+            { name: "Slow-rising PU collections", href: "/slow-rising-squishy-wholesale", detail: "Plan a mixed display, recovery feel and private-label packing." },
+            { name: "A new shape from your artwork", href: "/custom-pu-squishy-manufacturer#quote-form", detail: "Request a quote for your mascot, character or souvenir." },
+          ].map(({ name, href, detail }) => (
+            <Link key={href} href={href} className="group block py-4 last:pb-0">
+              <span className="block font-bold text-blue-700 group-hover:underline">{name} →</span>
+              <span className="mt-1 block text-sm leading-6 text-slate-600">{detail}</span>
+            </Link>
+          ))}
+        </div>
+      </aside>
+    }
     buyingInfo={{
       topic: "Wholesale squishy toys for resale",
       minimum: "MOQ 1,000 pieces per style",
     }}
     productSlugs={["ready-stock-highland-cow-tpr-squishy", "ready-stock-chocolate-bar-squishy", "ready-stock-mango-squishy", "ready-stock-cheese-cube-squishy", "ready-stock-giant-strawberry-squishy", "ready-stock-giant-peach-squishy", "ready-stock-giant-banana-squishy", "ready-stock-dragon-fruit-squishy"]}
     preserveProductOrder
-    browseLabel="Browse wholesale styles"
+    browseLabel="Compare 21 styles"
+    browseHref="#first-wholesale-order"
     quoteLabel="Get a wholesale quote"
     quoteHref="#quote-form"
     cardDescriptions={{
@@ -72,6 +96,12 @@ export default function Page() {
               <TrackedLink href="#first-wholesale-order" method="quote" location="wholesale_style_quote" className="mt-3 inline-block py-2 text-sm font-bold text-blue-700 underline underline-offset-4">
                 Choose from 21 clay-filled styles and enter quantities
               </TrackedLink>
+              {pack && (
+                <div className="mt-5 rounded-2xl border border-blue-100 bg-blue-50 p-5">
+                  <h3 className="font-black text-slate-950">How many full cartons should I request?</h3>
+                  <p className="mt-2 text-sm leading-6 text-slate-700">For the pineapple bun at {pack} pieces per carton, {cartonCount} full cartons contain {(cartonCount * pack).toLocaleString("en-US")} pieces. If you need exactly 1,000, ask us to confirm the final partial carton and freight before ordering.</p>
+                </div>
+              )}
             </div>
             <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
               <ProductInquiryForm productName="Wholesale squishy toys for resale" formName="wholesale_quick" stockItem />
@@ -82,7 +112,7 @@ export default function Page() {
         <SourcingEvidence route="wholesale" />
       </>
     }
-    lastReviewed="2026-12-28"
+    lastReviewed="2026-12-30"
     serviceType="Ready-stock wholesale squishy toy supply"
     productHeading="More wholesale squishy styles"
     productDescription="Reference items for live-stock checks. Quantity, color mix, carton packing and dispatch timing are reconfirmed with every inquiry."
@@ -118,6 +148,8 @@ export default function Page() {
       { title: "Complete Product Catalog", text: "Review more current squishy, bag-charm, craft and gift product directions.", href: "/products" },
     ]}
     faqs={[
+      { question: "Should I buy ready-stock squishies or order custom PU foam toys?", answer: "Choose existing styles when you can use the listed shapes and need a stock and dispatch check. For a new character, specific slow-rise feel or custom shape, allow for PU tooling, sampling and approval. Original PU orders start at 1,000 pieces per shape and color." },
+      { question: "How should I plan a wholesale restock before a holiday?", answer: "Send each style, quantity, delivery postcode and latest acceptable warehouse arrival date. List acceptable substitute colors. Ask us to confirm live stock, the last available dispatch date and transit time before you schedule a promotion." },
       { question: "How do I buy wholesale squishy toys for resale?", answer: "Choose the product links and quantities per SKU, then send your destination, receiving date and retail packaging requirements. LINHAO checks live stock, minimum quantities, packing and freight before confirming the quotation. For an original design, use the custom PU development route with sampling before bulk production." },
       { question: "Can you supply custom dumpling squishies and blind-box packaging?", answer: "Our custom PU dumpling route supports buyer-defined shapes, expressions and steamer-style or blind-box packaging for sample review. It is a development order, not a promise of ready stock. MOQ is 1,000 pieces per shape and color; confirm the approved sample, packing and schedule for your order." },
       { question: "Are the displayed wholesale squishy toys always in stock?", answer: "They are current ready-stock directions, but live quantity and colors must be reconfirmed because warehouse availability changes with orders." },

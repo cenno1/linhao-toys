@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { absoluteUrl } from "@/lib/seo";
 import ProductInquiryForm from "@/components/ProductInquiryForm";
 import SeoLandingPage from "@/components/SeoLandingPage";
 
-const title = "Slow Rising Toys Wholesale | Custom PU Squishy Manufacturer";
-const description = "Source PU slow rebound toys and slow-rising squishies from 1,000 pieces per shape and color. Review actual samples, custom designs and branded packaging.";
+const title = "Slow Rising Squishies Wholesale | Bulk PU Toys";
+const description = "Order wholesale slow-rising PU squishies with your logo and retail packaging. Compare sample recovery and plan bulk quantities from 1,000 per shape and color.";
 
 export const metadata: Metadata = {
   title,
@@ -43,45 +44,46 @@ export default function Page() {
   return (
     <SeoLandingPage
       path="/slow-rising-squishy-wholesale"
-      eyebrow="SLOW-RISING SQUISHY WHOLESALE"
-      title="Slow rising toys for wholesale"
-      introduction="Order slow-rising PU foam toys in food, animal, mascot and keychain designs. Customize the colors, logo, squeeze feel and retail packaging."
+      eyebrow="LINHAO Toys · Bulk PU foam orders"
+      title="Slow-rising squishies for wholesale"
+      introduction="Build a private-label range of slow-rising PU foam toys. Tell us your preferred squeeze feel, quantities by shape and color, and how many pieces go in each retail display."
       buyerNote="Allow 12–15 days for sampling and 25–30 days for production after approval. Sample delivery, revisions and freight add time."
       quoteHref="#quote-form"
-      quoteLabel="Get a slow-rise toy quote"
+      quoteLabel="Get bulk PU pricing"
       browseLabel="Compare PU styles"
+      heroMedia={
+        <figure className="mx-auto w-full max-w-md">
+          <video controls playsInline preload="none" aria-label="Physical PU food squishy sample squeeze demonstration" poster="/images/products/ultra-slow-rising-realistic-pu-food-squishy/textured-bun.jpg" className="aspect-square w-full rounded-2xl bg-white object-contain">
+            <source src="/videos/ultra-slow-rising-realistic-pu-food-squishy.mp4" type="video/mp4" />
+            <a href="/videos/ultra-slow-rising-realistic-pu-food-squishy.mp4">Watch the PU food squishy sample video</a>
+          </video>
+          <figcaption className="mt-3 text-sm leading-6 text-slate-300">Physical food sample · Watch the foam rise after release. Set a recovery target on your own size and shape.</figcaption>
+        </figure>
+      }
       beforeProducts={
-        <section className="bg-white py-16">
-          <div className="mx-auto max-w-6xl px-5 sm:px-6">
-            <h2 className="text-3xl font-black tracking-tight">Compare the sample before choosing a recovery target</h2>
-            <div className="mt-7 grid items-start gap-8 lg:grid-cols-2">
-              <figure>
-                <video controls playsInline preload="none" aria-label="Actual PU food squishy sample squeeze demonstration" poster="/images/products/ultra-slow-rising-realistic-pu-food-squishy/textured-bun.jpg" className="aspect-square w-full rounded-2xl bg-slate-100 object-contain">
-                  <source src="/videos/ultra-slow-rising-realistic-pu-food-squishy.mp4" type="video/mp4" />
-                  <a href="/videos/ultra-slow-rising-realistic-pu-food-squishy.mp4">Watch the PU food squishy sample video</a>
-                </video>
-                <figcaption className="mt-3 text-sm leading-6 text-slate-600">Actual handling and recovery demonstration from the PU food series. This shows the recorded sample; the recovery target for a new design is agreed during sampling.</figcaption>
-              </figure>
-              <div>
-                <h3 className="text-2xl font-bold">Slow rising toys and slow rebound toys</h3>
-                <p className="mt-3 leading-7 text-slate-600">On this page, both terms describe PU foam squeeze toys that recover gradually. The words alone do not specify a recovery time. Send a physical reference or demonstration and tell us the softness and recovery you want.</p>
-                <p className="mt-4 leading-7 text-slate-600">Review the finished, decorated sample under the same squeeze conditions and temperature. Product size, shape, foam and storage can affect the result. Confirm the test method and acceptable range before bulk production.</p>
-                <Link href="/products/ultra-slow-rising-realistic-pu-food-squishy" className="mt-5 inline-block font-bold text-blue-700 underline">See the food sample photographs and specifications</Link>
-                <Link href="/resources/slow-rising-squishy-recovery-time-specification-guide" className="mt-4 block font-bold text-blue-700 underline">Prepare a repeatable recovery-time check</Link>
-              </div>
+        <section id="slow-rise-quote" className="scroll-mt-24 bg-slate-50 py-10 sm:py-14" aria-labelledby="slow-quote-title">
+          <div className="mx-auto grid max-w-6xl items-start gap-8 px-5 sm:px-6 lg:grid-cols-[.9fr_1.1fr]">
+            <div>
+              <h2 id="slow-quote-title" className="text-3xl font-black tracking-tight">Plan a mixed retail display</h2>
+              <p className="mt-3 leading-7 text-slate-600">For a display with four pieces each of three shapes, start with one color per shape. Here’s how the minimum order fits.</p>
+              <dl className="mt-6 divide-y divide-blue-100 rounded-2xl border border-blue-100 bg-white px-5">
+                {[
+                  ["Order", "3 shapes × 1,000 = 3,000 pieces"],
+                  ["Display", "3 shapes × 4 = 12 pieces"],
+                  ["Yield", "250 complete displays"],
+                ].map(([label, result]) => (
+                  <div key={label} className="flex flex-wrap justify-between gap-2 py-4">
+                    <dt className="text-slate-600">{label}</dt><dd className="font-bold text-slate-950">{result}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-3 text-sm leading-6 text-slate-600">Example only. Confirm tray fit, packing cost and outer cartons with a packed sample. For a seasonal launch, include the warehouse arrival date so we can check the production and shipping calendar.</p>
+              <Link href="/resources/slow-rising-squishy-recovery-time-specification-guide" className="mt-5 block font-bold text-blue-700 underline">How to compare two recovery samples →</Link>
+              <Link href="/wholesale-squishy-toys" className="mt-3 block font-bold text-blue-700 underline">Need existing styles? Check wholesale stock →</Link>
             </div>
-            <dl className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {[
-                ["Minimum order", "1,000 pieces per shape and per color. One shape in two colors starts at 2,000 pieces."],
-                ["Sampling", "12–15 days for sampling. Delivery, buyer review and revisions are separate."],
-                ["Bulk production", "25–30 days after sample approval. Confirm the order schedule and freight separately."],
-                ["Packing", "Specify individual bags or boxes, display trays, barcodes and outer cartons for a quote."],
-              ].map(([label, text]) => <div key={label} className="rounded-2xl bg-slate-50 p-5"><dt className="font-black text-slate-950">{label}</dt><dd className="mt-3 text-sm leading-6 text-slate-600">{text}</dd></div>)}
-            </dl>
-            <div id="slow-rise-quote" className="mt-12 scroll-mt-24 rounded-2xl border border-slate-200 p-5 sm:p-8">
-              <h2 className="text-2xl font-black">Request a custom slow-rise toy quote</h2>
-              <p className="mt-3 mb-7 max-w-3xl leading-7 text-slate-600">Send artwork or a product link, quantity per shape and color, desired hand feel, packaging, destination and arrival date. Include a recovery reference if you have one.</p>
-              <ProductInquiryForm productName="PU slow rising toys / slow rebound toys" />
+            <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+              <h3 className="mb-3 text-2xl font-black">Request a bulk quote</h3>
+              <ProductInquiryForm productName="Wholesale slow-rising PU toys" formName="slow_rise_wholesale" productUrl={absoluteUrl("/slow-rising-squishy-wholesale")} />
             </div>
           </div>
         </section>
@@ -93,12 +95,13 @@ export default function Page() {
       productSlugs={[
         "ultra-slow-rising-realistic-pu-food-squishy",
         "bakery-slow-rise-squishy-assortment",
+        "premium-custom-pu-character-figure",
         "pu-slow-rise-animal-keychain",
         "custom-pu-fruit-animal-figures",
         "custom-pu-octopus-squishy",
       ]}
       preserveProductOrder
-      lastReviewed="2026-12-28"
+      lastReviewed="2026-12-30"
       serviceType="Custom PU slow-rising squishy wholesale and private-label manufacturing"
       productHeading="Slow-rise formats for food, character and collectible programs."
       productDescription="Review PU food samples, bakery assortments, animal keychains and character designs as starting points for an original wholesale collection."
@@ -125,7 +128,7 @@ export default function Page() {
         "Destination market, age grade and required launch date",
       ]}
       relatedPages={[
-        { title: "Kawaii Smiley Banana Squishy", text: "Compare a cute fruit style with TPR shell and filling, individual clear boxes and a retail display. Its construction differs from the PU foam toys above.", href: "/products/kawaii-smiley-banana-squishy-toys" },
+        { title: "Custom Souvenir Collections", text: "Compare museum, city and aquarium concepts for a souvenir display and plan quantities by design.", href: "/custom-souvenirs-character-merchandise" },
         { title: "Custom PU Squishy Manufacturer", text: "Plan custom PU shape, recovery, decoration and private-label packaging in one buyer brief.", href: "/custom-pu-squishy-manufacturer" },
         { title: "Custom Squishy Manufacturing", text: "Review mold, sampling, decoration, packaging and sample-to-bulk controls.", href: "/custom-squishy-toy-manufacturer" },
         { title: "Recovery-Time Specification Guide", text: "Learn how to define and compare slow-rise recovery using a repeatable buyer reference.", href: "/resources/slow-rising-squishy-recovery-time-specification-guide" },
@@ -133,6 +136,8 @@ export default function Page() {
         { title: "Wholesale Squishy Toys", text: "Compare ready-stock products when a faster bulk supply route is more important than a new mold.", href: "/wholesale-squishy-toys" },
       ]}
       faqs={[
+        { question: "How do I compare bulk prices for slow-rising PU squishies?", answer: "Use the same dimensions, foam feel, recovery reference and decoration for every quote. Ask for the price per piece, packing per display, displays per carton and freight to the same postcode. List any tooling charges separately." },
+        { question: "Can I reorder a seasonal collection in a new color?", answer: "Send the approved shape, new color reference and quantity. A new color starts at 1,000 pieces for that shape. Recheck the decorated sample and agree on the dispatch date before committing to a retail launch." },
         { question: "What are slow rising toys and slow rebound toys?", answer: "Both expressions are used here for soft PU foam squishies that gradually regain their shape after squeezing. They do not define a fixed recovery time. Agree the feel, recovery range and sample test method for your selected design." },
         { question: "Can LINHAO make a slow-rising squishy from our character artwork?", answer: "Yes. Send the artwork, required dimensions, quantity, recovery reference, print details, packaging and destination market for feasibility review." },
         { question: "How is slow-rise recovery time specified?", answer: "Use an approved physical sample and a repeatable test method, including squeeze conditions, temperature and timing. A marketing phrase alone is not sufficient for bulk control." },

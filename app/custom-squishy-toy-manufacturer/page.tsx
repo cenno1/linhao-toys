@@ -4,14 +4,18 @@ import Image from "next/image";
 import SeoLandingPage from "@/components/SeoLandingPage";
 import ProductInquiryForm from "@/components/ProductInquiryForm";
 import SourcingEvidence from "@/components/SourcingEvidence";
+import { absoluteUrl } from "@/lib/seo";
+import { moldingPoster } from "@/lib/factory-tour";
+import { souvenirPath } from "@/lib/souvenirs";
+import { prioritySlugs, priorityTags, priorityDescriptions } from "@/lib/product-picks";
 
 export const metadata: Metadata = {
-  title: "Custom Squishy Toys Manufacturer | PU OEM & Private Label",
-  description: "Meet LINHAO Toys, a squishy company making custom PU toys from your artwork. See real mascot, fruit and packaging samples. MOQ 1,000 per shape and color.",
+  title: "Custom Squishy Toy Manufacturer | OEM & Private Label",
+  description: "Looking for a custom squishy toy factory? See LINHAO’s molding workshop, PU samples and retail packaging. Get OEM pricing from 1,000 per shape and color.",
   alternates: { canonical: "/custom-squishy-toy-manufacturer" },
   keywords: ["squishy company", "custom squishy toys", "custom squishy toys manufacturer", "custom squishy toy manufacturer", "custom PU squishy toys", "OEM PU squishy manufacturer", "custom slow rising squishy toys", "custom TPR squeeze toys"],
   openGraph: {
-    title: "Custom Squishy Toys Manufacturer | PU OEM & Private Label",
+    title: "Custom Squishy Toy Manufacturer | OEM & Private Label",
     description: "Custom PU shapes, recovery speeds, painted details and private-label packaging, plus selected TPR cube and smiley-face projects.",
     url: "/custom-squishy-toy-manufacturer",
     type: "website",
@@ -19,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Squishy Toys Manufacturer | PU OEM & Private Label",
+    title: "Custom Squishy Toy Manufacturer | OEM & Private Label",
     description: "Custom PU shapes, recovery speeds, painted details and private-label packaging, plus selected TPR cube and smiley-face projects.",
     images: ["/images/products/premium-custom-pu-character-figure.jpg"],
   },
@@ -55,21 +59,37 @@ const sampleCases = [
 export default function Page() {
   return <SeoLandingPage
     path="/custom-squishy-toy-manufacturer"
-    eyebrow="CUSTOM SQUISHY TOYS · FACTORY OEM & PRIVATE LABEL"
-    title="Custom squishy toys manufacturer for original PU designs."
-    introduction="LINHAO Toys turns your artwork into custom PU foam toys. Review the shape, softness, recovery speed, logo and packaging on a sample. For TPR designs, choose an existing mold."
+    eyebrow="LINHAO Toys · OEM and private label"
+    title="Custom squishy toy manufacturer for brands"
+    introduction="Our factory develops original PU foam squishies from buyer artwork. Compare real samples, see how we open a mold and tell us what you need for your own retail line."
+    heroMedia={
+      <figure className="min-w-0">
+        <Link href="/factory" className="group block overflow-hidden rounded-2xl bg-slate-800">
+          <Image src={moldingPoster} width={1280} height={720} preload sizes="(min-width: 1024px) 44vw, 92vw" className="h-auto w-full" alt="An operator opening a metal ball mold at LINHAO Toys" />
+          <span className="flex items-center gap-3 px-4 py-4 text-sm font-bold text-white group-hover:underline">
+            <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center rounded-full bg-blue-600">▶</span>
+            Watch the 18-second factory tour
+          </span>
+        </Link>
+        <figcaption className="mt-3 text-sm leading-6 text-slate-300">See mold storage, a ball mold opening and batches on racks. Ask which tooling your design needs.</figcaption>
+      </figure>
+    }
     buyerNote="Allow 12–15 days for sampling and typically 25–30 days for production after approval. Sample delivery, revisions and freight add time."
     buyingInfo={{
       topic: "Custom PU squishy toys",
       minimum: "MOQ 1,000 pieces per shape and color",
     }}
-    productSlugs={["premium-custom-pu-character-figure","ultra-slow-rising-realistic-pu-food-squishy","capybara-squishy-assortment","dumpling-squishy-blind-box","custom-smiling-burger-squishy","custom-croissant-squishy","custom-pu-toast-squishy-blind-box","custom-pu-ice-skate-squishy","custom-pu-high-rebound-ball","custom-tpr-squishy-brand-inserts"]}
+    productSlugs={[...prioritySlugs, "ultra-slow-rising-realistic-pu-food-squishy", "custom-pu-toast-squishy-blind-box", "custom-tpr-squishy-brand-inserts"]}
+    cardDescriptions={priorityDescriptions}
+    cardTags={{ ...priorityTags, "custom-bull-mascot-stress-toy": "AI mascot concept", "custom-jumbo-cookie-squishy-pillow": "Pillow style reference" }}
     preserveProductOrder
+    imageFit="contain"
     productEyebrow="PU CASES & DESIGN REFERENCES"
     quoteLabel="Request a Custom Quote"
     quoteHref="#quote-form"
-    lastReviewed="2026-12-28"
-    browseLabel="Explore custom designs"
+    lastReviewed="2026-12-30"
+    browseLabel="View real samples"
+    browseHref="#custom-samples"
     beforeProducts={
       <>
       <section id="custom-squishy-quote" className="scroll-mt-24 bg-slate-50 py-12" aria-labelledby="custom-quote-title">
@@ -80,7 +100,7 @@ export default function Page() {
             <p className="mt-4 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-7 text-slate-800"><strong>Have a similar design in mind?</strong> <Link href="#custom-samples" className="font-bold text-blue-700 underline">Compare three photographed samples</Link> and tell us which features matter most for your design.</p>
           </div>
           <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
-            <ProductInquiryForm productName="Custom squishy toy manufacturing" />
+            <ProductInquiryForm productName="Custom squishy toy manufacturing" productUrl={absoluteUrl("/custom-squishy-toy-manufacturer")} formName="factory_oem_quote" showArtwork />
           </div>
         </div>
       </section>
@@ -122,12 +142,13 @@ export default function Page() {
         </div>
       </section>
       <SourcingEvidence route="custom" />
-      <section className="bg-white py-16" aria-labelledby="custom-project-route">
+      <section id="pu-sourcing-facts" className="scroll-mt-24 bg-white py-12" aria-labelledby="custom-project-route">
         <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
-          <h2 id="custom-project-route" className="text-3xl font-black tracking-tight text-slate-950">Choose the right route for your custom squishy.</h2>
-          <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <h2 id="custom-project-route" className="text-3xl font-black tracking-tight text-slate-950">Which supply option fits your project?</h2>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {[
               { title: "Original PU shape", text: "For your own mascot, product replica, food or animal design. Review artwork, 3D proportions, physical feel and decoration before production.", href: "/custom-pu-squishy-manufacturer", label: "Review PU development" },
+              { title: "Museum and city gifts", text: "Compare ten original concepts for gift shops, including vase, landmark and character designs. Share your authorized artwork and display size.", href: souvenirPath, label: "Explore souvenir concepts" },
               { title: "Existing-mold TPR customization", text: "For available TPR shapes with your colors, logo, hand feel and packaging. New original TPR molds are not part of this route.", href: "/tpr-squishy-toy-manufacturer", label: "See TPR options" },
               { title: "Ready-stock wholesale", text: "For buyers who want existing styles for resale. Request current stock, quantities per SKU, packing and dispatch details.", href: "/wholesale-squishy-toys", label: "Browse bulk squishy toys" },
             ].map((item) => (
@@ -143,8 +164,8 @@ export default function Page() {
       </>
     }
     serviceType="Custom PU squishy toy OEM manufacturing with selected TPR development"
-    productHeading="Explore custom PU designs, then selected TPR options."
-    productDescription="Compare original PU mascot figures, realistic food, capybara characters, dumplings and croissants. Product pages identify actual photos, edited references and concept designs. Use the closest case to define your artwork, softness, scent and packaging brief; your finished specification is confirmed on a physical sample. TPR options use existing molds."
+    productHeading="From mascot giveaways to retail collections"
+    productDescription="The bull is an AI logo concept, the jumbo cookie is a size and style reference, and the painted character has a real sample video. Tell us which feature to keep in your version."
     capabilities={[
       { title: "Custom PU Shapes", text: "Develop character figures, food designs, toast collections and other original PU shapes from your artwork, with buyer-defined dimensions." },
       { title: "PU Feel & Recovery", text: "Specify soft slow-rise, extra-slow recovery or higher-rebound requirements. Confirm the finished feel and recovery speed against a physical sample." },
@@ -154,11 +175,11 @@ export default function Page() {
       { title: "Export Coordination", text: "Review destination, age grade and documentation needs before confirming production." },
     ]}
     process={[
-{ title: "Artwork & 3D Rendering", text: "Send your design artwork. We prepare a 3D rendering to review the appearance before sampling. TPR projects use existing molds." },
-{ title: "Sampling: 12–15 Days", text: "Develop the physical sample to check dimensions, colors, hardness or softness, scent for PU, logo and packaging." },
-{ title: "Ship & Approve Samples", text: "We ship the sample for your review. Approve the appearance, hand feel and finish before proceeding to bulk production; delivery time is separate." },
-{ title: "Bulk Production: 25–30 Days", text: "Produce against the approved sample and order specification. Confirm the order schedule and freight transit separately." },
-]}
+      { title: "Choose the material", text: "For a new silhouette, send an outline and size for PU mold review. For a logo on an existing TPR shape, ask which molds are available." },
+      { title: "Compare the same costs", text: "Separate tooling, sample fees, unit cost, printing, packaging and freight. Include your warehouse postcode for a shipping estimate." },
+      { title: "Sign off on a packed sample", text: "Check the toy in its retail box as well as outside it. Record the artwork version, colors, hand feel, barcode position and pack size." },
+      { title: "Check the production order", text: "Match colors and quantities to the approved reference. Agree on inspection points, carton marks and dispatch timing before shipment." },
+    ]}
     buyerChecklist={[
       "Artwork, character sheet or annotated reference images",
       "Target dimensions and preferred squeeze or recovery feel",
@@ -181,17 +202,13 @@ export default function Page() {
       { title: "OEM / ODM Development Process", text: "See how a broader custom toy project moves from concept review to production coordination.", href: "/oem" },
     ]}
     faqs={[
-      { question: "Can you manufacture custom squishy toys for our brand?", answer: "Yes. LINHAO develops custom PU foam squishy toys from your artwork, including mascots, food and animal shapes. Specify dimensions, colors, softness or hardness, scent, logo decoration and branded packaging. The project moves through 3D rendering, physical sampling and shipped-sample approval before bulk production. MOQ is 1,000 pieces per shape and per color." },
-{ question: "How long do sampling and bulk production take?", answer: "The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate." },
-{ question: "Do these images show actual products or design references?", answer: "This collection includes actual PU product photos and videos as well as design references. Individual product pages identify what is shown; toast concepts are design references rather than finished production samples. Your own project is confirmed through an approved physical sample." },
-      { question: "Which custom PU squishy toys can you develop?", answer: "We review custom character figures, realistic food squishies, toast blind-box collections, ice-skate shapes and other buyer-defined designs. Appearance, dimensions, color, recovery speed, painted details and packaging can be specified for sample review." },
-      { question: "Do you also offer custom TPR squeeze toys?", answer: "TPR customization is limited to existing molds, including square and other available shapes. Logo printing, colors, hand feel and packaging can be customized. We do not currently offer new custom TPR shapes." },
-      { question: "Can you manufacture a squishy from our own design?", answer: "For PU, we can review sketches, reference images or 3D files for an original shape and sampling plan. TPR projects are limited to existing molds, with custom colors, logos, hand feel and packaging." },
-      { question: "What is the MOQ for a custom squishy toy?", answer: "MOQ is 1,000 pieces per shape and color. Specify the quantity per shape and per color in your quotation request." },
-      { question: "Can we add our logo and retail packaging?", answer: "Yes. Logo application, artwork, labels and private-label packaging can be included in the development brief." },
-      { question: "Do you support samples before mass production?", answer: "Yes. Sampling and approval are part of the OEM process before the approved reference moves into production." },
-      { question: "What affects the price of a custom squishy toy?", answer: "Shape and mold complexity, dimensions, material feel, design count, printing, visual effects, packaging and order quantity all affect the production plan and quotation." },
-      { question: "Can testing be arranged for our destination market?", answer: "Testing can be reviewed for the exact product, age grade and destination market. The required scope must be confirmed before production rather than assumed from a different product." },
+      { question: "How can I verify your squishy toy factory before placing an order?", answer: "Review our factory footage of mold storage, molding stations and a ball mold opening. Compare a photographed sample with its retail box, then ask for a physical sample and inspection points for your own design." },
+      { question: "Can you make my brand mascot from scratch?", answer: "Yes. For an original shape we review artwork and dimensions, prepare a 3D rendering and make a PU foam sample. For TPR products, we use existing molds and can review colors, feel, logo printing and packaging." },
+      { question: "What is the minimum order for private-label PU squishies?", answer: "LINHAO starts at 1,000 pieces per shape and color. A bull mascot in one color and a character in one color require 2,000 pieces in total. Confirm retail box quantities separately." },
+      { question: "How long do sampling and production take?", answer: "Allow 12–15 days for PU sampling and 25–30 days for production after sample approval. Add time for delivery of the sample, revisions, buyer review and freight." },
+      { question: "What can a distributor request for repeat orders?", answer: "Keep a signed sample and its dated artwork, dimensions, packaging and carton specifications. Include the previous order reference and identify any changes so we can check the tooling, quantities and current price." },
+      { question: "What affects the price of a custom squishy toy?", answer: "The shape and size affect tooling and material usage. Color count, decoration, scent, individual packaging and quantity affect unit cost. Ask for freight separately using the packed size and destination." },
+      { question: "Can you review testing requirements for our market?", answer: "Send the intended age group, destination and retailer requirements with the design. We can then review testing and documentation for that product and packaging." },
     ]}
   />;
 }

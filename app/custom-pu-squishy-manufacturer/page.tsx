@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import ProductInquiryForm from "@/components/ProductInquiryForm";
+import { absoluteUrl } from "@/lib/seo";
+import { souvenirPath } from "@/lib/souvenirs";
 import SeoLandingPage from "@/components/SeoLandingPage";
 import { localizedAlternates } from "@/lib/localized-catalog";
 
+const title = "Custom PU Squishy Manufacturer | Your Shape & Logo";
+const description = "Turn your artwork into slow-rising PU foam squishies. Review tooling, a physical sample and branded packaging. Get a quote from 1,000 per shape and color.";
+
 export const metadata: Metadata = {
-  title: "Custom PU Squishy Toys Manufacturer | Original Shape OEM",
-  description:
-    "Custom PU foam squishy toys manufacturer for food, animal and mascot designs. Customize softness, scent, logos and packaging. MOQ 1,000 per shape and color.",
+  title,
+  description,
   alternates: {
     canonical: "/custom-pu-squishy-manufacturer",
     languages: localizedAlternates("customPu"),
@@ -21,9 +28,8 @@ export const metadata: Metadata = {
     "OEM PU squishy toys",
   ],
   openGraph: {
-    title: "Custom PU Squishy Toys Manufacturer | Original Shape OEM",
-    description:
-      "Plan a custom PU squishy from shape and slow-rise feel through artwork, sample approval and private-label packaging.",
+    title,
+    description,
     url: "/custom-pu-squishy-manufacturer",
     type: "website",
     images: [
@@ -35,29 +41,114 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom PU Squishy Toys Manufacturer | Original Shape OEM",
-    description:
-      "Custom PU squishy development for original shapes, slow-rise recovery and private-label packaging.",
+    title,
+    description,
     images: ["/images/products/custom-pu-fruit-animal-figures/hero.png"],
   },
 };
+
+const projects = [
+  {
+    label: "Bull mascot",
+    evidence: "AI concept",
+    image: "/images/products/custom-bull-mascot-stress-toy/blue-bull-linhao.png",
+    alt: "Blue bull with a logo on its belly",
+    href: "/products/custom-bull-mascot-stress-toy",
+  },
+  {
+    label: "Jumbo cookie",
+    evidence: "Style reference",
+    image: "/images/products/custom-jumbo-cookie-squishy-pillow/candy-dot-cookie.jpg",
+    alt: "Round cookie pillow with raised candy dots",
+    href: "/products/custom-jumbo-cookie-squishy-pillow",
+  },
+  {
+    label: "Custom figure",
+    evidence: "Sample and video",
+    image: "/images/products/premium-custom-pu-character-figure.jpg",
+    alt: "Painted PU character sample with a cap",
+    href: "/products/premium-custom-pu-character-figure",
+  },
+  {
+    label: "Souvenirs",
+    evidence: "10 AI concepts",
+    image: "/images/products/custom-museum-vase-stress-toy/hero.webp",
+    alt: "Vase-shaped gift shop souvenir concept",
+    href: souvenirPath,
+  },
+];
 
 export default function Page() {
   return (
     <SeoLandingPage
       path="/custom-pu-squishy-manufacturer"
-      eyebrow="CUSTOM PU SQUISHY MANUFACTURER"
-      title="Custom PU squishy toys manufacturer for your original shapes."
-      introduction="LINHAO manufactures custom PU squishy toys from your artwork, including character figures, realistic food, animal forms and other original shapes. Customize dimensions, colors, hardness or softness, scent, printed or painted details and packaging. TPR customization is limited to existing molds and supports logo printing, colors, hand feel and custom packaging."
-      buyerNote="MOQ is 1,000 pieces per shape and color. The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate."
-      productSlugs={["premium-custom-pu-character-figure","ultra-slow-rising-realistic-pu-food-squishy","capybara-squishy-assortment","dumpling-squishy-blind-box","custom-croissant-squishy","custom-pu-toast-squishy-blind-box","custom-pu-ice-skate-squishy","custom-pu-fruit-animal-figures"]}
+      eyebrow="LINHAO Toys · Custom PU foam manufacturer"
+      title="Custom PU squishies from your artwork"
+      introduction="Send us a sketch, character sheet or product photo. We’ll review which details to mold, where to print your logo and how to match the squeeze and recovery you want."
+      buyerNote="Allow 12–15 days for sampling and 25–30 days for production after approval. We’ll check revisions, shipping and your arrival date separately."
+      buyingInfo={{ topic: "Custom PU foam squishies from artwork", minimum: "MOQ 1,000 pieces per shape and color" }}
+      quoteHref="#quote-form"
+      quoteLabel="Get a custom PU quote"
+      browseHref="#pu-sourcing-facts"
+      browseLabel="See sample checks"
+      heroMedia={
+        <nav aria-label="Explore custom projects" className="grid min-w-0 grid-cols-2 gap-3 sm:gap-4">
+          {projects.map((project) => (
+            <Link key={project.href} href={project.href} className="group min-w-0 overflow-hidden rounded-2xl bg-white text-slate-950 focus-visible:outline-4 focus-visible:outline-blue-300">
+              <div className="relative aspect-[4/3] overflow-hidden bg-white">
+                <Image fill src={project.image} alt={project.alt} className="object-contain motion-safe:transition-transform motion-safe:group-hover:scale-105" sizes="(min-width: 1280px) 270px, (min-width: 1024px) 22vw, 44vw" />
+              </div>
+              <div className="border-t border-slate-100 px-3 py-3 sm:px-4">
+                <span className="block text-sm font-black text-slate-950 group-hover:text-blue-700 sm:text-base">{project.label} <span aria-hidden="true">→</span></span>
+                <span className="text-xs font-semibold text-slate-600">{project.evidence}</span>
+              </div>
+            </Link>
+          ))}
+        </nav>
+      }
+      beforeProducts={
+        <section className="bg-slate-50 py-10 sm:py-14" aria-labelledby="pu-quote-title">
+          <div className="mx-auto grid max-w-6xl items-start gap-7 px-5 sm:px-6 lg:grid-cols-[.9fr_1.1fr] lg:gap-12">
+            <div>
+              <h2 id="pu-quote-title" className="text-3xl font-black tracking-tight text-slate-950">What would you like us to make?</h2>
+              <p className="mt-3 leading-7 text-slate-600">Start with your email, quantity and delivery country. For a confidential design, describe the shape and ask us how to share the files privately.</p>
+              <div id="pu-sourcing-facts" className="mt-7 scroll-mt-24">
+                <h3 id="pu-facts-heading" className="text-lg font-black text-slate-900">What to check on your sample</h3>
+                <dl className="mt-2 divide-y divide-slate-200">
+                  {[
+                    ["Mascots and figures", "Mark the outline of the horns or hair on a side view. Check face alignment and logo position after squeezing."],
+                    ["Oversized food shapes", "Specify both diameter and thickness. Confirm material, recovery and packed carton size for the exact cushion."],
+                    ["Museum and city gifts", "Mark the landmark or motif visitors should recognize. Confirm artwork rights and review the shelf-facing side inside the box."],
+                  ].map(([term, detail]) => (
+                    <div key={term} className="py-3">
+                      <dt className="font-bold text-slate-900">{term}</dt>
+                      <dd className="mt-1 text-sm leading-6 text-slate-600">{detail}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <Link className="mt-2 block font-bold text-blue-700 underline" href="/custom-pu-squishy-case-studies/soft-foam-sampling">Watch a physical PU sample being squeezed →</Link>
+              </div>
+            </div>
+            <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+              <ProductInquiryForm
+                productName="Custom PU foam squishies from artwork"
+                productUrl={absoluteUrl("/custom-pu-squishy-manufacturer")}
+                formName="pu_design_quote"
+                showArtwork
+                projectOptions={["Bull or brand mascot", "Jumbo cookie or food shape", "Custom character figure", "Museum or city souvenir", "Other original shape"]}
+              />
+            </div>
+          </div>
+        </section>
+      }
+      productSlugs={["premium-custom-pu-character-figure", "custom-color-changing-pu-squishy", "custom-museum-vase-stress-toy", "custom-landmark-stress-ball", "custom-pu-fruit-animal-figures", "custom-pu-ice-skate-squishy"]}
       preserveProductOrder
-      productEyebrow="PU CUSTOM CASES & DESIGN REFERENCES"
-      quoteLabel="Send Your Design for a Quote"
-      lastReviewed="2026-12-16"
+      imageFit="contain"
+      productEyebrow="PU samples and design concepts"
+      lastReviewed="2026-12-30"
       serviceType="Custom PU slow-rising squishy OEM and private-label manufacturing"
-      productHeading="PU squishy directions for custom shapes and retail collections."
-      productDescription="Explore PU character, food and capybara product photos alongside dumpling, croissant, toast and other design references. Each product page identifies the images and demonstrations shown; concepts and edited images illustrate a direction rather than verify final production performance. Confirm your original design through 3D rendering and physical sample approval."
+      productHeading="Compare details before you send a design"
+      productDescription="Watch the character sample to judge how a face looks in motion. Use the color-changing, vase and landmark concepts to mark which details need molding, paint or a special finish."
       capabilities={[
         {
           title: "Custom Shape & Size",
@@ -85,11 +176,11 @@ export default function Page() {
         },
       ]}
       process={[
-{ title: "Artwork & 3D Rendering", text: "Send your design artwork. We prepare a 3D rendering to review the appearance before sampling. TPR projects use existing molds." },
-{ title: "Sampling: 12–15 Days", text: "Develop the physical sample to check dimensions, colors, hardness or softness, scent for PU, logo and packaging." },
-{ title: "Ship & Approve Samples", text: "We ship the sample for your review. Approve the appearance, hand feel and finish before proceeding to bulk production; delivery time is separate." },
-{ title: "Bulk Production: 25–30 Days", text: "Produce against the approved sample and order specification. Confirm the order schedule and freight transit separately." },
-]}
+        { title: "Mark the drawing", text: "Send front and side views, dimensions and the quantity for each color. Highlight details that must stay recognizable." },
+        { title: "Review the 3D shape", text: "Check the outline, base and thickness of projections. Decide which details need tooling and which can be printed." },
+        { title: "Squeeze the sample", text: "Allow 12–15 days to make a physical sample. After delivery, check the feel, recovery, decoration and packaging. Record changes before signing off." },
+        { title: "Approve the production run", text: "Keep a dated sample and the final artwork. Allow 25–30 days for production after approval, then add freight time for your destination." },
+      ]}
       buyerChecklist={[
         "Sketch, character sheet, 3D file or annotated reference images",
         "Finished dimensions and any thin or vulnerable shape features",
@@ -101,6 +192,8 @@ export default function Page() {
         "Any product-specific testing or documentation requested by your buyer",
       ]}
       relatedPages={[
+        { title: "Museum and City Souvenirs", text: "Explore ten original design concepts for museums, visitor attractions and gift shops.", href: souvenirPath },
+        { title: "Color-Changing PU Designs", text: "Mark which areas should change color and which should keep your brand colors.", href: "/resources/custom-color-changing-pu-squishy-design-guide" },
         {
           title: "Real Custom PU Cases",
           text: "See actual character, robot and strawberry designs with customizable appearance and recovery speed. MOQ from 1,000 pieces.",
@@ -140,40 +233,13 @@ export default function Page() {
         },
       ]}
       faqs={[
-{"question":"Can custom PU squishies have no added fragrance?","answer":"Yes. Specify no added fragrance in your brief. Review opening odor and any odor transferred to hands on the final decorated, packed sample. No added fragrance does not guarantee zero material or packaging odor."},
-{"question":"How do we specify softness or hardness?","answer":"Provide a physical reference at the intended size and agree on a repeatable squeeze comparison. Shape, size and surface finish affect perceived feel. Approve the finished sample; a soft feel alone does not establish slow recovery or durability."},
-{"question":"How should slow-rise recovery time be confirmed?","answer":"Agree on sample temperature, compression depth, hold time and the recovery endpoint, then record the observed time and video for that exact sample. Specify an agreed acceptance range only after testing; there is no single recovery time for every custom PU shape."},
-{"question":"What surface treatment and decoration checks should we request?","answer":"Specify matte or glossy appearance, tack preference and painted or printed details. Check color transfer, rubbing, cracking and changes after the agreed handling and care procedure on the decorated sample. Record actual results before making durability claims."},
-{ question: "How long do sampling and bulk production take?", answer: "The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate." },
-{ question: "Are these actual customization cases?", answer: "The collection includes actual sample cases and clearly labeled concept or edited design references. Check the caption on each product page. Photos demonstrate appearance; measured performance requires evidence for the specific sample." },
-        {
-          question: "What do you need to quote a custom PU squishy?",
-          answer: "Send the design or reference, finished dimensions, target squeeze and recovery feel, quantity per design, decoration, packaging, destination market and required receive date. A comparable quotation depends on one confirmed specification.",
-        },
-        {
-          question: "Can a PU squishy be made in our own shape?",
-          answer: "Original shapes can be reviewed from artwork, reference images or 3D files. Feasibility depends on geometry, dimensions, mold construction, vulnerable features and the required decoration.",
-        },
-        {
-          question: "Is every PU squishy slow-rising?",
-          answer: "No. Recovery behavior varies with the foam setup, shape, size, wall thickness, temperature and test method. Approve a physical reference and define how the result will be checked.",
-        },
-        {
-          question: "Can private-label packaging be included?",
-          answer: "Private-label packaging can be planned with the product. Options may include bags, boxes, hangtags, inserts, barcode labels, display trays and export cartons, subject to the final specification and quantity.",
-        },
-        {
-          question: "What is the MOQ and mold fee for a custom PU squishy?",
-          answer: "MOQ is 1,000 pieces per shape and color. Mold and sample fees are confirmed in the quotation for your specification.",
-        },
-        {
-          question: "What is the sample fee and sampling time?",
-          answer: "The workflow is customer artwork, 3D rendering, sampling and sample shipment for approval. Sampling takes 12–15 days; bulk production takes 25–30 days. Confirm the schedule for your order; sample delivery and freight transit are separate. Sample fees are confirmed in the quotation.",
-        },
-        {
-          question: "Which testing documents can be arranged?",
-          answer: "For the exact custom PU product and intended market, documentation can be arranged against ASTM F963 and CPSIA with CPC for the United States, and EN 71 for relevant European-market projects. The required scope is confirmed for the final product and age grade.",
-        },
+        { question: "Can you make an original PU foam shape from a drawing?", answer: "Yes. Start with a sketch and the finished size. We review thin features, the base and the decoration with you before making a 3D rendering and a physical sample. For TPR, we offer existing molds." },
+        { question: "Can I ask for a quote before sharing confidential artwork?", answer: "Yes. Give us the approximate shape, dimensions, number of colors, quantity and destination. Ask about private file sharing before sending protected artwork. We confirm tooling and decoration costs after design review." },
+        { question: "What should a custom PU quote cover?", answer: "Ask for mold and sample fees, unit cost at your quantity, logo or paint work, individual packaging and freight as separate items. For a size comparison, keep the design and packing requirements the same." },
+        { question: "Can the body change color while the logo stays the same?", answer: "Mark the fixed artwork and the areas for a heat-sensitive or UV-responsive finish. Review both color states, the logo edges and the return to the original color on a decorated sample." },
+        { question: "How do I approve the slow-rise feel and surface finish?", answer: "Compare the finished samples at the same temperature, squeeze depth and hold time. Check recovery, paint transfer, cracking and odor after unpacking. Ask for no added fragrance if needed." },
+        { question: "How early should I order for a seasonal launch?", answer: "Send the date the goods must reach your warehouse and the delivery postcode. Plan 12–15 days for sampling and 25–30 days for production after approval. Add sample shipping, review, revisions, holiday closures and freight. Confirm the available production window before booking a launch." },
+        { question: "Can you supply private-label packaging and product documents?", answer: "Share your pack format, barcode and label requirements, destination and intended age group. We can review bags, boxes or displays and the testing scope for that exact product and market." },
       ]}
     />
   );

@@ -104,11 +104,13 @@ export function useInquirySubmission(productName: string, formName: string) {
       ai_source_platform: aiSource.platform, ai_source_basis: aiSource.basis };
     setFallbackHref(addAttributionToMailto(buildProductInquiryMailtoFromForm(productName, form), attribution));
     if (!honeypot) trackEvent("inquiry_submit_attempt", eventData);
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 30000);
     try {
       const response = await fetch("/api/inquiry", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ productName, ...form, ...attribution, website }),
-        signal: AbortSignal.timeout(30000),
+        signal: controller.signal,
       });
       const result = await response.json();
       if (!response.ok || result.ok !== true) throw new Error("Submission not accepted");
@@ -125,7 +127,10 @@ export function useInquirySubmission(productName: string, formName: string) {
       setStatus("error");
       if (!honeypot) trackEvent("inquiry_submit_error", eventData);
       return false;
-    } finally { busy.current = false; }
+    } finally {
+      window.clearTimeout(timer);
+      busy.current = false;
+    }
   }
   return { status, fallbackHref, formRef, markStarted, markInvalid, submit };
 }
